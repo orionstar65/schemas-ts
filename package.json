@@ -17,6 +17,7 @@
   "license": "UNLICENSED",
   "author": "Christian DiMare-Baits",
   "type": "module",
+  "files":["dist", "src"],
   "exports": {
     "./*": "./dist/pryon/api/*"
   },
