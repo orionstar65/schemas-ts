@@ -1,0 +1,54 @@
+{
+  "name": "@pryon/schemas",
+  "version": "0.0.0",
+  "description": "js+ts+dts bindings for api-schema",
+  "keywords": [
+    "typescript",
+    "protobuf"
+  ],
+  "homepage": "https://bitbucket.org/pryoninc/schemas-ts#readme",
+  "bugs": {
+    "url": "https://bitbucket.org/pryoninc/schemas-ts/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@bitbucket.org/pryoninc/schemas-ts.git"
+  },
+  "license": "UNLICENSED",
+  "author": "Christian DiMare-Baits",
+  "type": "module",
+  "exports": {
+    "./*": "./dist/pryon/api/*"
+  },
+  "scripts": {
+    "preformat": "git diff --quiet",
+    "prelogin": "npm run activate",
+    "prepack": "npm run build",
+    "pretest": "npm run lint",
+    "preversion": "npm run test",
+    "activate": "./profile.sh",
+    "build": "tsc --noEmit",
+    "format": "prettier --write src",
+    "get:name": "npm pkg get name --workspaces=false | tr -d \\\"",
+    "get:semver": "npm pkg get version --workspaces=false | tr -d \\\"",
+    "get:semver:tag": "version=$(npm run version --silent) && echo \"v${version}\"",
+    "get:home": "npm pkg get homepage --workspaces=false | tr -d \\\"",
+    "lint": "tslint src/**/*.ts && prettier --check src",
+    "login": "npx google-artifactregistry-auth",
+    "postclean": "npm install",
+    "postformat": "git commit -am \"'npm run format'\"",
+    "postlogin": "gcloud auth configure-docker \"us-docker.pkg.dev\"",
+    "postversion": "git push && git push --tags"
+  },
+  "dependencies": {
+    "@connectrpc/connect": "^2.0.1",
+    "@connectrpc/connect-node": "^2.0.1",
+    "@connectrpc/connect-web": "^2.0.1",
+    "typescript": "^5.7.3"
+  },
+  "devDependencies": {
+    "google-artifactregistry-auth": "^3.3.0",
+    "prettier": "^3.5.2",
+    "tslint": "^5.20.1"
+  }
+}
