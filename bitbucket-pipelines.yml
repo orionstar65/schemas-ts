@@ -1,0 +1,31 @@
+options:
+  docker: true
+  max-time: 5
+
+image:
+  name: us-docker.pkg.dev/operations-214718/pryon/gcloud-sdk-nodejs:0.5.0-main.1144
+  username: _json_key_base64
+  password: $SA_PRYON_HELM2_GCLOUD_API_KEYFILE
+
+definitions:
+  caches:
+    secrets: "/var/secrets"
+
+  step:
+    - step: &base-step
+        caches:
+          - node
+          - secrets
+
+    - step: &release
+        <<: *base-step
+        name: Release
+        script:
+          - ./profile.sh
+          - npm run login
+          - npm publish --registry $NPM_REGISTRY
+
+pipelines:
+  tags:
+    v*:
+      - step: *release
