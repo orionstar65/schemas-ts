@@ -23,6 +23,7 @@ definitions:
         script:
           - ./profile.sh
           - npm run login
+          - npm install
           - npm publish --registry $NPM_REGISTRY
 
 pipelines:
