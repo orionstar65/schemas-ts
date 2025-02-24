@@ -1,6 +1,6 @@
 {
   "name": "@pryon/schemas",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "description": "js+ts+dts bindings for api-schema",
   "keywords": [
     "typescript",
@@ -17,7 +17,10 @@
   "license": "UNLICENSED",
   "author": "Christian DiMare-Baits",
   "type": "module",
-  "files":["dist", "src"],
+  "files": [
+    "dist",
+    "src"
+  ],
   "exports": {
     "./*": "./dist/pryon/api/*"
   },
