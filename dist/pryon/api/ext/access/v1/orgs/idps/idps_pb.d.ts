@@ -4,8 +4,9 @@
 
 import type { GenFile, GenMessage, GenService } from "@bufbuild/protobuf/codegenv1";
 import type { Message } from "@bufbuild/protobuf";
-import type { FieldMask } from "@bufbuild/protobuf/wkt";
 import type { CollectionMetadata, ResourceMetadata } from "../../../../common/v1/resource_metadata_pb.js";
+import type { OIDCApplication } from "../../org/idp_pb.js";
+import type { FieldMask } from "@bufbuild/protobuf/wkt";
 
 /**
  * Describes the file pryon/api/ext/access/v1/orgs/idps/idps.proto.
@@ -13,22 +14,48 @@ import type { CollectionMetadata, ResourceMetadata } from "../../../../common/v1
 export declare const file_pryon_api_ext_access_v1_orgs_idps_idps: GenFile;
 
 /**
+ * @generated from message pryon.access.v1.orgs.idps.OrgIdentityProviderItem
+ */
+export declare type OrgIdentityProviderItem = Message<"pryon.access.v1.orgs.idps.OrgIdentityProviderItem"> & {
+  /**
+   * @generated from field: pryon.common.v1.ResourceMetadata metadata = 1;
+   */
+  metadata?: ResourceMetadata;
+
+  /**
+   * @generated from field: pryon.access.v1.orgs.idps.OrgIdentityProvider idp = 2;
+   */
+  idp?: OrgIdentityProvider;
+
+  /**
+   * @generated from field: repeated pryon.access.v1.org.OIDCApplication clients = 3;
+   */
+  clients: OIDCApplication[];
+};
+
+/**
+ * Describes the message pryon.access.v1.orgs.idps.OrgIdentityProviderItem.
+ * Use `create(OrgIdentityProviderItemSchema)` to create a new message.
+ */
+export declare const OrgIdentityProviderItemSchema: GenMessage<OrgIdentityProviderItem>;
+
+/**
  * @generated from message pryon.access.v1.orgs.idps.OrgIdentityProvider
  */
 export declare type OrgIdentityProvider = Message<"pryon.access.v1.orgs.idps.OrgIdentityProvider"> & {
   /**
-   * Required.
+   * Required. The idp_id is generated server side from OIDC connect configuration. Ignored on create and immutable after.
    *
-   * @generated from field: string org_id = 1;
-   */
-  orgId: string;
-
-  /**
-   * Required
-   *
-   * @generated from field: string idp_id = 2;
+   * @generated from field: string idp_id = 1;
    */
   idpId: string;
+
+  /**
+   * Required.
+   *
+   * @generated from field: string org_id = 2;
+   */
+  orgId: string;
 
   /**
    * ”Controls creation of user records on first login. Set to true if valid system users will be added manually at a later time. Defaults to false.”
@@ -36,6 +63,44 @@ export declare type OrgIdentityProvider = Message<"pryon.access.v1.orgs.idps.Org
    * @generated from field: bool disable_auto_create_user = 3;
    */
   disableAutoCreateUser: boolean;
+
+  /**
+   * Required. Email domains that can be used to authenticate users belonging to this org (e.g. pryon.com, pryoninc.com).
+   * Provides disambiguation capabilities between different organizations.
+   *
+   * @generated from field: repeated string email_domains = 4;
+   */
+  emailDomains: string[];
+
+  /**
+   * Required. The well-known open id discovery endpoint.
+   * Example: https://login.pryon.net/.well-known/openid-configuration
+   *
+   * @generated from field: string discovery_uri = 5;
+   */
+  discoveryUri: string;
+
+  /**
+   * Required. The OAuth2 issuer url.
+   * Example: https://pryon-dev.auth0.com/
+   *
+   * @generated from field: string issuer_uri = 6;
+   */
+  issuerUri: string;
+
+  /**
+   * The OAuth2 scopes supported in token claims.
+   *
+   * @generated from field: repeated string scopes = 7;
+   */
+  scopes: string[];
+
+  /**
+   * Display name
+   *
+   * @generated from field: string display_name = 8;
+   */
+  displayName: string;
 };
 
 /**
@@ -208,6 +273,18 @@ export declare type ListOrgIdentityProviderRequest = Message<"pryon.access.v1.or
    * @generated from field: string org_id = 1;
    */
   orgId: string;
+
+  /**
+   * pagination
+   *
+   * @generated from field: int32 page_size = 2;
+   */
+  pageSize: number;
+
+  /**
+   * @generated from field: string page_token = 3;
+   */
+  pageToken: string;
 };
 
 /**
@@ -226,9 +303,14 @@ export declare type ListOrgIdentityProviderResponse = Message<"pryon.access.v1.o
   metadata?: CollectionMetadata;
 
   /**
-   * @generated from field: repeated pryon.access.v1.orgs.idps.OrgIdentityProvider items = 2;
+   * @generated from field: repeated pryon.access.v1.orgs.idps.OrgIdentityProviderItem items = 2;
    */
-  items: OrgIdentityProvider[];
+  items: OrgIdentityProviderItem[];
+
+  /**
+   * @generated from field: string next_page_token = 3;
+   */
+  nextPageToken: string;
 };
 
 /**
@@ -254,6 +336,13 @@ export declare type DeleteOrgIdentityProviderRequest = Message<"pryon.access.v1.
    * @generated from field: string idp_id = 2;
    */
   idpId: string;
+
+  /**
+   * Optional query parameter:  If True, will delete any existing Org OIDC Apps for this IDP before deleting the Org IDP
+   *
+   * @generated from field: bool delete_apps = 3;
+   */
+  deleteApps: boolean;
 };
 
 /**
@@ -327,6 +416,7 @@ export declare const OrgIdentityProviders: GenService<{
   },
   /**
    * DeleteIdentityProvider removes the IDP from the organization.
+   * The Rest API has a `delete_apps` optional query parameter that can be `true` or `false`
    *
    * @generated from rpc pryon.access.v1.orgs.idps.OrgIdentityProviders.DeleteOrgIdentityProvider
    */

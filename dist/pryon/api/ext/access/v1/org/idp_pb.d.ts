@@ -91,6 +91,13 @@ export declare type IdentityProvider = Message<"pryon.access.v1.org.IdentityProv
    * @generated from field: pryon.access.v1.common.PlatformIdentityProviderType idp_type = 10;
    */
   idpType: PlatformIdentityProviderType;
+
+  /**
+   * Display name
+   *
+   * @generated from field: string display_name = 11;
+   */
+  displayName: string;
 };
 
 /**
@@ -140,6 +147,13 @@ export declare type OIDCApplication = Message<"pryon.access.v1.org.OIDCApplicati
    * @generated from field: bool allow_user_impersonation = 5;
    */
   allowUserImpersonation: boolean;
+
+  /**
+   * READ ONLY. UUID4 - Server assigned.
+   *
+   * @generated from field: string oidc_app_id = 6;
+   */
+  oidcAppId: string;
 };
 
 /**

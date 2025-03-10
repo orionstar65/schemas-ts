@@ -4,7 +4,7 @@
 
 import type { GenEnum, GenFile, GenMessage } from "@bufbuild/protobuf/codegenv1";
 import type { Message } from "@bufbuild/protobuf";
-import type { PlatformIdentityProvider_Type } from "../../platform/v1alpha1/idps/idps_pb.js";
+import type { PlatformIdentityProviderType } from "../../common/v1alpha1/idp_pb.js";
 import type { CollectionMetadata, ResourceMetadata } from "../../../common/v1alpha1/resource_metadata_pb.js";
 
 /**
@@ -88,9 +88,16 @@ export declare type IdentityProvider = Message<"pryon.access.org.v1alpha1.Identi
   /**
    * The type of identity provider
    *
-   * @generated from field: pryon.access.platform.v1alpha1.idps.PlatformIdentityProvider.Type idp_type = 10;
+   * @generated from field: pryon.access.common.v1alpha1.PlatformIdentityProviderType idp_type = 10;
    */
-  idpType: PlatformIdentityProvider_Type;
+  idpType: PlatformIdentityProviderType;
+
+  /**
+   * Display name
+   *
+   * @generated from field: string display_name = 11;
+   */
+  displayName: string;
 };
 
 /**
@@ -140,6 +147,13 @@ export declare type OIDCApplication = Message<"pryon.access.org.v1alpha1.OIDCApp
    * @generated from field: bool allow_user_impersonation = 5;
    */
   allowUserImpersonation: boolean;
+
+  /**
+   * READ ONLY. UUID4 - Server assigned.
+   *
+   * @generated from field: string oidc_app_id = 6;
+   */
+  oidcAppId: string;
 };
 
 /**

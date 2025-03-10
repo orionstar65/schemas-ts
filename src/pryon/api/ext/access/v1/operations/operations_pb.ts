@@ -8,8 +8,6 @@ import type { EmptySchema, FieldMask } from "@bufbuild/protobuf/wkt";
 import { file_google_protobuf_empty, file_google_protobuf_field_mask } from "@bufbuild/protobuf/wkt";
 import type { GetOrganizationRequestSchema, GetOrganizationResponse, GetOrganizationResponseSchema, Organization, Organization_Status, UpdateOrganizationRequestSchema } from "../org/organization_pb.js";
 import { file_pryon_api_ext_access_v1_org_organization } from "../org/organization_pb.js";
-import type { IdentityProvider, OIDCApplication, OIDCApplication_Grant } from "../org/idp_pb.js";
-import { file_pryon_api_ext_access_v1_org_idp } from "../org/idp_pb.js";
 import type { GetSolutionResponseSchema, ListSolutionsResponseSchema, Solution } from "../org/solution_pb.js";
 import { file_pryon_api_ext_access_v1_org_solution } from "../org/solution_pb.js";
 import type { GetUserResponseSchema, ListUsersResponseSchema, User, User_Status } from "../org/user_pb.js";
@@ -25,7 +23,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file pryon/api/ext/access/v1/operations/operations.proto.
  */
 export const file_pryon_api_ext_access_v1_operations_operations: GenFile = /*@__PURE__*/
-  fileDesc("CjNwcnlvbi9hcGkvZXh0L2FjY2Vzcy92MS9vcGVyYXRpb25zL29wZXJhdGlvbnMucHJvdG8SE3ByeW9uLm9wZXJhdGlvbnMudjEiTAoZQ3JlYXRlT3JnYW5pemF0aW9uUmVxdWVzdBIvCgRkYXRhGAEgASgLMiEucHJ5b24uYWNjZXNzLnYxLm9yZy5Pcmdhbml6YXRpb24iVAoYTGlzdE9yZ2FuaXphdGlvbnNSZXF1ZXN0EjgKBnN0YXR1cxgBIAEoDjIoLnByeW9uLmFjY2Vzcy52MS5vcmcuT3JnYW5pemF0aW9uLlN0YXR1cyLJAQoZTGlzdE9yZ2FuaXphdGlvbnNSZXNwb25zZRI1CghtZXRhZGF0YRgBIAEoCzIjLnByeW9uLmNvbW1vbi52MS5Db2xsZWN0aW9uTWV0YWRhdGESOwoFaXRlbXMYAiADKAsyLC5wcnlvbi5hY2Nlc3MudjEub3JnLkdldE9yZ2FuaXphdGlvblJlc3BvbnNlEjgKBnN0YXR1cxgDIAEoDjIoLnByeW9uLmFjY2Vzcy52MS5vcmcuT3JnYW5pemF0aW9uLlN0YXR1cyJkCh1DcmVhdGVJZGVudGl0eVByb3ZpZGVyUmVxdWVzdBIOCgZvcmdfaWQYASABKAkSMwoEZGF0YRgCIAEoCzIlLnByeW9uLmFjY2Vzcy52MS5vcmcuSWRlbnRpdHlQcm92aWRlciIsChpHZXRJZGVudGl0eVByb3ZpZGVyUmVxdWVzdBIOCgZvcmdfaWQYASABKAkilQEKHVVwZGF0ZUlkZW50aXR5UHJvdmlkZXJSZXF1ZXN0Eg4KBm9yZ19pZBgBIAEoCRIzCgRkYXRhGAIgASgLMiUucHJ5b24uYWNjZXNzLnYxLm9yZy5JZGVudGl0eVByb3ZpZGVyEi8KC3VwZGF0ZV9tYXNrGAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLkZpZWxkTWFzayKHAQobR2V0SWRlbnRpdHlQcm92aWRlclJlc3BvbnNlEjMKCG1ldGFkYXRhGAEgASgLMiEucHJ5b24uY29tbW9uLnYxLlJlc291cmNlTWV0YWRhdGESMwoEZGF0YRgCIAEoCzIlLnByeW9uLmFjY2Vzcy52MS5vcmcuSWRlbnRpdHlQcm92aWRlciJiChxDcmVhdGVPSURDQXBwbGljYXRpb25SZXF1ZXN0Eg4KBm9yZ19pZBgBIAEoCRIyCgRkYXRhGAIgASgLMiQucHJ5b24uYWNjZXNzLnYxLm9yZy5PSURDQXBwbGljYXRpb24iQQocRGVsZXRlT0lEQ0FwcGxpY2F0aW9uUmVxdWVzdBIOCgZvcmdfaWQYASABKAkSEQoJY2xpZW50X2lkGAIgASgJIoUBChpHZXRPSURDQXBwbGljYXRpb25SZXNwb25zZRIzCghtZXRhZGF0YRgBIAEoCzIhLnByeW9uLmNvbW1vbi52MS5SZXNvdXJjZU1ldGFkYXRhEjIKBGRhdGEYAiABKAsyJC5wcnlvbi5hY2Nlc3MudjEub3JnLk9JRENBcHBsaWNhdGlvbiJtChtMaXN0T0lEQ0FwcGxpY2F0aW9uc1JlcXVlc3QSDgoGb3JnX2lkGAEgASgJEj4KCmdyYW50X3R5cGUYAiABKA4yKi5wcnlvbi5hY2Nlc3MudjEub3JnLk9JRENBcHBsaWNhdGlvbi5HcmFudCLaAQocTGlzdE9JRENBcHBsaWNhdGlvbnNSZXNwb25zZRI1CghtZXRhZGF0YRgBIAEoCzIjLnByeW9uLmNvbW1vbi52MS5Db2xsZWN0aW9uTWV0YWRhdGESMwoFaXRlbXMYAiADKAsyJC5wcnlvbi5hY2Nlc3MudjEub3JnLk9JRENBcHBsaWNhdGlvbhIOCgZvcmdfaWQYAyABKAkSPgoKZ3JhbnRfdHlwZRgEIAEoDjIqLnByeW9uLmFjY2Vzcy52MS5vcmcuT0lEQ0FwcGxpY2F0aW9uLkdyYW50IlQKGUNyZWF0ZU9yZ0FkbWluVXNlclJlcXVlc3QSDgoGb3JnX2lkGAEgASgJEicKBGRhdGEYAiABKAsyGS5wcnlvbi5hY2Nlc3MudjEub3JnLlVzZXIihQEKGVVwZGF0ZU9yZ0FkbWluVXNlclJlcXVlc3QSDgoGb3JnX2lkGAEgASgJEicKBGRhdGEYAiABKAsyGS5wcnlvbi5hY2Nlc3MudjEub3JnLlVzZXISLwoLdXBkYXRlX21hc2sYAyABKAsyGi5nb29nbGUucHJvdG9idWYuRmllbGRNYXNrIlwKGExpc3RPcmdBZG1pblVzZXJzUmVxdWVzdBIOCgZvcmdfaWQYASABKAkSMAoGc3RhdHVzGAIgASgOMiAucHJ5b24uYWNjZXNzLnYxLm9yZy5Vc2VyLlN0YXR1cyLeAQoOT3BzU3lzdGVtRXZlbnQSNAoMc3lzdGVtX2V2ZW50GAEgASgLMh4ucHJ5b24ubWVzc2FnZXMudjEuU3lzdGVtRXZlbnQSRgoMZGlzdHJpYnV0aW9uGAIgASgOMjAucHJ5b24ub3BlcmF0aW9ucy52MS5PcHNTeXN0ZW1FdmVudC5EaXN0cmlidXRpb24SEwoLdGFyZ2V0X29yZ3MYAyADKAkiOQoMRGlzdHJpYnV0aW9uEg8KC1VOU1BFQ0lGSUVEEAASCgoGR0xPQkFMEAESDAoIVEFSR0VURUQQAiIsChhHZXRPcHNTeXN0ZW1FdmVudFJlcXVlc3QSEAoIZXZlbnRfaWQYASABKAkigwEKGUdldE9wc1N5c3RlbUV2ZW50UmVzcG9uc2USMwoIbWV0YWRhdGEYASABKAsyIS5wcnlvbi5jb21tb24udjEuUmVzb3VyY2VNZXRhZGF0YRIxCgRkYXRhGAIgASgLMiMucHJ5b24ub3BlcmF0aW9ucy52MS5PcHNTeXN0ZW1FdmVudCJQChtDcmVhdGVPcHNTeXN0ZW1FdmVudFJlcXVlc3QSMQoEZGF0YRgBIAEoCzIjLnByeW9uLm9wZXJhdGlvbnMudjEuT3BzU3lzdGVtRXZlbnQigQEKG1VwZGF0ZU9wc1N5c3RlbUV2ZW50UmVxdWVzdBIxCgRkYXRhGAEgASgLMiMucHJ5b24ub3BlcmF0aW9ucy52MS5PcHNTeXN0ZW1FdmVudBIvCgt1cGRhdGVfbWFzaxgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5GaWVsZE1hc2siLwobRGVsZXRlT3BzU3lzdGVtRXZlbnRSZXF1ZXN0EhAKCGV2ZW50X2lkGAEgASgJIhwKGkxpc3RPcHNTeXN0ZW1FdmVudHNSZXF1ZXN0IpMBChtMaXN0T3BzU3lzdGVtRXZlbnRzUmVzcG9uc2USNQoIbWV0YWRhdGEYASABKAsyIy5wcnlvbi5jb21tb24udjEuQ29sbGVjdGlvbk1ldGFkYXRhEj0KBWl0ZW1zGAIgAygLMi4ucHJ5b24ub3BlcmF0aW9ucy52MS5HZXRPcHNTeXN0ZW1FdmVudFJlc3BvbnNlIlcKGENyZWF0ZU9yZ1NvbHV0aW9uUmVxdWVzdBIOCgZvcmdfaWQYASABKAkSKwoEZGF0YRgCIAEoCzIdLnByeW9uLmFjY2Vzcy52MS5vcmcuU29sdXRpb24iPAoVR2V0T3JnU29sdXRpb25SZXF1ZXN0Eg4KBm9yZ19pZBgBIAEoCRITCgtzb2x1dGlvbl9pZBgCIAEoCSKIAQoYVXBkYXRlT3JnU29sdXRpb25SZXF1ZXN0Eg4KBm9yZ19pZBgBIAEoCRIrCgRkYXRhGAIgASgLMh0ucHJ5b24uYWNjZXNzLnYxLm9yZy5Tb2x1dGlvbhIvCgt1cGRhdGVfbWFzaxgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5GaWVsZE1hc2siPwoYRGVsZXRlT3JnU29sdXRpb25SZXF1ZXN0Eg4KBm9yZ19pZBgBIAEoCRITCgtzb2x1dGlvbl9pZBgCIAEoCSJQChdMaXN0T3JnU29sdXRpb25zUmVxdWVzdBIOCgZvcmdfaWQYASABKAkSEQoJcGFnZV9zaXplGAIgASgFEhIKCnBhZ2VfdG9rZW4YAyABKAkyuB4KCk9wZXJhdGlvbnMSlgEKEkNyZWF0ZU9yZ2FuaXphdGlvbhIuLnByeW9uLm9wZXJhdGlvbnMudjEuQ3JlYXRlT3JnYW5pemF0aW9uUmVxdWVzdBosLnByeW9uLmFjY2Vzcy52MS5vcmcuR2V0T3JnYW5pemF0aW9uUmVzcG9uc2UiIoLT5JMCHDoBKiIXL2FwaS9vcGVyYXRpb25zL3YxL29yZ3MSlgEKD0dldE9yZ2FuaXphdGlvbhIrLnByeW9uLmFjY2Vzcy52MS5vcmcuR2V0T3JnYW5pemF0aW9uUmVxdWVzdBosLnByeW9uLmFjY2Vzcy52MS5vcmcuR2V0T3JnYW5pemF0aW9uUmVzcG9uc2UiKILT5JMCIhIgL2FwaS9vcGVyYXRpb25zL3YxL29yZ3Mve29yZ19pZH0SpAEKElVwZGF0ZU9yZ2FuaXphdGlvbhIuLnByeW9uLmFjY2Vzcy52MS5vcmcuVXBkYXRlT3JnYW5pemF0aW9uUmVxdWVzdBosLnByeW9uLmFjY2Vzcy52MS5vcmcuR2V0T3JnYW5pemF0aW9uUmVzcG9uc2UiMILT5JMCKjoBKjIlL2FwaS9vcGVyYXRpb25zL3YxL29yZ3Mve2RhdGEub3JnX2lkfRKTAQoRTGlzdE9yZ2FuaXphdGlvbnMSLS5wcnlvbi5vcGVyYXRpb25zLnYxLkxpc3RPcmdhbml6YXRpb25zUmVxdWVzdBouLnByeW9uLm9wZXJhdGlvbnMudjEuTGlzdE9yZ2FuaXphdGlvbnNSZXNwb25zZSIfgtPkkwIZEhcvYXBpL29wZXJhdGlvbnMvdjEvb3JncxKvAQoWQ3JlYXRlSWRlbnRpdHlQcm92aWRlchIyLnByeW9uLm9wZXJhdGlvbnMudjEuQ3JlYXRlSWRlbnRpdHlQcm92aWRlclJlcXVlc3QaMC5wcnlvbi5vcGVyYXRpb25zLnYxLkdldElkZW50aXR5UHJvdmlkZXJSZXNwb25zZSIvgtPkkwIpOgEqIiQvYXBpL29wZXJhdGlvbnMvdjEvb3Jncy97b3JnX2lkfS9pZHASpgEKE0dldElkZW50aXR5UHJvdmlkZXISLy5wcnlvbi5vcGVyYXRpb25zLnYxLkdldElkZW50aXR5UHJvdmlkZXJSZXF1ZXN0GjAucHJ5b24ub3BlcmF0aW9ucy52MS5HZXRJZGVudGl0eVByb3ZpZGVyUmVzcG9uc2UiLILT5JMCJhIkL2FwaS9vcGVyYXRpb25zL3YxL29yZ3Mve29yZ19pZH0vaWRwEq8BChZVcGRhdGVJZGVudGl0eVByb3ZpZGVyEjIucHJ5b24ub3BlcmF0aW9ucy52MS5VcGRhdGVJZGVudGl0eVByb3ZpZGVyUmVxdWVzdBowLnByeW9uLm9wZXJhdGlvbnMudjEuR2V0SWRlbnRpdHlQcm92aWRlclJlc3BvbnNlIi+C0+STAik6ASoyJC9hcGkvb3BlcmF0aW9ucy92MS9vcmdzL3tvcmdfaWR9L2lkcBK5AQoVQ3JlYXRlT0lEQ0FwcGxpY2F0aW9uEjEucHJ5b24ub3BlcmF0aW9ucy52MS5DcmVhdGVPSURDQXBwbGljYXRpb25SZXF1ZXN0Gi8ucHJ5b24ub3BlcmF0aW9ucy52MS5HZXRPSURDQXBwbGljYXRpb25SZXNwb25zZSI8gtPkkwI2OgEqIjEvYXBpL29wZXJhdGlvbnMvdjEvb3Jncy97b3JnX2lkfS9pZHAvYXBwbGljYXRpb25zEqkBChVEZWxldGVPSURDQXBwbGljYXRpb24SMS5wcnlvbi5vcGVyYXRpb25zLnYxLkRlbGV0ZU9JRENBcHBsaWNhdGlvblJlcXVlc3QaFi5nb29nbGUucHJvdG9idWYuRW1wdHkiRYLT5JMCPyo9L2FwaS9vcGVyYXRpb25zL3YxL29yZ3Mve29yZ19pZH0vaWRwL2FwcGxpY2F0aW9ucy97Y2xpZW50X2lkfRK2AQoUTGlzdE9JRENBcHBsaWNhdGlvbnMSMC5wcnlvbi5vcGVyYXRpb25zLnYxLkxpc3RPSURDQXBwbGljYXRpb25zUmVxdWVzdBoxLnByeW9uLm9wZXJhdGlvbnMudjEuTGlzdE9JRENBcHBsaWNhdGlvbnNSZXNwb25zZSI5gtPkkwIzEjEvYXBpL29wZXJhdGlvbnMvdjEvb3Jncy97b3JnX2lkfS9pZHAvYXBwbGljYXRpb25zEp4BChJDcmVhdGVPcmdBZG1pblVzZXISLi5wcnlvbi5vcGVyYXRpb25zLnYxLkNyZWF0ZU9yZ0FkbWluVXNlclJlcXVlc3QaJC5wcnlvbi5hY2Nlc3MudjEub3JnLkdldFVzZXJSZXNwb25zZSIygtPkkwIsOgEqIicvYXBpL29wZXJhdGlvbnMvdjEvb3Jncy97b3JnX2lkfS9hZG1pbnMSrQEKElVwZGF0ZU9yZ0FkbWluVXNlchIuLnByeW9uLm9wZXJhdGlvbnMudjEuVXBkYXRlT3JnQWRtaW5Vc2VyUmVxdWVzdBokLnByeW9uLmFjY2Vzcy52MS5vcmcuR2V0VXNlclJlc3BvbnNlIkGC0+STAjs6ASoyNi9hcGkvb3BlcmF0aW9ucy92MS9vcmdzL3tvcmdfaWR9L2FkbWlucy97ZGF0YS51c2VyX2lkfRKbAQoRTGlzdE9yZ0FkbWluVXNlcnMSLS5wcnlvbi5vcGVyYXRpb25zLnYxLkxpc3RPcmdBZG1pblVzZXJzUmVxdWVzdBomLnByeW9uLmFjY2Vzcy52MS5vcmcuTGlzdFVzZXJzUmVzcG9uc2UiL4LT5JMCKRInL2FwaS9vcGVyYXRpb25zL3YxL29yZ3Mve29yZ19pZH0vYWRtaW5zEqMBChFDcmVhdGVPcmdTb2x1dGlvbhItLnByeW9uLm9wZXJhdGlvbnMudjEuQ3JlYXRlT3JnU29sdXRpb25SZXF1ZXN0GigucHJ5b24uYWNjZXNzLnYxLm9yZy5HZXRTb2x1dGlvblJlc3BvbnNlIjWC0+STAi86ASoiKi9hcGkvb3BlcmF0aW9ucy92MS9vcmdzL3tvcmdfaWR9L3NvbHV0aW9ucxKoAQoOR2V0T3JnU29sdXRpb24SKi5wcnlvbi5vcGVyYXRpb25zLnYxLkdldE9yZ1NvbHV0aW9uUmVxdWVzdBooLnByeW9uLmFjY2Vzcy52MS5vcmcuR2V0U29sdXRpb25SZXNwb25zZSJAgtPkkwI6EjgvYXBpL29wZXJhdGlvbnMvdjEvb3Jncy97b3JnX2lkfS9zb2x1dGlvbnMve3NvbHV0aW9uX2lkfRK2AQoRVXBkYXRlT3JnU29sdXRpb24SLS5wcnlvbi5vcGVyYXRpb25zLnYxLlVwZGF0ZU9yZ1NvbHV0aW9uUmVxdWVzdBooLnByeW9uLmFjY2Vzcy52MS5vcmcuR2V0U29sdXRpb25SZXNwb25zZSJIgtPkkwJCOgEqMj0vYXBpL29wZXJhdGlvbnMvdjEvb3Jncy97b3JnX2lkfS9zb2x1dGlvbnMve2RhdGEuc29sdXRpb25faWR9EpwBChFEZWxldGVPcmdTb2x1dGlvbhItLnByeW9uLm9wZXJhdGlvbnMudjEuRGVsZXRlT3JnU29sdXRpb25SZXF1ZXN0GhYuZ29vZ2xlLnByb3RvYnVmLkVtcHR5IkCC0+STAjoqOC9hcGkvb3BlcmF0aW9ucy92MS9vcmdzL3tvcmdfaWR9L3NvbHV0aW9ucy97c29sdXRpb25faWR9EqABChBMaXN0T3JnU29sdXRpb25zEiwucHJ5b24ub3BlcmF0aW9ucy52MS5MaXN0T3JnU29sdXRpb25zUmVxdWVzdBoqLnByeW9uLmFjY2Vzcy52MS5vcmcuTGlzdFNvbHV0aW9uc1Jlc3BvbnNlIjKC0+STAiwSKi9hcGkvb3BlcmF0aW9ucy92MS9vcmdzL3tvcmdfaWR9L3NvbHV0aW9ucxKlAQoUQ3JlYXRlT3BzU3lzdGVtRXZlbnQSMC5wcnlvbi5vcGVyYXRpb25zLnYxLkNyZWF0ZU9wc1N5c3RlbUV2ZW50UmVxdWVzdBouLnByeW9uLm9wZXJhdGlvbnMudjEuR2V0T3BzU3lzdGVtRXZlbnRSZXNwb25zZSIrgtPkkwIlOgEqIiAvYXBpL29wZXJhdGlvbnMvdjEvc3lzdGVtLWV2ZW50cxKnAQoRR2V0T3BzU3lzdGVtRXZlbnQSLS5wcnlvbi5vcGVyYXRpb25zLnYxLkdldE9wc1N5c3RlbUV2ZW50UmVxdWVzdBouLnByeW9uLm9wZXJhdGlvbnMudjEuR2V0T3BzU3lzdGVtRXZlbnRSZXNwb25zZSIzgtPkkwItEisvYXBpL29wZXJhdGlvbnMvdjEvc3lzdGVtLWV2ZW50cy97ZXZlbnRfaWR9EsIBChRVcGRhdGVPcHNTeXN0ZW1FdmVudBIwLnByeW9uLm9wZXJhdGlvbnMudjEuVXBkYXRlT3BzU3lzdGVtRXZlbnRSZXF1ZXN0Gi4ucHJ5b24ub3BlcmF0aW9ucy52MS5HZXRPcHNTeXN0ZW1FdmVudFJlc3BvbnNlIkiC0+STAkI6ASoyPS9hcGkvb3BlcmF0aW9ucy92MS9zeXN0ZW0tZXZlbnRzL3tkYXRhLnN5c3RlbV9ldmVudC5ldmVudF9pZH0SlQEKFERlbGV0ZU9wc1N5c3RlbUV2ZW50EjAucHJ5b24ub3BlcmF0aW9ucy52MS5EZWxldGVPcHNTeXN0ZW1FdmVudFJlcXVlc3QaFi5nb29nbGUucHJvdG9idWYuRW1wdHkiM4LT5JMCLSorL2FwaS9vcGVyYXRpb25zL3YxL3N5c3RlbS1ldmVudHMve2V2ZW50X2lkfRKiAQoTTGlzdE9wc1N5c3RlbUV2ZW50cxIvLnByeW9uLm9wZXJhdGlvbnMudjEuTGlzdE9wc1N5c3RlbUV2ZW50c1JlcXVlc3QaMC5wcnlvbi5vcGVyYXRpb25zLnYxLkxpc3RPcHNTeXN0ZW1FdmVudHNSZXNwb25zZSIogtPkkwIiEiAvYXBpL29wZXJhdGlvbnMvdjEvc3lzdGVtLWV2ZW50c0JUWlJiaXRidWNrZXQub3JnL3ByeW9uaW5jL2FwaS1zY2hlbWEvZ2VuL3BiLWdvL3ByeW9uL2FwaS9leHQvb3BlcmF0aW9ucy92MTtvcGVyYXRpb25zYgZwcm90bzM", [file_google_protobuf_empty, file_google_protobuf_field_mask, file_pryon_api_ext_access_v1_org_organization, file_pryon_api_ext_access_v1_org_idp, file_pryon_api_ext_access_v1_org_solution, file_pryon_api_ext_access_v1_org_user, file_pryon_api_ext_common_v1_resource_metadata, file_pryon_api_ext_messages_v1_messages, file_upstream_google_api_annotations]);
+  fileDesc("CjNwcnlvbi9hcGkvZXh0L2FjY2Vzcy92MS9vcGVyYXRpb25zL29wZXJhdGlvbnMucHJvdG8SE3ByeW9uLm9wZXJhdGlvbnMudjEiTAoZQ3JlYXRlT3JnYW5pemF0aW9uUmVxdWVzdBIvCgRkYXRhGAEgASgLMiEucHJ5b24uYWNjZXNzLnYxLm9yZy5Pcmdhbml6YXRpb24iVAoYTGlzdE9yZ2FuaXphdGlvbnNSZXF1ZXN0EjgKBnN0YXR1cxgBIAEoDjIoLnByeW9uLmFjY2Vzcy52MS5vcmcuT3JnYW5pemF0aW9uLlN0YXR1cyLJAQoZTGlzdE9yZ2FuaXphdGlvbnNSZXNwb25zZRI1CghtZXRhZGF0YRgBIAEoCzIjLnByeW9uLmNvbW1vbi52MS5Db2xsZWN0aW9uTWV0YWRhdGESOwoFaXRlbXMYAiADKAsyLC5wcnlvbi5hY2Nlc3MudjEub3JnLkdldE9yZ2FuaXphdGlvblJlc3BvbnNlEjgKBnN0YXR1cxgDIAEoDjIoLnByeW9uLmFjY2Vzcy52MS5vcmcuT3JnYW5pemF0aW9uLlN0YXR1cyJUChlDcmVhdGVPcmdBZG1pblVzZXJSZXF1ZXN0Eg4KBm9yZ19pZBgBIAEoCRInCgRkYXRhGAIgASgLMhkucHJ5b24uYWNjZXNzLnYxLm9yZy5Vc2VyIoUBChlVcGRhdGVPcmdBZG1pblVzZXJSZXF1ZXN0Eg4KBm9yZ19pZBgBIAEoCRInCgRkYXRhGAIgASgLMhkucHJ5b24uYWNjZXNzLnYxLm9yZy5Vc2VyEi8KC3VwZGF0ZV9tYXNrGAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLkZpZWxkTWFzayJcChhMaXN0T3JnQWRtaW5Vc2Vyc1JlcXVlc3QSDgoGb3JnX2lkGAEgASgJEjAKBnN0YXR1cxgCIAEoDjIgLnByeW9uLmFjY2Vzcy52MS5vcmcuVXNlci5TdGF0dXMi3gEKDk9wc1N5c3RlbUV2ZW50EjQKDHN5c3RlbV9ldmVudBgBIAEoCzIeLnByeW9uLm1lc3NhZ2VzLnYxLlN5c3RlbUV2ZW50EkYKDGRpc3RyaWJ1dGlvbhgCIAEoDjIwLnByeW9uLm9wZXJhdGlvbnMudjEuT3BzU3lzdGVtRXZlbnQuRGlzdHJpYnV0aW9uEhMKC3RhcmdldF9vcmdzGAMgAygJIjkKDERpc3RyaWJ1dGlvbhIPCgtVTlNQRUNJRklFRBAAEgoKBkdMT0JBTBABEgwKCFRBUkdFVEVEEAIiLAoYR2V0T3BzU3lzdGVtRXZlbnRSZXF1ZXN0EhAKCGV2ZW50X2lkGAEgASgJIoMBChlHZXRPcHNTeXN0ZW1FdmVudFJlc3BvbnNlEjMKCG1ldGFkYXRhGAEgASgLMiEucHJ5b24uY29tbW9uLnYxLlJlc291cmNlTWV0YWRhdGESMQoEZGF0YRgCIAEoCzIjLnByeW9uLm9wZXJhdGlvbnMudjEuT3BzU3lzdGVtRXZlbnQiUAobQ3JlYXRlT3BzU3lzdGVtRXZlbnRSZXF1ZXN0EjEKBGRhdGEYASABKAsyIy5wcnlvbi5vcGVyYXRpb25zLnYxLk9wc1N5c3RlbUV2ZW50IoEBChtVcGRhdGVPcHNTeXN0ZW1FdmVudFJlcXVlc3QSMQoEZGF0YRgBIAEoCzIjLnByeW9uLm9wZXJhdGlvbnMudjEuT3BzU3lzdGVtRXZlbnQSLwoLdXBkYXRlX21hc2sYAiABKAsyGi5nb29nbGUucHJvdG9idWYuRmllbGRNYXNrIi8KG0RlbGV0ZU9wc1N5c3RlbUV2ZW50UmVxdWVzdBIQCghldmVudF9pZBgBIAEoCSIcChpMaXN0T3BzU3lzdGVtRXZlbnRzUmVxdWVzdCKTAQobTGlzdE9wc1N5c3RlbUV2ZW50c1Jlc3BvbnNlEjUKCG1ldGFkYXRhGAEgASgLMiMucHJ5b24uY29tbW9uLnYxLkNvbGxlY3Rpb25NZXRhZGF0YRI9CgVpdGVtcxgCIAMoCzIuLnByeW9uLm9wZXJhdGlvbnMudjEuR2V0T3BzU3lzdGVtRXZlbnRSZXNwb25zZSJXChhDcmVhdGVPcmdTb2x1dGlvblJlcXVlc3QSDgoGb3JnX2lkGAEgASgJEisKBGRhdGEYAiABKAsyHS5wcnlvbi5hY2Nlc3MudjEub3JnLlNvbHV0aW9uIjwKFUdldE9yZ1NvbHV0aW9uUmVxdWVzdBIOCgZvcmdfaWQYASABKAkSEwoLc29sdXRpb25faWQYAiABKAkiiAEKGFVwZGF0ZU9yZ1NvbHV0aW9uUmVxdWVzdBIOCgZvcmdfaWQYASABKAkSKwoEZGF0YRgCIAEoCzIdLnByeW9uLmFjY2Vzcy52MS5vcmcuU29sdXRpb24SLwoLdXBkYXRlX21hc2sYAyABKAsyGi5nb29nbGUucHJvdG9idWYuRmllbGRNYXNrIj8KGERlbGV0ZU9yZ1NvbHV0aW9uUmVxdWVzdBIOCgZvcmdfaWQYASABKAkSEwoLc29sdXRpb25faWQYAiABKAkiUAoXTGlzdE9yZ1NvbHV0aW9uc1JlcXVlc3QSDgoGb3JnX2lkGAEgASgJEhEKCXBhZ2Vfc2l6ZRgCIAEoBRISCgpwYWdlX3Rva2VuGAMgASgJMooWCgpPcGVyYXRpb25zEpYBChJDcmVhdGVPcmdhbml6YXRpb24SLi5wcnlvbi5vcGVyYXRpb25zLnYxLkNyZWF0ZU9yZ2FuaXphdGlvblJlcXVlc3QaLC5wcnlvbi5hY2Nlc3MudjEub3JnLkdldE9yZ2FuaXphdGlvblJlc3BvbnNlIiKC0+STAhw6ASoiFy9hcGkvb3BlcmF0aW9ucy92MS9vcmdzEpYBCg9HZXRPcmdhbml6YXRpb24SKy5wcnlvbi5hY2Nlc3MudjEub3JnLkdldE9yZ2FuaXphdGlvblJlcXVlc3QaLC5wcnlvbi5hY2Nlc3MudjEub3JnLkdldE9yZ2FuaXphdGlvblJlc3BvbnNlIiiC0+STAiISIC9hcGkvb3BlcmF0aW9ucy92MS9vcmdzL3tvcmdfaWR9EqQBChJVcGRhdGVPcmdhbml6YXRpb24SLi5wcnlvbi5hY2Nlc3MudjEub3JnLlVwZGF0ZU9yZ2FuaXphdGlvblJlcXVlc3QaLC5wcnlvbi5hY2Nlc3MudjEub3JnLkdldE9yZ2FuaXphdGlvblJlc3BvbnNlIjCC0+STAio6ASoyJS9hcGkvb3BlcmF0aW9ucy92MS9vcmdzL3tkYXRhLm9yZ19pZH0SkwEKEUxpc3RPcmdhbml6YXRpb25zEi0ucHJ5b24ub3BlcmF0aW9ucy52MS5MaXN0T3JnYW5pemF0aW9uc1JlcXVlc3QaLi5wcnlvbi5vcGVyYXRpb25zLnYxLkxpc3RPcmdhbml6YXRpb25zUmVzcG9uc2UiH4LT5JMCGRIXL2FwaS9vcGVyYXRpb25zL3YxL29yZ3MSngEKEkNyZWF0ZU9yZ0FkbWluVXNlchIuLnByeW9uLm9wZXJhdGlvbnMudjEuQ3JlYXRlT3JnQWRtaW5Vc2VyUmVxdWVzdBokLnByeW9uLmFjY2Vzcy52MS5vcmcuR2V0VXNlclJlc3BvbnNlIjKC0+STAiw6ASoiJy9hcGkvb3BlcmF0aW9ucy92MS9vcmdzL3tvcmdfaWR9L2FkbWlucxKtAQoSVXBkYXRlT3JnQWRtaW5Vc2VyEi4ucHJ5b24ub3BlcmF0aW9ucy52MS5VcGRhdGVPcmdBZG1pblVzZXJSZXF1ZXN0GiQucHJ5b24uYWNjZXNzLnYxLm9yZy5HZXRVc2VyUmVzcG9uc2UiQYLT5JMCOzoBKjI2L2FwaS9vcGVyYXRpb25zL3YxL29yZ3Mve29yZ19pZH0vYWRtaW5zL3tkYXRhLnVzZXJfaWR9EpsBChFMaXN0T3JnQWRtaW5Vc2VycxItLnByeW9uLm9wZXJhdGlvbnMudjEuTGlzdE9yZ0FkbWluVXNlcnNSZXF1ZXN0GiYucHJ5b24uYWNjZXNzLnYxLm9yZy5MaXN0VXNlcnNSZXNwb25zZSIvgtPkkwIpEicvYXBpL29wZXJhdGlvbnMvdjEvb3Jncy97b3JnX2lkfS9hZG1pbnMSowEKEUNyZWF0ZU9yZ1NvbHV0aW9uEi0ucHJ5b24ub3BlcmF0aW9ucy52MS5DcmVhdGVPcmdTb2x1dGlvblJlcXVlc3QaKC5wcnlvbi5hY2Nlc3MudjEub3JnLkdldFNvbHV0aW9uUmVzcG9uc2UiNYLT5JMCLzoBKiIqL2FwaS9vcGVyYXRpb25zL3YxL29yZ3Mve29yZ19pZH0vc29sdXRpb25zEqgBCg5HZXRPcmdTb2x1dGlvbhIqLnByeW9uLm9wZXJhdGlvbnMudjEuR2V0T3JnU29sdXRpb25SZXF1ZXN0GigucHJ5b24uYWNjZXNzLnYxLm9yZy5HZXRTb2x1dGlvblJlc3BvbnNlIkCC0+STAjoSOC9hcGkvb3BlcmF0aW9ucy92MS9vcmdzL3tvcmdfaWR9L3NvbHV0aW9ucy97c29sdXRpb25faWR9ErYBChFVcGRhdGVPcmdTb2x1dGlvbhItLnByeW9uLm9wZXJhdGlvbnMudjEuVXBkYXRlT3JnU29sdXRpb25SZXF1ZXN0GigucHJ5b24uYWNjZXNzLnYxLm9yZy5HZXRTb2x1dGlvblJlc3BvbnNlIkiC0+STAkI6ASoyPS9hcGkvb3BlcmF0aW9ucy92MS9vcmdzL3tvcmdfaWR9L3NvbHV0aW9ucy97ZGF0YS5zb2x1dGlvbl9pZH0SnAEKEURlbGV0ZU9yZ1NvbHV0aW9uEi0ucHJ5b24ub3BlcmF0aW9ucy52MS5EZWxldGVPcmdTb2x1dGlvblJlcXVlc3QaFi5nb29nbGUucHJvdG9idWYuRW1wdHkiQILT5JMCOio4L2FwaS9vcGVyYXRpb25zL3YxL29yZ3Mve29yZ19pZH0vc29sdXRpb25zL3tzb2x1dGlvbl9pZH0SoAEKEExpc3RPcmdTb2x1dGlvbnMSLC5wcnlvbi5vcGVyYXRpb25zLnYxLkxpc3RPcmdTb2x1dGlvbnNSZXF1ZXN0GioucHJ5b24uYWNjZXNzLnYxLm9yZy5MaXN0U29sdXRpb25zUmVzcG9uc2UiMoLT5JMCLBIqL2FwaS9vcGVyYXRpb25zL3YxL29yZ3Mve29yZ19pZH0vc29sdXRpb25zEqUBChRDcmVhdGVPcHNTeXN0ZW1FdmVudBIwLnByeW9uLm9wZXJhdGlvbnMudjEuQ3JlYXRlT3BzU3lzdGVtRXZlbnRSZXF1ZXN0Gi4ucHJ5b24ub3BlcmF0aW9ucy52MS5HZXRPcHNTeXN0ZW1FdmVudFJlc3BvbnNlIiuC0+STAiU6ASoiIC9hcGkvb3BlcmF0aW9ucy92MS9zeXN0ZW0tZXZlbnRzEqcBChFHZXRPcHNTeXN0ZW1FdmVudBItLnByeW9uLm9wZXJhdGlvbnMudjEuR2V0T3BzU3lzdGVtRXZlbnRSZXF1ZXN0Gi4ucHJ5b24ub3BlcmF0aW9ucy52MS5HZXRPcHNTeXN0ZW1FdmVudFJlc3BvbnNlIjOC0+STAi0SKy9hcGkvb3BlcmF0aW9ucy92MS9zeXN0ZW0tZXZlbnRzL3tldmVudF9pZH0SwgEKFFVwZGF0ZU9wc1N5c3RlbUV2ZW50EjAucHJ5b24ub3BlcmF0aW9ucy52MS5VcGRhdGVPcHNTeXN0ZW1FdmVudFJlcXVlc3QaLi5wcnlvbi5vcGVyYXRpb25zLnYxLkdldE9wc1N5c3RlbUV2ZW50UmVzcG9uc2UiSILT5JMCQjoBKjI9L2FwaS9vcGVyYXRpb25zL3YxL3N5c3RlbS1ldmVudHMve2RhdGEuc3lzdGVtX2V2ZW50LmV2ZW50X2lkfRKVAQoURGVsZXRlT3BzU3lzdGVtRXZlbnQSMC5wcnlvbi5vcGVyYXRpb25zLnYxLkRlbGV0ZU9wc1N5c3RlbUV2ZW50UmVxdWVzdBoWLmdvb2dsZS5wcm90b2J1Zi5FbXB0eSIzgtPkkwItKisvYXBpL29wZXJhdGlvbnMvdjEvc3lzdGVtLWV2ZW50cy97ZXZlbnRfaWR9EqIBChNMaXN0T3BzU3lzdGVtRXZlbnRzEi8ucHJ5b24ub3BlcmF0aW9ucy52MS5MaXN0T3BzU3lzdGVtRXZlbnRzUmVxdWVzdBowLnByeW9uLm9wZXJhdGlvbnMudjEuTGlzdE9wc1N5c3RlbUV2ZW50c1Jlc3BvbnNlIiiC0+STAiISIC9hcGkvb3BlcmF0aW9ucy92MS9zeXN0ZW0tZXZlbnRzQlRaUmJpdGJ1Y2tldC5vcmcvcHJ5b25pbmMvYXBpLXNjaGVtYS9nZW4vcGItZ28vcHJ5b24vYXBpL2V4dC9vcGVyYXRpb25zL3YxO29wZXJhdGlvbnNiBnByb3RvMw", [file_google_protobuf_empty, file_google_protobuf_field_mask, file_pryon_api_ext_access_v1_org_organization, file_pryon_api_ext_access_v1_org_solution, file_pryon_api_ext_access_v1_org_user, file_pryon_api_ext_common_v1_resource_metadata, file_pryon_api_ext_messages_v1_messages, file_upstream_google_api_annotations]);
 
 /**
  * @generated from message pryon.operations.v1.CreateOrganizationRequest
@@ -96,250 +94,6 @@ export const ListOrganizationsResponseSchema: GenMessage<ListOrganizationsRespon
   messageDesc(file_pryon_api_ext_access_v1_operations_operations, 2);
 
 /**
- * @generated from message pryon.operations.v1.CreateIdentityProviderRequest
- */
-export type CreateIdentityProviderRequest = Message<"pryon.operations.v1.CreateIdentityProviderRequest"> & {
-  /**
-   * Required.
-   *
-   * @generated from field: string org_id = 1;
-   */
-  orgId: string;
-
-  /**
-   * Required.
-   * For backwards compatability, if the idp_type is not provided, the platform will attempt to determine the type based on the issuer URI
-   *
-   * @generated from field: pryon.access.v1.org.IdentityProvider data = 2;
-   */
-  data?: IdentityProvider;
-};
-
-/**
- * Describes the message pryon.operations.v1.CreateIdentityProviderRequest.
- * Use `create(CreateIdentityProviderRequestSchema)` to create a new message.
- */
-export const CreateIdentityProviderRequestSchema: GenMessage<CreateIdentityProviderRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 3);
-
-/**
- * @generated from message pryon.operations.v1.GetIdentityProviderRequest
- */
-export type GetIdentityProviderRequest = Message<"pryon.operations.v1.GetIdentityProviderRequest"> & {
-  /**
-   * Required.
-   *
-   * @generated from field: string org_id = 1;
-   */
-  orgId: string;
-};
-
-/**
- * Describes the message pryon.operations.v1.GetIdentityProviderRequest.
- * Use `create(GetIdentityProviderRequestSchema)` to create a new message.
- */
-export const GetIdentityProviderRequestSchema: GenMessage<GetIdentityProviderRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 4);
-
-/**
- * @generated from message pryon.operations.v1.UpdateIdentityProviderRequest
- */
-export type UpdateIdentityProviderRequest = Message<"pryon.operations.v1.UpdateIdentityProviderRequest"> & {
-  /**
-   * Required.
-   *
-   * @generated from field: string org_id = 1;
-   */
-  orgId: string;
-
-  /**
-   * @generated from field: pryon.access.v1.org.IdentityProvider data = 2;
-   */
-  data?: IdentityProvider;
-
-  /**
-   * Required. A comma separated list of fields being updated in this request.
-   * The following fields are updatable:
-   *  data.email_domains
-   *  data.discovery_endpoint
-   *  data.redirect_uri
-   *  data.scopes
-   *  data.disable_auto_create_user
-   *  data.idp_type
-   * Example mask declaration in JSON format:
-   *   updateMask: "data.emailDomains, data.redirectUri"
-   * see https://developers.google.com/protocol-buffers/docs/reference/google.protobuf#fieldmask
-   *
-   * @generated from field: google.protobuf.FieldMask update_mask = 3;
-   */
-  updateMask?: FieldMask;
-};
-
-/**
- * Describes the message pryon.operations.v1.UpdateIdentityProviderRequest.
- * Use `create(UpdateIdentityProviderRequestSchema)` to create a new message.
- */
-export const UpdateIdentityProviderRequestSchema: GenMessage<UpdateIdentityProviderRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 5);
-
-/**
- * @generated from message pryon.operations.v1.GetIdentityProviderResponse
- */
-export type GetIdentityProviderResponse = Message<"pryon.operations.v1.GetIdentityProviderResponse"> & {
-  /**
-   * @generated from field: pryon.common.v1.ResourceMetadata metadata = 1;
-   */
-  metadata?: ResourceMetadata;
-
-  /**
-   * @generated from field: pryon.access.v1.org.IdentityProvider data = 2;
-   */
-  data?: IdentityProvider;
-};
-
-/**
- * Describes the message pryon.operations.v1.GetIdentityProviderResponse.
- * Use `create(GetIdentityProviderResponseSchema)` to create a new message.
- */
-export const GetIdentityProviderResponseSchema: GenMessage<GetIdentityProviderResponse> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 6);
-
-/**
- * @generated from message pryon.operations.v1.CreateOIDCApplicationRequest
- */
-export type CreateOIDCApplicationRequest = Message<"pryon.operations.v1.CreateOIDCApplicationRequest"> & {
-  /**
-   * Required.
-   *
-   * @generated from field: string org_id = 1;
-   */
-  orgId: string;
-
-  /**
-   * @generated from field: pryon.access.v1.org.OIDCApplication data = 2;
-   */
-  data?: OIDCApplication;
-};
-
-/**
- * Describes the message pryon.operations.v1.CreateOIDCApplicationRequest.
- * Use `create(CreateOIDCApplicationRequestSchema)` to create a new message.
- */
-export const CreateOIDCApplicationRequestSchema: GenMessage<CreateOIDCApplicationRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 7);
-
-/**
- * @generated from message pryon.operations.v1.DeleteOIDCApplicationRequest
- */
-export type DeleteOIDCApplicationRequest = Message<"pryon.operations.v1.DeleteOIDCApplicationRequest"> & {
-  /**
-   * Required.
-   *
-   * @generated from field: string org_id = 1;
-   */
-  orgId: string;
-
-  /**
-   * Required.
-   *
-   * @generated from field: string client_id = 2;
-   */
-  clientId: string;
-};
-
-/**
- * Describes the message pryon.operations.v1.DeleteOIDCApplicationRequest.
- * Use `create(DeleteOIDCApplicationRequestSchema)` to create a new message.
- */
-export const DeleteOIDCApplicationRequestSchema: GenMessage<DeleteOIDCApplicationRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 8);
-
-/**
- * @generated from message pryon.operations.v1.GetOIDCApplicationResponse
- */
-export type GetOIDCApplicationResponse = Message<"pryon.operations.v1.GetOIDCApplicationResponse"> & {
-  /**
-   * @generated from field: pryon.common.v1.ResourceMetadata metadata = 1;
-   */
-  metadata?: ResourceMetadata;
-
-  /**
-   * @generated from field: pryon.access.v1.org.OIDCApplication data = 2;
-   */
-  data?: OIDCApplication;
-};
-
-/**
- * Describes the message pryon.operations.v1.GetOIDCApplicationResponse.
- * Use `create(GetOIDCApplicationResponseSchema)` to create a new message.
- */
-export const GetOIDCApplicationResponseSchema: GenMessage<GetOIDCApplicationResponse> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 9);
-
-/**
- * @generated from message pryon.operations.v1.ListOIDCApplicationsRequest
- */
-export type ListOIDCApplicationsRequest = Message<"pryon.operations.v1.ListOIDCApplicationsRequest"> & {
-  /**
-   * Required.
-   *
-   * @generated from field: string org_id = 1;
-   */
-  orgId: string;
-
-  /**
-   * Filter the outputs to only include applications matching this grant. Defaults to UNSPECIFIED which disables this filter.
-   * The REST query parameter is "grant_type" with values given by the OIDCApplication.Grant enumeration.
-   *
-   * @generated from field: pryon.access.v1.org.OIDCApplication.Grant grant_type = 2;
-   */
-  grantType: OIDCApplication_Grant;
-};
-
-/**
- * Describes the message pryon.operations.v1.ListOIDCApplicationsRequest.
- * Use `create(ListOIDCApplicationsRequestSchema)` to create a new message.
- */
-export const ListOIDCApplicationsRequestSchema: GenMessage<ListOIDCApplicationsRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 10);
-
-/**
- * @generated from message pryon.operations.v1.ListOIDCApplicationsResponse
- */
-export type ListOIDCApplicationsResponse = Message<"pryon.operations.v1.ListOIDCApplicationsResponse"> & {
-  /**
-   * @generated from field: pryon.common.v1.CollectionMetadata metadata = 1;
-   */
-  metadata?: CollectionMetadata;
-
-  /**
-   * @generated from field: repeated pryon.access.v1.org.OIDCApplication items = 2;
-   */
-  items: OIDCApplication[];
-
-  /**
-   * Required. Returned for clarity and matches request value.
-   *
-   * @generated from field: string org_id = 3;
-   */
-  orgId: string;
-
-  /**
-   * Required. Returned for clarity and matches request value.
-   *
-   * @generated from field: pryon.access.v1.org.OIDCApplication.Grant grant_type = 4;
-   */
-  grantType: OIDCApplication_Grant;
-};
-
-/**
- * Describes the message pryon.operations.v1.ListOIDCApplicationsResponse.
- * Use `create(ListOIDCApplicationsResponseSchema)` to create a new message.
- */
-export const ListOIDCApplicationsResponseSchema: GenMessage<ListOIDCApplicationsResponse> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 11);
-
-/**
  * @generated from message pryon.operations.v1.CreateOrgAdminUserRequest
  */
 export type CreateOrgAdminUserRequest = Message<"pryon.operations.v1.CreateOrgAdminUserRequest"> & {
@@ -363,7 +117,7 @@ export type CreateOrgAdminUserRequest = Message<"pryon.operations.v1.CreateOrgAd
  * Use `create(CreateOrgAdminUserRequestSchema)` to create a new message.
  */
 export const CreateOrgAdminUserRequestSchema: GenMessage<CreateOrgAdminUserRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 12);
+  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 3);
 
 /**
  * @generated from message pryon.operations.v1.UpdateOrgAdminUserRequest
@@ -400,7 +154,7 @@ export type UpdateOrgAdminUserRequest = Message<"pryon.operations.v1.UpdateOrgAd
  * Use `create(UpdateOrgAdminUserRequestSchema)` to create a new message.
  */
 export const UpdateOrgAdminUserRequestSchema: GenMessage<UpdateOrgAdminUserRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 13);
+  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 4);
 
 /**
  * @generated from message pryon.operations.v1.ListOrgAdminUsersRequest
@@ -426,7 +180,7 @@ export type ListOrgAdminUsersRequest = Message<"pryon.operations.v1.ListOrgAdmin
  * Use `create(ListOrgAdminUsersRequestSchema)` to create a new message.
  */
 export const ListOrgAdminUsersRequestSchema: GenMessage<ListOrgAdminUsersRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 14);
+  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 5);
 
 /**
  * @generated from message pryon.operations.v1.OpsSystemEvent
@@ -459,7 +213,7 @@ export type OpsSystemEvent = Message<"pryon.operations.v1.OpsSystemEvent"> & {
  * Use `create(OpsSystemEventSchema)` to create a new message.
  */
 export const OpsSystemEventSchema: GenMessage<OpsSystemEvent> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 15);
+  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 6);
 
 /**
  * @generated from enum pryon.operations.v1.OpsSystemEvent.Distribution
@@ -491,7 +245,7 @@ export enum OpsSystemEvent_Distribution {
  * Describes the enum pryon.operations.v1.OpsSystemEvent.Distribution.
  */
 export const OpsSystemEvent_DistributionSchema: GenEnum<OpsSystemEvent_Distribution> = /*@__PURE__*/
-  enumDesc(file_pryon_api_ext_access_v1_operations_operations, 15, 0);
+  enumDesc(file_pryon_api_ext_access_v1_operations_operations, 6, 0);
 
 /**
  * @generated from message pryon.operations.v1.GetOpsSystemEventRequest
@@ -510,7 +264,7 @@ export type GetOpsSystemEventRequest = Message<"pryon.operations.v1.GetOpsSystem
  * Use `create(GetOpsSystemEventRequestSchema)` to create a new message.
  */
 export const GetOpsSystemEventRequestSchema: GenMessage<GetOpsSystemEventRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 16);
+  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 7);
 
 /**
  * @generated from message pryon.operations.v1.GetOpsSystemEventResponse
@@ -532,7 +286,7 @@ export type GetOpsSystemEventResponse = Message<"pryon.operations.v1.GetOpsSyste
  * Use `create(GetOpsSystemEventResponseSchema)` to create a new message.
  */
 export const GetOpsSystemEventResponseSchema: GenMessage<GetOpsSystemEventResponse> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 17);
+  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 8);
 
 /**
  * @generated from message pryon.operations.v1.CreateOpsSystemEventRequest
@@ -551,7 +305,7 @@ export type CreateOpsSystemEventRequest = Message<"pryon.operations.v1.CreateOps
  * Use `create(CreateOpsSystemEventRequestSchema)` to create a new message.
  */
 export const CreateOpsSystemEventRequestSchema: GenMessage<CreateOpsSystemEventRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 18);
+  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 9);
 
 /**
  * @generated from message pryon.operations.v1.UpdateOpsSystemEventRequest
@@ -589,7 +343,7 @@ export type UpdateOpsSystemEventRequest = Message<"pryon.operations.v1.UpdateOps
  * Use `create(UpdateOpsSystemEventRequestSchema)` to create a new message.
  */
 export const UpdateOpsSystemEventRequestSchema: GenMessage<UpdateOpsSystemEventRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 19);
+  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 10);
 
 /**
  * @generated from message pryon.operations.v1.DeleteOpsSystemEventRequest
@@ -608,7 +362,7 @@ export type DeleteOpsSystemEventRequest = Message<"pryon.operations.v1.DeleteOps
  * Use `create(DeleteOpsSystemEventRequestSchema)` to create a new message.
  */
 export const DeleteOpsSystemEventRequestSchema: GenMessage<DeleteOpsSystemEventRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 20);
+  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 11);
 
 /**
  * @generated from message pryon.operations.v1.ListOpsSystemEventsRequest
@@ -621,7 +375,7 @@ export type ListOpsSystemEventsRequest = Message<"pryon.operations.v1.ListOpsSys
  * Use `create(ListOpsSystemEventsRequestSchema)` to create a new message.
  */
 export const ListOpsSystemEventsRequestSchema: GenMessage<ListOpsSystemEventsRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 21);
+  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 12);
 
 /**
  * Ordered by create_time desc (most recent to oldest).
@@ -645,7 +399,7 @@ export type ListOpsSystemEventsResponse = Message<"pryon.operations.v1.ListOpsSy
  * Use `create(ListOpsSystemEventsResponseSchema)` to create a new message.
  */
 export const ListOpsSystemEventsResponseSchema: GenMessage<ListOpsSystemEventsResponse> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 22);
+  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 13);
 
 /**
  * @generated from message pryon.operations.v1.CreateOrgSolutionRequest
@@ -671,7 +425,7 @@ export type CreateOrgSolutionRequest = Message<"pryon.operations.v1.CreateOrgSol
  * Use `create(CreateOrgSolutionRequestSchema)` to create a new message.
  */
 export const CreateOrgSolutionRequestSchema: GenMessage<CreateOrgSolutionRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 23);
+  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 14);
 
 /**
  * @generated from message pryon.operations.v1.GetOrgSolutionRequest
@@ -697,7 +451,7 @@ export type GetOrgSolutionRequest = Message<"pryon.operations.v1.GetOrgSolutionR
  * Use `create(GetOrgSolutionRequestSchema)` to create a new message.
  */
 export const GetOrgSolutionRequestSchema: GenMessage<GetOrgSolutionRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 24);
+  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 15);
 
 /**
  * @generated from message pryon.operations.v1.UpdateOrgSolutionRequest
@@ -734,7 +488,7 @@ export type UpdateOrgSolutionRequest = Message<"pryon.operations.v1.UpdateOrgSol
  * Use `create(UpdateOrgSolutionRequestSchema)` to create a new message.
  */
 export const UpdateOrgSolutionRequestSchema: GenMessage<UpdateOrgSolutionRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 25);
+  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 16);
 
 /**
  * @generated from message pryon.operations.v1.DeleteOrgSolutionRequest
@@ -760,7 +514,7 @@ export type DeleteOrgSolutionRequest = Message<"pryon.operations.v1.DeleteOrgSol
  * Use `create(DeleteOrgSolutionRequestSchema)` to create a new message.
  */
 export const DeleteOrgSolutionRequestSchema: GenMessage<DeleteOrgSolutionRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 26);
+  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 17);
 
 /**
  * @generated from message pryon.operations.v1.ListOrgSolutionsRequest
@@ -794,7 +548,7 @@ export type ListOrgSolutionsRequest = Message<"pryon.operations.v1.ListOrgSoluti
  * Use `create(ListOrgSolutionsRequestSchema)` to create a new message.
  */
 export const ListOrgSolutionsRequestSchema: GenMessage<ListOrgSolutionsRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 27);
+  messageDesc(file_pryon_api_ext_access_v1_operations_operations, 18);
 
 /**
  * Service that implements Pryon service operator scoped APIs.
@@ -845,69 +599,6 @@ export const Operations: GenService<{
     methodKind: "unary";
     input: typeof ListOrganizationsRequestSchema;
     output: typeof ListOrganizationsResponseSchema;
-  },
-  /**
-   * CreateIdentityProvider adds the OIDC provider information allowing users of an org to authenticate with Pryon.
-   *
-   * @generated from rpc pryon.operations.v1.Operations.CreateIdentityProvider
-   */
-  createIdentityProvider: {
-    methodKind: "unary";
-    input: typeof CreateIdentityProviderRequestSchema;
-    output: typeof GetIdentityProviderResponseSchema;
-  },
-  /**
-   * GetIdentityProvider retrieves the IDP resource associated with every customer organization.
-   *
-   * @generated from rpc pryon.operations.v1.Operations.GetIdentityProvider
-   */
-  getIdentityProvider: {
-    methodKind: "unary";
-    input: typeof GetIdentityProviderRequestSchema;
-    output: typeof GetIdentityProviderResponseSchema;
-  },
-  /**
-   * UpdateIdentityProvider alows for changing of an org's authentication information.
-   * Operators should be careful with updating an active organization's IDP information. Existing user sessions relying on cached tokens may be immediately impacted.
-   *
-   * @generated from rpc pryon.operations.v1.Operations.UpdateIdentityProvider
-   */
-  updateIdentityProvider: {
-    methodKind: "unary";
-    input: typeof UpdateIdentityProviderRequestSchema;
-    output: typeof GetIdentityProviderResponseSchema;
-  },
-  /**
-   * CreateOIDCApplication registers known OIDC client information with Pryon in order to facilitate authentication token flow. Clients must first be configured with an Identity Provider before they can function in Pryon.
-   * In order to enable human user authentication flows an organization must be configured with a grant specific application. See your Identity Provider's documentation. Only one AUTHORIZATION_CODE grant application may be declared per org.
-   * A Pryon user will automatically be created for all CLIENT_CREDENTIALS (m2m) applications and will appear in the organization's user list alongside other known users.
-   *
-   * @generated from rpc pryon.operations.v1.Operations.CreateOIDCApplication
-   */
-  createOIDCApplication: {
-    methodKind: "unary";
-    input: typeof CreateOIDCApplicationRequestSchema;
-    output: typeof GetOIDCApplicationResponseSchema;
-  },
-  /**
-   * DeleteOIDCApplication removes a OIDC client application from the list of apps allowed to authenticate with Pryon effective immediately.
-   *
-   * @generated from rpc pryon.operations.v1.Operations.DeleteOIDCApplication
-   */
-  deleteOIDCApplication: {
-    methodKind: "unary";
-    input: typeof DeleteOIDCApplicationRequestSchema;
-    output: typeof EmptySchema;
-  },
-  /**
-   * ListOIDCApplications enumerates the registered OAuth applications by organization. The list can be filtered by grant type.
-   *
-   * @generated from rpc pryon.operations.v1.Operations.ListOIDCApplications
-   */
-  listOIDCApplications: {
-    methodKind: "unary";
-    input: typeof ListOIDCApplicationsRequestSchema;
-    output: typeof ListOIDCApplicationsResponseSchema;
   },
   /**
    * CreateOrgAdminUser allows creation of org users in admin role. Useful when setting up an organization from scratch. An administrator must exist before they can add others and interact with the external Pryon API.

@@ -6,7 +6,7 @@ import type { GenEnum, GenFile, GenMessage, GenService } from "@bufbuild/protobu
 import type { JsonObject, Message } from "@bufbuild/protobuf";
 import type { CollectionMetadata, ResourceMetadata } from "../../../ext/common/v1alpha1/resource_metadata_pb.js";
 import type { EmptySchema, FieldMask } from "@bufbuild/protobuf/wkt";
-import type { ExchangeInputFilter, MetadataFilter } from "../../../ext/conversation/v1alpha1/exchange_pb.js";
+import type { ExchangeInputFilter, MetadataFilter, RetrievalRuntimeConfiguration } from "../../../ext/conversation/v1alpha1/exchange_pb.js";
 import type { Content, ContentGroup } from "../../../ext/knowledge/content/v1alpha1/content_pb.js";
 import type { BoundingBox, SectionBoundingBox } from "../../vision/v1alpha1/vision_pb.js";
 import type { DataSourceMetadata } from "../../../ext/knowledge/content/v1alpha1/content_extract_pb.js";
@@ -590,6 +590,13 @@ export declare type ExchangeRequestData = Message<"pryon.int.oe.v1alpha1.Exchang
    * @generated from field: pryon.int.oe.v1alpha1.ExchangeInput input = 1;
    */
   input?: ExchangeInput;
+
+  /**
+   * Optional. Set IR configurations for CreateExchangeRequest
+   *
+   * @generated from field: pryon.conversation.v1alpha1.RetrievalRuntimeConfiguration retrieval_config = 2;
+   */
+  retrievalConfig?: RetrievalRuntimeConfiguration;
 };
 
 /**

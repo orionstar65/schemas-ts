@@ -9,31 +9,60 @@ import type { FieldMask } from "@bufbuild/protobuf/wkt";
 import { file_google_protobuf_field_mask } from "@bufbuild/protobuf/wkt";
 import type { CollectionMetadata, ResourceMetadata } from "../../../../common/v1/resource_metadata_pb.js";
 import { file_pryon_api_ext_common_v1_resource_metadata } from "../../../../common/v1/resource_metadata_pb.js";
+import type { OIDCApplication } from "../../org/idp_pb.js";
+import { file_pryon_api_ext_access_v1_org_idp } from "../../org/idp_pb.js";
 import type { Message } from "@bufbuild/protobuf";
 
 /**
  * Describes the file pryon/api/ext/access/v1/orgs/idps/idps.proto.
  */
 export const file_pryon_api_ext_access_v1_orgs_idps_idps: GenFile = /*@__PURE__*/
-  fileDesc("Cixwcnlvbi9hcGkvZXh0L2FjY2Vzcy92MS9vcmdzL2lkcHMvaWRwcy5wcm90bxIZcHJ5b24uYWNjZXNzLnYxLm9yZ3MuaWRwcyJXChNPcmdJZGVudGl0eVByb3ZpZGVyEg4KBm9yZ19pZBgBIAEoCRIOCgZpZHBfaWQYAiABKAkSIAoYZGlzYWJsZV9hdXRvX2NyZWF0ZV91c2VyGAMgASgIIuYBCiBDcmVhdGVPcmdJZGVudGl0eVByb3ZpZGVyUmVxdWVzdBIOCgZvcmdfaWQYASABKAkSDgoGaWRwX2lkGAIgASgJEmMKBGRhdGEYAyABKAsyVS5wcnlvbi5hY2Nlc3MudjEub3Jncy5pZHBzLkNyZWF0ZU9yZ0lkZW50aXR5UHJvdmlkZXJSZXF1ZXN0LkNyZWF0ZU9yZ0lkZW50aXR5UHJvdmlkZXIaPQoZQ3JlYXRlT3JnSWRlbnRpdHlQcm92aWRlchIgChhkaXNhYmxlX2F1dG9fY3JlYXRlX3VzZXIYASABKAgiPwodR2V0T3JnSWRlbnRpdHlQcm92aWRlclJlcXVlc3QSDgoGb3JnX2lkGAEgASgJEg4KBmlkcF9pZBgCIAEoCSKXAgogVXBkYXRlT3JnSWRlbnRpdHlQcm92aWRlclJlcXVlc3QSDgoGb3JnX2lkGAEgASgJEg4KBmlkcF9pZBgCIAEoCRJjCgRkYXRhGAMgASgLMlUucHJ5b24uYWNjZXNzLnYxLm9yZ3MuaWRwcy5VcGRhdGVPcmdJZGVudGl0eVByb3ZpZGVyUmVxdWVzdC5VcGRhdGVPcmdJZGVudGl0eVByb3ZpZGVyEi8KC3VwZGF0ZV9tYXNrGAQgASgLMhouZ29vZ2xlLnByb3RvYnVmLkZpZWxkTWFzaxo9ChlVcGRhdGVPcmdJZGVudGl0eVByb3ZpZGVyEiAKGGRpc2FibGVfYXV0b19jcmVhdGVfdXNlchgBIAEoCCKTAQoeR2V0T3JnSWRlbnRpdHlQcm92aWRlclJlc3BvbnNlEjMKCG1ldGFkYXRhGAEgASgLMiEucHJ5b24uY29tbW9uLnYxLlJlc291cmNlTWV0YWRhdGESPAoEZGF0YRgCIAEoCzIuLnByeW9uLmFjY2Vzcy52MS5vcmdzLmlkcHMuT3JnSWRlbnRpdHlQcm92aWRlciIwCh5MaXN0T3JnSWRlbnRpdHlQcm92aWRlclJlcXVlc3QSDgoGb3JnX2lkGAEgASgJIpcBCh9MaXN0T3JnSWRlbnRpdHlQcm92aWRlclJlc3BvbnNlEjUKCG1ldGFkYXRhGAEgASgLMiMucHJ5b24uY29tbW9uLnYxLkNvbGxlY3Rpb25NZXRhZGF0YRI9CgVpdGVtcxgCIAMoCzIuLnByeW9uLmFjY2Vzcy52MS5vcmdzLmlkcHMuT3JnSWRlbnRpdHlQcm92aWRlciJCCiBEZWxldGVPcmdJZGVudGl0eVByb3ZpZGVyUmVxdWVzdBIOCgZvcmdfaWQYASABKAkSDgoGaWRwX2lkGAIgASgJIiMKIURlbGV0ZU9yZ0lkZW50aXR5UHJvdmlkZXJSZXNwb25zZTL3BwoUT3JnSWRlbnRpdHlQcm92aWRlcnMSwQEKGUNyZWF0ZU9yZ0lkZW50aXR5UHJvdmlkZXISOy5wcnlvbi5hY2Nlc3MudjEub3Jncy5pZHBzLkNyZWF0ZU9yZ0lkZW50aXR5UHJvdmlkZXJSZXF1ZXN0GjkucHJ5b24uYWNjZXNzLnYxLm9yZ3MuaWRwcy5HZXRPcmdJZGVudGl0eVByb3ZpZGVyUmVzcG9uc2UiLILT5JMCJjoBKiIhL2FwaS9hY2Nlc3MvdjEvb3Jncy97b3JnX2lkfS9pZHBzEsoBChlVcGRhdGVPcmdJZGVudGl0eVByb3ZpZGVyEjsucHJ5b24uYWNjZXNzLnYxLm9yZ3MuaWRwcy5VcGRhdGVPcmdJZGVudGl0eVByb3ZpZGVyUmVxdWVzdBo5LnByeW9uLmFjY2Vzcy52MS5vcmdzLmlkcHMuR2V0T3JnSWRlbnRpdHlQcm92aWRlclJlc3BvbnNlIjWC0+STAi86ASoyKi9hcGkvYWNjZXNzL3YxL29yZ3Mve29yZ19pZH0vaWRwcy97aWRwX2lkfRK8AQoYTGlzdE9yZ0lkZW50aXR5UHJvdmlkZXJzEjkucHJ5b24uYWNjZXNzLnYxLm9yZ3MuaWRwcy5MaXN0T3JnSWRlbnRpdHlQcm92aWRlclJlcXVlc3QaOi5wcnlvbi5hY2Nlc3MudjEub3Jncy5pZHBzLkxpc3RPcmdJZGVudGl0eVByb3ZpZGVyUmVzcG9uc2UiKYLT5JMCIxIhL2FwaS9hY2Nlc3MvdjEvb3Jncy97b3JnX2lkfS9pZHBzEsEBChZHZXRPcmdJZGVudGl0eVByb3ZpZGVyEjgucHJ5b24uYWNjZXNzLnYxLm9yZ3MuaWRwcy5HZXRPcmdJZGVudGl0eVByb3ZpZGVyUmVxdWVzdBo5LnByeW9uLmFjY2Vzcy52MS5vcmdzLmlkcHMuR2V0T3JnSWRlbnRpdHlQcm92aWRlclJlc3BvbnNlIjKC0+STAiwSKi9hcGkvYWNjZXNzL3YxL29yZ3Mve29yZ19pZH0vaWRwcy97aWRwX2lkfRLKAQoZRGVsZXRlT3JnSWRlbnRpdHlQcm92aWRlchI7LnByeW9uLmFjY2Vzcy52MS5vcmdzLmlkcHMuRGVsZXRlT3JnSWRlbnRpdHlQcm92aWRlclJlcXVlc3QaPC5wcnlvbi5hY2Nlc3MudjEub3Jncy5pZHBzLkRlbGV0ZU9yZ0lkZW50aXR5UHJvdmlkZXJSZXNwb25zZSIygtPkkwIsKiovYXBpL2FjY2Vzcy92MS9vcmdzL3tvcmdfaWR9L2lkcHMve2lkcF9pZH1CY1phYml0YnVja2V0Lm9yZy9wcnlvbmluYy9hcGktc2NoZW1hL2dlbi9wYi1nby9wcnlvbi9hcGkvZXh0L2FjY2Vzcy92MS9vcmdzL2lkcHM7ZXh0YWNjZXNzb3Jnc2lkcHN2MWIGcHJvdG8z", [file_upstream_google_api_annotations, file_google_protobuf_field_mask, file_pryon_api_ext_common_v1_resource_metadata]);
+  fileDesc("Cixwcnlvbi9hcGkvZXh0L2FjY2Vzcy92MS9vcmdzL2lkcHMvaWRwcy5wcm90bxIZcHJ5b24uYWNjZXNzLnYxLm9yZ3MuaWRwcyLCAQoXT3JnSWRlbnRpdHlQcm92aWRlckl0ZW0SMwoIbWV0YWRhdGEYASABKAsyIS5wcnlvbi5jb21tb24udjEuUmVzb3VyY2VNZXRhZGF0YRI7CgNpZHAYAiABKAsyLi5wcnlvbi5hY2Nlc3MudjEub3Jncy5pZHBzLk9yZ0lkZW50aXR5UHJvdmlkZXISNQoHY2xpZW50cxgDIAMoCzIkLnByeW9uLmFjY2Vzcy52MS5vcmcuT0lEQ0FwcGxpY2F0aW9uIr8BChNPcmdJZGVudGl0eVByb3ZpZGVyEg4KBmlkcF9pZBgBIAEoCRIOCgZvcmdfaWQYAiABKAkSIAoYZGlzYWJsZV9hdXRvX2NyZWF0ZV91c2VyGAMgASgIEhUKDWVtYWlsX2RvbWFpbnMYBCADKAkSFQoNZGlzY292ZXJ5X3VyaRgFIAEoCRISCgppc3N1ZXJfdXJpGAYgASgJEg4KBnNjb3BlcxgHIAMoCRIUCgxkaXNwbGF5X25hbWUYCCABKAki5gEKIENyZWF0ZU9yZ0lkZW50aXR5UHJvdmlkZXJSZXF1ZXN0Eg4KBm9yZ19pZBgBIAEoCRIOCgZpZHBfaWQYAiABKAkSYwoEZGF0YRgDIAEoCzJVLnByeW9uLmFjY2Vzcy52MS5vcmdzLmlkcHMuQ3JlYXRlT3JnSWRlbnRpdHlQcm92aWRlclJlcXVlc3QuQ3JlYXRlT3JnSWRlbnRpdHlQcm92aWRlcho9ChlDcmVhdGVPcmdJZGVudGl0eVByb3ZpZGVyEiAKGGRpc2FibGVfYXV0b19jcmVhdGVfdXNlchgBIAEoCCI/Ch1HZXRPcmdJZGVudGl0eVByb3ZpZGVyUmVxdWVzdBIOCgZvcmdfaWQYASABKAkSDgoGaWRwX2lkGAIgASgJIpcCCiBVcGRhdGVPcmdJZGVudGl0eVByb3ZpZGVyUmVxdWVzdBIOCgZvcmdfaWQYASABKAkSDgoGaWRwX2lkGAIgASgJEmMKBGRhdGEYAyABKAsyVS5wcnlvbi5hY2Nlc3MudjEub3Jncy5pZHBzLlVwZGF0ZU9yZ0lkZW50aXR5UHJvdmlkZXJSZXF1ZXN0LlVwZGF0ZU9yZ0lkZW50aXR5UHJvdmlkZXISLwoLdXBkYXRlX21hc2sYBCABKAsyGi5nb29nbGUucHJvdG9idWYuRmllbGRNYXNrGj0KGVVwZGF0ZU9yZ0lkZW50aXR5UHJvdmlkZXISIAoYZGlzYWJsZV9hdXRvX2NyZWF0ZV91c2VyGAEgASgIIpMBCh5HZXRPcmdJZGVudGl0eVByb3ZpZGVyUmVzcG9uc2USMwoIbWV0YWRhdGEYASABKAsyIS5wcnlvbi5jb21tb24udjEuUmVzb3VyY2VNZXRhZGF0YRI8CgRkYXRhGAIgASgLMi4ucHJ5b24uYWNjZXNzLnYxLm9yZ3MuaWRwcy5PcmdJZGVudGl0eVByb3ZpZGVyIlcKHkxpc3RPcmdJZGVudGl0eVByb3ZpZGVyUmVxdWVzdBIOCgZvcmdfaWQYASABKAkSEQoJcGFnZV9zaXplGAIgASgFEhIKCnBhZ2VfdG9rZW4YAyABKAkitAEKH0xpc3RPcmdJZGVudGl0eVByb3ZpZGVyUmVzcG9uc2USNQoIbWV0YWRhdGEYASABKAsyIy5wcnlvbi5jb21tb24udjEuQ29sbGVjdGlvbk1ldGFkYXRhEkEKBWl0ZW1zGAIgAygLMjIucHJ5b24uYWNjZXNzLnYxLm9yZ3MuaWRwcy5PcmdJZGVudGl0eVByb3ZpZGVySXRlbRIXCg9uZXh0X3BhZ2VfdG9rZW4YAyABKAkiVwogRGVsZXRlT3JnSWRlbnRpdHlQcm92aWRlclJlcXVlc3QSDgoGb3JnX2lkGAEgASgJEg4KBmlkcF9pZBgCIAEoCRITCgtkZWxldGVfYXBwcxgDIAEoCCIjCiFEZWxldGVPcmdJZGVudGl0eVByb3ZpZGVyUmVzcG9uc2Uy9wcKFE9yZ0lkZW50aXR5UHJvdmlkZXJzEsEBChlDcmVhdGVPcmdJZGVudGl0eVByb3ZpZGVyEjsucHJ5b24uYWNjZXNzLnYxLm9yZ3MuaWRwcy5DcmVhdGVPcmdJZGVudGl0eVByb3ZpZGVyUmVxdWVzdBo5LnByeW9uLmFjY2Vzcy52MS5vcmdzLmlkcHMuR2V0T3JnSWRlbnRpdHlQcm92aWRlclJlc3BvbnNlIiyC0+STAiY6ASoiIS9hcGkvYWNjZXNzL3YxL29yZ3Mve29yZ19pZH0vaWRwcxLKAQoZVXBkYXRlT3JnSWRlbnRpdHlQcm92aWRlchI7LnByeW9uLmFjY2Vzcy52MS5vcmdzLmlkcHMuVXBkYXRlT3JnSWRlbnRpdHlQcm92aWRlclJlcXVlc3QaOS5wcnlvbi5hY2Nlc3MudjEub3Jncy5pZHBzLkdldE9yZ0lkZW50aXR5UHJvdmlkZXJSZXNwb25zZSI1gtPkkwIvOgEqMiovYXBpL2FjY2Vzcy92MS9vcmdzL3tvcmdfaWR9L2lkcHMve2lkcF9pZH0SvAEKGExpc3RPcmdJZGVudGl0eVByb3ZpZGVycxI5LnByeW9uLmFjY2Vzcy52MS5vcmdzLmlkcHMuTGlzdE9yZ0lkZW50aXR5UHJvdmlkZXJSZXF1ZXN0GjoucHJ5b24uYWNjZXNzLnYxLm9yZ3MuaWRwcy5MaXN0T3JnSWRlbnRpdHlQcm92aWRlclJlc3BvbnNlIimC0+STAiMSIS9hcGkvYWNjZXNzL3YxL29yZ3Mve29yZ19pZH0vaWRwcxLBAQoWR2V0T3JnSWRlbnRpdHlQcm92aWRlchI4LnByeW9uLmFjY2Vzcy52MS5vcmdzLmlkcHMuR2V0T3JnSWRlbnRpdHlQcm92aWRlclJlcXVlc3QaOS5wcnlvbi5hY2Nlc3MudjEub3Jncy5pZHBzLkdldE9yZ0lkZW50aXR5UHJvdmlkZXJSZXNwb25zZSIygtPkkwIsEiovYXBpL2FjY2Vzcy92MS9vcmdzL3tvcmdfaWR9L2lkcHMve2lkcF9pZH0SygEKGURlbGV0ZU9yZ0lkZW50aXR5UHJvdmlkZXISOy5wcnlvbi5hY2Nlc3MudjEub3Jncy5pZHBzLkRlbGV0ZU9yZ0lkZW50aXR5UHJvdmlkZXJSZXF1ZXN0GjwucHJ5b24uYWNjZXNzLnYxLm9yZ3MuaWRwcy5EZWxldGVPcmdJZGVudGl0eVByb3ZpZGVyUmVzcG9uc2UiMoLT5JMCLCoqL2FwaS9hY2Nlc3MvdjEvb3Jncy97b3JnX2lkfS9pZHBzL3tpZHBfaWR9QmNaYWJpdGJ1Y2tldC5vcmcvcHJ5b25pbmMvYXBpLXNjaGVtYS9nZW4vcGItZ28vcHJ5b24vYXBpL2V4dC9hY2Nlc3MvdjEvb3Jncy9pZHBzO2V4dGFjY2Vzc29yZ3NpZHBzdjFiBnByb3RvMw", [file_upstream_google_api_annotations, file_google_protobuf_field_mask, file_pryon_api_ext_common_v1_resource_metadata, file_pryon_api_ext_access_v1_org_idp]);
+
+/**
+ * @generated from message pryon.access.v1.orgs.idps.OrgIdentityProviderItem
+ */
+export type OrgIdentityProviderItem = Message<"pryon.access.v1.orgs.idps.OrgIdentityProviderItem"> & {
+  /**
+   * @generated from field: pryon.common.v1.ResourceMetadata metadata = 1;
+   */
+  metadata?: ResourceMetadata;
+
+  /**
+   * @generated from field: pryon.access.v1.orgs.idps.OrgIdentityProvider idp = 2;
+   */
+  idp?: OrgIdentityProvider;
+
+  /**
+   * @generated from field: repeated pryon.access.v1.org.OIDCApplication clients = 3;
+   */
+  clients: OIDCApplication[];
+};
+
+/**
+ * Describes the message pryon.access.v1.orgs.idps.OrgIdentityProviderItem.
+ * Use `create(OrgIdentityProviderItemSchema)` to create a new message.
+ */
+export const OrgIdentityProviderItemSchema: GenMessage<OrgIdentityProviderItem> = /*@__PURE__*/
+  messageDesc(file_pryon_api_ext_access_v1_orgs_idps_idps, 0);
 
 /**
  * @generated from message pryon.access.v1.orgs.idps.OrgIdentityProvider
  */
 export type OrgIdentityProvider = Message<"pryon.access.v1.orgs.idps.OrgIdentityProvider"> & {
   /**
-   * Required.
+   * Required. The idp_id is generated server side from OIDC connect configuration. Ignored on create and immutable after.
    *
-   * @generated from field: string org_id = 1;
-   */
-  orgId: string;
-
-  /**
-   * Required
-   *
-   * @generated from field: string idp_id = 2;
+   * @generated from field: string idp_id = 1;
    */
   idpId: string;
+
+  /**
+   * Required.
+   *
+   * @generated from field: string org_id = 2;
+   */
+  orgId: string;
 
   /**
    * ”Controls creation of user records on first login. Set to true if valid system users will be added manually at a later time. Defaults to false.”
@@ -41,6 +70,44 @@ export type OrgIdentityProvider = Message<"pryon.access.v1.orgs.idps.OrgIdentity
    * @generated from field: bool disable_auto_create_user = 3;
    */
   disableAutoCreateUser: boolean;
+
+  /**
+   * Required. Email domains that can be used to authenticate users belonging to this org (e.g. pryon.com, pryoninc.com).
+   * Provides disambiguation capabilities between different organizations.
+   *
+   * @generated from field: repeated string email_domains = 4;
+   */
+  emailDomains: string[];
+
+  /**
+   * Required. The well-known open id discovery endpoint.
+   * Example: https://login.pryon.net/.well-known/openid-configuration
+   *
+   * @generated from field: string discovery_uri = 5;
+   */
+  discoveryUri: string;
+
+  /**
+   * Required. The OAuth2 issuer url.
+   * Example: https://pryon-dev.auth0.com/
+   *
+   * @generated from field: string issuer_uri = 6;
+   */
+  issuerUri: string;
+
+  /**
+   * The OAuth2 scopes supported in token claims.
+   *
+   * @generated from field: repeated string scopes = 7;
+   */
+  scopes: string[];
+
+  /**
+   * Display name
+   *
+   * @generated from field: string display_name = 8;
+   */
+  displayName: string;
 };
 
 /**
@@ -48,7 +115,7 @@ export type OrgIdentityProvider = Message<"pryon.access.v1.orgs.idps.OrgIdentity
  * Use `create(OrgIdentityProviderSchema)` to create a new message.
  */
 export const OrgIdentityProviderSchema: GenMessage<OrgIdentityProvider> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_orgs_idps_idps, 0);
+  messageDesc(file_pryon_api_ext_access_v1_orgs_idps_idps, 1);
 
 /**
  * @generated from message pryon.access.v1.orgs.idps.CreateOrgIdentityProviderRequest
@@ -79,7 +146,7 @@ export type CreateOrgIdentityProviderRequest = Message<"pryon.access.v1.orgs.idp
  * Use `create(CreateOrgIdentityProviderRequestSchema)` to create a new message.
  */
 export const CreateOrgIdentityProviderRequestSchema: GenMessage<CreateOrgIdentityProviderRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_orgs_idps_idps, 1);
+  messageDesc(file_pryon_api_ext_access_v1_orgs_idps_idps, 2);
 
 /**
  * @generated from message pryon.access.v1.orgs.idps.CreateOrgIdentityProviderRequest.CreateOrgIdentityProvider
@@ -98,7 +165,7 @@ export type CreateOrgIdentityProviderRequest_CreateOrgIdentityProvider = Message
  * Use `create(CreateOrgIdentityProviderRequest_CreateOrgIdentityProviderSchema)` to create a new message.
  */
 export const CreateOrgIdentityProviderRequest_CreateOrgIdentityProviderSchema: GenMessage<CreateOrgIdentityProviderRequest_CreateOrgIdentityProvider> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_orgs_idps_idps, 1, 0);
+  messageDesc(file_pryon_api_ext_access_v1_orgs_idps_idps, 2, 0);
 
 /**
  * @generated from message pryon.access.v1.orgs.idps.GetOrgIdentityProviderRequest
@@ -124,7 +191,7 @@ export type GetOrgIdentityProviderRequest = Message<"pryon.access.v1.orgs.idps.G
  * Use `create(GetOrgIdentityProviderRequestSchema)` to create a new message.
  */
 export const GetOrgIdentityProviderRequestSchema: GenMessage<GetOrgIdentityProviderRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_orgs_idps_idps, 2);
+  messageDesc(file_pryon_api_ext_access_v1_orgs_idps_idps, 3);
 
 /**
  * @generated from message pryon.access.v1.orgs.idps.UpdateOrgIdentityProviderRequest
@@ -167,7 +234,7 @@ export type UpdateOrgIdentityProviderRequest = Message<"pryon.access.v1.orgs.idp
  * Use `create(UpdateOrgIdentityProviderRequestSchema)` to create a new message.
  */
 export const UpdateOrgIdentityProviderRequestSchema: GenMessage<UpdateOrgIdentityProviderRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_orgs_idps_idps, 3);
+  messageDesc(file_pryon_api_ext_access_v1_orgs_idps_idps, 4);
 
 /**
  * @generated from message pryon.access.v1.orgs.idps.UpdateOrgIdentityProviderRequest.UpdateOrgIdentityProvider
@@ -186,7 +253,7 @@ export type UpdateOrgIdentityProviderRequest_UpdateOrgIdentityProvider = Message
  * Use `create(UpdateOrgIdentityProviderRequest_UpdateOrgIdentityProviderSchema)` to create a new message.
  */
 export const UpdateOrgIdentityProviderRequest_UpdateOrgIdentityProviderSchema: GenMessage<UpdateOrgIdentityProviderRequest_UpdateOrgIdentityProvider> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_orgs_idps_idps, 3, 0);
+  messageDesc(file_pryon_api_ext_access_v1_orgs_idps_idps, 4, 0);
 
 /**
  * @generated from message pryon.access.v1.orgs.idps.GetOrgIdentityProviderResponse
@@ -208,7 +275,7 @@ export type GetOrgIdentityProviderResponse = Message<"pryon.access.v1.orgs.idps.
  * Use `create(GetOrgIdentityProviderResponseSchema)` to create a new message.
  */
 export const GetOrgIdentityProviderResponseSchema: GenMessage<GetOrgIdentityProviderResponse> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_orgs_idps_idps, 4);
+  messageDesc(file_pryon_api_ext_access_v1_orgs_idps_idps, 5);
 
 /**
  * @generated from message pryon.access.v1.orgs.idps.ListOrgIdentityProviderRequest
@@ -220,6 +287,18 @@ export type ListOrgIdentityProviderRequest = Message<"pryon.access.v1.orgs.idps.
    * @generated from field: string org_id = 1;
    */
   orgId: string;
+
+  /**
+   * pagination
+   *
+   * @generated from field: int32 page_size = 2;
+   */
+  pageSize: number;
+
+  /**
+   * @generated from field: string page_token = 3;
+   */
+  pageToken: string;
 };
 
 /**
@@ -227,7 +306,7 @@ export type ListOrgIdentityProviderRequest = Message<"pryon.access.v1.orgs.idps.
  * Use `create(ListOrgIdentityProviderRequestSchema)` to create a new message.
  */
 export const ListOrgIdentityProviderRequestSchema: GenMessage<ListOrgIdentityProviderRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_orgs_idps_idps, 5);
+  messageDesc(file_pryon_api_ext_access_v1_orgs_idps_idps, 6);
 
 /**
  * @generated from message pryon.access.v1.orgs.idps.ListOrgIdentityProviderResponse
@@ -239,9 +318,14 @@ export type ListOrgIdentityProviderResponse = Message<"pryon.access.v1.orgs.idps
   metadata?: CollectionMetadata;
 
   /**
-   * @generated from field: repeated pryon.access.v1.orgs.idps.OrgIdentityProvider items = 2;
+   * @generated from field: repeated pryon.access.v1.orgs.idps.OrgIdentityProviderItem items = 2;
    */
-  items: OrgIdentityProvider[];
+  items: OrgIdentityProviderItem[];
+
+  /**
+   * @generated from field: string next_page_token = 3;
+   */
+  nextPageToken: string;
 };
 
 /**
@@ -249,7 +333,7 @@ export type ListOrgIdentityProviderResponse = Message<"pryon.access.v1.orgs.idps
  * Use `create(ListOrgIdentityProviderResponseSchema)` to create a new message.
  */
 export const ListOrgIdentityProviderResponseSchema: GenMessage<ListOrgIdentityProviderResponse> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_orgs_idps_idps, 6);
+  messageDesc(file_pryon_api_ext_access_v1_orgs_idps_idps, 7);
 
 /**
  * @generated from message pryon.access.v1.orgs.idps.DeleteOrgIdentityProviderRequest
@@ -268,6 +352,13 @@ export type DeleteOrgIdentityProviderRequest = Message<"pryon.access.v1.orgs.idp
    * @generated from field: string idp_id = 2;
    */
   idpId: string;
+
+  /**
+   * Optional query parameter:  If True, will delete any existing Org OIDC Apps for this IDP before deleting the Org IDP
+   *
+   * @generated from field: bool delete_apps = 3;
+   */
+  deleteApps: boolean;
 };
 
 /**
@@ -275,7 +366,7 @@ export type DeleteOrgIdentityProviderRequest = Message<"pryon.access.v1.orgs.idp
  * Use `create(DeleteOrgIdentityProviderRequestSchema)` to create a new message.
  */
 export const DeleteOrgIdentityProviderRequestSchema: GenMessage<DeleteOrgIdentityProviderRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_orgs_idps_idps, 7);
+  messageDesc(file_pryon_api_ext_access_v1_orgs_idps_idps, 8);
 
 /**
  * Standard is to define empty response and not use google.protobuf.Empty
@@ -290,7 +381,7 @@ export type DeleteOrgIdentityProviderResponse = Message<"pryon.access.v1.orgs.id
  * Use `create(DeleteOrgIdentityProviderResponseSchema)` to create a new message.
  */
 export const DeleteOrgIdentityProviderResponseSchema: GenMessage<DeleteOrgIdentityProviderResponse> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_access_v1_orgs_idps_idps, 8);
+  messageDesc(file_pryon_api_ext_access_v1_orgs_idps_idps, 9);
 
 /**
  * This service is used to manage the Organization's IDP configuration
@@ -343,6 +434,7 @@ export const OrgIdentityProviders: GenService<{
   },
   /**
    * DeleteIdentityProvider removes the IDP from the organization.
+   * The Rest API has a `delete_apps` optional query parameter that can be `true` or `false`
    *
    * @generated from rpc pryon.access.v1.orgs.idps.OrgIdentityProviders.DeleteOrgIdentityProvider
    */

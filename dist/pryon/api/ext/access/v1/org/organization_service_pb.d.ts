@@ -8,7 +8,7 @@ import type { CreateIdpDiscoveryRequestSchema, GetIdpDiscoveryResponseSchema, Li
 import type { BatchCreateUserRequestSchema, BatchDeleteUserRequestSchema, CreateUserRequestSchema, GetUserRequestSchema, GetUserResponseSchema, ListUsersRequestSchema, ListUsersResponseSchema, UpdateUserRequestSchema } from "./user_pb.js";
 import type { EmptySchema } from "@bufbuild/protobuf/wkt";
 import type { BatchCreateTeamUserRequestSchema, BatchDeleteTeamUserRequestSchema, CreateTeamRequestSchema, CreateTeamUserRequestSchema, DeleteTeamRequestSchema, DeleteTeamUserRequestSchema, GetTeamRequestSchema, GetTeamResponseSchema, GetTeamUserRequestSchema, GetTeamUserResponseSchema, ListTeamsResponseSchema, ListTeamUsersRequestSchema, ListTeamUsersResponseSchema, UpdateTeamRequestSchema, UpdateTeamUserRequestSchema } from "./team_pb.js";
-import type { GetUserInfoResponseSchema } from "./current_user_pb.js";
+import type { GetUserInfoResponseSchema, GetUserOrgInfoResponseSchema } from "./current_user_pb.js";
 import type { CreateServiceRequestSchema, DeleteServiceRequestSchema, GetServiceRequestSchema, GetServiceResponseSchema, ListIntegrationsResponseSchema, ListServicesRequestSchema, ListServicesResponseSchema, UpdateServiceRequestSchema } from "./service_pb.js";
 import type { GetSolutionRequestSchema, GetSolutionResponseSchema, ListSolutionsRequestSchema, ListSolutionsResponseSchema } from "./solution_pb.js";
 
@@ -242,6 +242,18 @@ export declare const OrganizationService: GenService<{
     methodKind: "unary";
     input: typeof EmptySchema;
     output: typeof GetUserInfoResponseSchema;
+  },
+  /**
+   * A user authenticated with Pryon can request their Pryon Orginization(s) information.
+   * If the Pryon platform cannot validate the user's access grant it will respond with HTTP Unauthorized status.
+   * If the Pryon platform does not accept the user's access grant it will respond with HTTP Forbidden status.
+   *
+   * @generated from rpc pryon.access.v1.org.OrganizationService.GetCurrentUserOrgInfo
+   */
+  getCurrentUserOrgInfo: {
+    methodKind: "unary";
+    input: typeof EmptySchema;
+    output: typeof GetUserOrgInfoResponseSchema;
   },
   /**
    * Anonymous can discover the Identity Provider associated with an email domain or user identified by email address.

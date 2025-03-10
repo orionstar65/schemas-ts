@@ -78,6 +78,13 @@ export declare type PlatformIdentityProvider = Message<"pryon.access.v1.platform
    * @generated from field: repeated string scopes = 8;
    */
   scopes: string[];
+
+  /**
+   * The name shown for this IDP in the UI
+   *
+   * @generated from field: string display_name = 9;
+   */
+  displayName: string;
 };
 
 /**
@@ -91,9 +98,9 @@ export declare const PlatformIdentityProviderSchema: GenMessage<PlatformIdentity
  */
 export declare type CreateIdentityProviderRequest = Message<"pryon.access.v1.platform.idps.CreateIdentityProviderRequest"> & {
   /**
-   * @generated from field: pryon.access.v1.platform.idps.PlatformIdentityProvider data = 2;
+   * @generated from field: pryon.access.v1.platform.idps.CreateIdentityProviderRequest.CreatePlatformIdentityProvider data = 2;
    */
-  data?: PlatformIdentityProvider;
+  data?: CreateIdentityProviderRequest_CreatePlatformIdentityProvider;
 };
 
 /**
@@ -101,6 +108,77 @@ export declare type CreateIdentityProviderRequest = Message<"pryon.access.v1.pla
  * Use `create(CreateIdentityProviderRequestSchema)` to create a new message.
  */
 export declare const CreateIdentityProviderRequestSchema: GenMessage<CreateIdentityProviderRequest>;
+
+/**
+ * @generated from message pryon.access.v1.platform.idps.CreateIdentityProviderRequest.CreatePlatformIdentityProvider
+ */
+export declare type CreateIdentityProviderRequest_CreatePlatformIdentityProvider = Message<"pryon.access.v1.platform.idps.CreateIdentityProviderRequest.CreatePlatformIdentityProvider"> & {
+  /**
+   * Required. The type of the identity provider
+   *
+   * @generated from field: pryon.access.v1.common.PlatformIdentityProviderType idp_type = 1;
+   */
+  idpType: PlatformIdentityProviderType;
+
+  /**
+   * Required. Email domains that can be used to authenticate users belonging to this org (e.g. pryon.com, pryoninc.com).
+   * Provides disambiguation capabilities between different organizations.
+   *
+   * @generated from field: repeated string email_domains = 2;
+   */
+  emailDomains: string[];
+
+  /**
+   * Required. The well-known open id discovery endpoint.
+   * Example: https://login.pryon.net/.well-known/openid-configuration
+   *
+   * @generated from field: string discovery_uri = 3;
+   */
+  discoveryUri: string;
+
+  /**
+   * Required. The OAuth2 issuer url.
+   * Example: https://pryon-dev.auth0.com/
+   *
+   * @generated from field: string issuer_uri = 4;
+   */
+  issuerUri: string;
+
+  /**
+   * Required. The OIDC json web key set descriptor url.
+   * Example: https://dev.okta.com/oauth2/default/v1/keys
+   *
+   * @generated from field: string jwks_uri = 5;
+   */
+  jwksUri: string;
+
+  /**
+   * The redirect URI to supply in the OpenID Connect flow.
+   *
+   * @generated from field: string redirect_uri = 6;
+   */
+  redirectUri: string;
+
+  /**
+   * The OAuth2 scopes supported in token claims.
+   *
+   * @generated from field: repeated string scopes = 7;
+   */
+  scopes: string[];
+
+  /**
+   * Display name
+   *
+   * @generated from field: string display_name = 8;
+   */
+  displayName: string;
+};
+
+/**
+ * Describes the message pryon.access.v1.platform.idps.CreateIdentityProviderRequest.CreatePlatformIdentityProvider.
+ * Use `create(CreateIdentityProviderRequest_CreatePlatformIdentityProviderSchema)` to create a new message.
+ */
+export declare const CreateIdentityProviderRequest_CreatePlatformIdentityProviderSchema: GenMessage<CreateIdentityProviderRequest_CreatePlatformIdentityProvider>;
 
 /**
  * @generated from message pryon.access.v1.platform.idps.GetIdentityProviderRequest
@@ -137,6 +215,7 @@ export declare type UpdateIdentityProviderRequest = Message<"pryon.access.v1.pla
    *  data.discovery_endpoint
    *  data.redirect_uri
    *  data.scopes
+   *  data.display_name
    * Example mask declaration in JSON format:
    *   updateMask: "data.emailDomains, data.redirectUri"
    * see https://developers.google.com/protocol-buffers/docs/reference/google.protobuf#fieldmask
@@ -230,14 +309,6 @@ export declare type DeleteIdentityProviderRequest = Message<"pryon.access.v1.pla
    * @generated from field: string idp_id = 1;
    */
   idpId: string;
-
-  /**
-   * Optional:  If Set will automatically unassociate this IDP from all orgs before removing the IDP.
-   *        If not set, and the IDP is assigned to one or more Orgs, the delete request will be rejected.
-   *
-   * @generated from field: bool auto_remove_from_orgs = 2;
-   */
-  autoRemoveFromOrgs: boolean;
 };
 
 /**
@@ -270,13 +341,6 @@ export declare type ListIdentityProviderOrgsRequest = Message<"pryon.access.v1.p
    * @generated from field: string idp_id = 1;
    */
   idpId: string;
-
-  /**
-   * Required.
-   *
-   * @generated from field: string org_id = 2;
-   */
-  orgId: string;
 };
 
 /**

@@ -61,7 +61,7 @@ export declare type ProcessQueryRequest = Message<"pryon.int.delphi.v1alpha1.Pro
   numQueryRewrite: number;
 
   /**
-   * Number of query synonym expansions
+   * Enable query entity extraction. Default is true.
    *
    * @generated from field: bool enable_query_entity_extraction = 7;
    */
@@ -87,6 +87,13 @@ export declare type ProcessQueryRequest = Message<"pryon.int.delphi.v1alpha1.Pro
    * @generated from field: string qc_encoder_model_id = 10;
    */
   qcEncoderModelId: string;
+
+  /**
+   * Enable query date extraction. Default is false
+   *
+   * @generated from field: bool enable_query_date_extraction = 11;
+   */
+  enableQueryDateExtraction: boolean;
 };
 
 /**

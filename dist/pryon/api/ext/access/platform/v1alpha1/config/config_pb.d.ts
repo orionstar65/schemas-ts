@@ -60,6 +60,10 @@ export declare const GetPlatformConfigResponseSchema: GenMessage<GetPlatformConf
 
 /**
  * The complete list of supported Deployment Flags
+ * NOTES: 
+ * - If neither OFFLINE or DARKSITE are specified, online licensing mode is assumed.  
+ * - Either OFFLINE or DARKSITE can be specified.  Both are not a valid configuration option for licensing mode.
+ * - If both OFFLINE or DARKSITE are specified, in error, the most restrictive configuration will result, ie. DARKSITE 
  *
  * @generated from enum pryon.access.platform.v1alpha1.config.DeploymentTraitFlags
  */
@@ -70,11 +74,18 @@ export enum DeploymentTraitFlags {
   UNSPECIFIED = 0,
 
   /**
-   * When specified indicates that the deployment does not have access to web.  If not specified, online access assumed
+   * When specified indicates that the deployment does not have access to web, but operators can take data in and out of deployment.  
    *
    * @generated from enum value: DEPLOYMENT_TRAIT_FLAGS_OFFLINE = 1;
    */
   OFFLINE = 1,
+
+  /**
+   * When specified indicates that the deployment does not have access to the internet, with the added restriction that data cannot leave the deployment/facility.  
+   *
+   * @generated from enum value: DEPLOYMENT_TRAIT_FLAGS_DARKSITE = 2;
+   */
+  DARKSITE = 2,
 }
 
 /**

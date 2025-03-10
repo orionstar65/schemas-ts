@@ -161,6 +161,18 @@ export declare type ListOrgOIDCApplicationsRequest = Message<"pryon.access.v1.or
    * @generated from field: pryon.access.v1.org.OIDCApplication.Grant grant_type = 3;
    */
   grantType: OIDCApplication_Grant;
+
+  /**
+   * pagination
+   *
+   * @generated from field: int32 page_size = 4;
+   */
+  pageSize: number;
+
+  /**
+   * @generated from field: string page_token = 5;
+   */
+  pageToken: string;
 };
 
 /**
@@ -189,6 +201,13 @@ export declare type ListOrgOIDCApplicationsResponse = Message<"pryon.access.v1.o
    * @generated from field: repeated pryon.access.v1.org.OIDCApplication items = 3;
    */
   items: OIDCApplication[];
+
+  /**
+   * pagination
+   *
+   * @generated from field: string next_page_token = 4;
+   */
+  nextPageToken: string;
 };
 
 /**
@@ -209,14 +228,21 @@ export declare type UpdateOrgOIDCApplicationRequest = Message<"pryon.access.v1.o
   orgId: string;
 
   /**
-   * Required.
+   * Required: UUID4
    *
    * @generated from field: string idp_id = 2;
    */
   idpId: string;
 
   /**
-   * @generated from field: pryon.access.v1.orgs.idps.UpdateOrgOIDCApplicationRequest.UpdateOIDCApplication data = 3;
+   * Required: UUID4
+   *
+   * @generated from field: string oidc_app_id = 3;
+   */
+  oidcAppId: string;
+
+  /**
+   * @generated from field: pryon.access.v1.orgs.idps.UpdateOrgOIDCApplicationRequest.UpdateOIDCApplication data = 4;
    */
   data?: UpdateOrgOIDCApplicationRequest_UpdateOIDCApplication;
 
@@ -231,7 +257,7 @@ export declare type UpdateOrgOIDCApplicationRequest = Message<"pryon.access.v1.o
    *   updateMask: "data.display_name, data.allow_user_impersonation"
    * see https://developers.google.com/protocol-buffers/docs/reference/google.protobuf#fieldmask
    *
-   * @generated from field: google.protobuf.FieldMask update_mask = 4;
+   * @generated from field: google.protobuf.FieldMask update_mask = 5;
    */
   updateMask?: FieldMask;
 };
@@ -337,7 +363,7 @@ export declare const DeleteOrgOIDCApplicationResponseSchema: GenMessage<DeleteOr
  */
 export declare const OrgOIDCApplications: GenService<{
   /**
-   * CreateOrgOIDCApplication create a new OIDC application, specific to this orginization.
+   * CreateOrgOIDCApplication create a new OIDC application, specific to this organization.
    *
    * @generated from rpc pryon.access.v1.orgs.idps.OrgOIDCApplications.CreateOrgOIDCApplication
    */

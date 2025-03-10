@@ -6,7 +6,7 @@ import type { GenFile, GenMessage } from "@bufbuild/protobuf/codegenv1";
 import type { Message } from "@bufbuild/protobuf";
 import type { Role } from "./user_pb.js";
 import type { TeamRole } from "./team_pb.js";
-import type { ResourceMetadata } from "../../../common/v1/resource_metadata_pb.js";
+import type { CollectionMetadata, ResourceMetadata } from "../../../common/v1/resource_metadata_pb.js";
 
 /**
  * Describes the file pryon/api/ext/access/v1/org/current_user.proto.
@@ -109,4 +109,70 @@ export declare type GetUserInfoResponse = Message<"pryon.access.v1.org.GetUserIn
  * Use `create(GetUserInfoResponseSchema)` to create a new message.
  */
 export declare const GetUserInfoResponseSchema: GenMessage<GetUserInfoResponse>;
+
+/**
+ * Simplified version of the UserInfo message, returning only the Org ID and Role(s) assigned to the user
+ * Use the `GetUser` or `GetUserInfo` to retrieve the full user information for an organization.
+ *
+ * @generated from message pryon.access.v1.org.UserOrgInfo
+ */
+export declare type UserOrgInfo = Message<"pryon.access.v1.org.UserOrgInfo"> & {
+  /**
+   * Readonly. The Org the user is registered with.
+   *
+   * @generated from field: string org_id = 1;
+   */
+  orgId: string;
+
+  /**
+   * Readonly. The user id.
+   *
+   * @generated from field: string user_id = 2;
+   */
+  userId: string;
+
+  /**
+   * Readonly.  The Organization's Display Name
+   *
+   * @generated from field: string org_display_name = 3;
+   */
+  orgDisplayName: string;
+
+  /**
+   * Readonly. The Pryon authorization roles that have been assigned to this user.
+   *
+   * @generated from field: repeated pryon.access.v1.org.Role roles = 4;
+   */
+  roles: Role[];
+};
+
+/**
+ * Describes the message pryon.access.v1.org.UserOrgInfo.
+ * Use `create(UserOrgInfoSchema)` to create a new message.
+ */
+export declare const UserOrgInfoSchema: GenMessage<UserOrgInfo>;
+
+/**
+ * @generated from message pryon.access.v1.org.GetUserOrgInfoResponse
+ */
+export declare type GetUserOrgInfoResponse = Message<"pryon.access.v1.org.GetUserOrgInfoResponse"> & {
+  /**
+   * @generated from field: pryon.common.v1.CollectionMetadata metadata = 1;
+   */
+  metadata?: CollectionMetadata;
+
+  /**
+   * Return all of the Pryon Organizations the user is a member of.
+   * Key is the Org ID
+   *
+   * @generated from field: map<string, pryon.access.v1.org.UserOrgInfo> orgs = 2;
+   */
+  orgs: { [key: string]: UserOrgInfo };
+};
+
+/**
+ * Describes the message pryon.access.v1.org.GetUserOrgInfoResponse.
+ * Use `create(GetUserOrgInfoResponseSchema)` to create a new message.
+ */
+export declare const GetUserOrgInfoResponseSchema: GenMessage<GetUserOrgInfoResponse>;
 

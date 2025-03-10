@@ -15,7 +15,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file pryon/api/ext/access/platform/v1alpha1/config/config.proto.
  */
 export const file_pryon_api_ext_access_platform_v1alpha1_config_config: GenFile = /*@__PURE__*/
-  fileDesc("Cjpwcnlvbi9hcGkvZXh0L2FjY2Vzcy9wbGF0Zm9ybS92MWFscGhhMS9jb25maWcvY29uZmlnLnByb3RvEiVwcnlvbi5hY2Nlc3MucGxhdGZvcm0udjFhbHBoYTEuY29uZmlnInIKElBsYXRmb3JtQ29uZmlnRGF0YRIPCgd2ZXJzaW9uGAEgASgJEksKBnRyYWl0cxgCIAMoDjI7LnByeW9uLmFjY2Vzcy5wbGF0Zm9ybS52MWFscGhhMS5jb25maWcuRGVwbG95bWVudFRyYWl0RmxhZ3MinwEKGUdldFBsYXRmb3JtQ29uZmlnUmVzcG9uc2USOQoIbWV0YWRhdGEYASABKAsyJy5wcnlvbi5jb21tb24udjFhbHBoYTEuUmVzb3VyY2VNZXRhZGF0YRJHCgRkYXRhGAIgASgLMjkucHJ5b24uYWNjZXNzLnBsYXRmb3JtLnYxYWxwaGExLmNvbmZpZy5QbGF0Zm9ybUNvbmZpZ0RhdGEqYgoURGVwbG95bWVudFRyYWl0RmxhZ3MSJgoiREVQTE9ZTUVOVF9UUkFJVF9GTEFHU19VTlNQRUNJRklFRBAAEiIKHkRFUExPWU1FTlRfVFJBSVRfRkxBR1NfT0ZGTElORRABMq4BCg5QbGF0Zm9ybUNvbmZpZxKbAQoRR2V0UGxhdGZvcm1Db25maWcSFi5nb29nbGUucHJvdG9idWYuRW1wdHkaQC5wcnlvbi5hY2Nlc3MucGxhdGZvcm0udjFhbHBoYTEuY29uZmlnLkdldFBsYXRmb3JtQ29uZmlnUmVzcG9uc2UiLILT5JMCJhIkL2FwaS9hY2Nlc3MvdjFhbHBoYTEvcGxhdGZvcm0vY29uZmlnQndadWJpdGJ1Y2tldC5vcmcvcHJ5b25pbmMvYXBpLXNjaGVtYS9nZW4vcGItZ28vcHJ5b24vYXBpL2V4dC9hY2Nlc3MvcGxhdGZvcm0vdjFhbHBoYTEvY29uZmlnO2V4dGFjY2Vzc3BsYXRmb3JtY29uZmlndjFhMWIGcHJvdG8z", [file_upstream_google_api_annotations, file_google_protobuf_empty, file_pryon_api_ext_common_v1alpha1_resource_metadata]);
+  fileDesc("Cjpwcnlvbi9hcGkvZXh0L2FjY2Vzcy9wbGF0Zm9ybS92MWFscGhhMS9jb25maWcvY29uZmlnLnByb3RvEiVwcnlvbi5hY2Nlc3MucGxhdGZvcm0udjFhbHBoYTEuY29uZmlnInIKElBsYXRmb3JtQ29uZmlnRGF0YRIPCgd2ZXJzaW9uGAEgASgJEksKBnRyYWl0cxgCIAMoDjI7LnByeW9uLmFjY2Vzcy5wbGF0Zm9ybS52MWFscGhhMS5jb25maWcuRGVwbG95bWVudFRyYWl0RmxhZ3MinwEKGUdldFBsYXRmb3JtQ29uZmlnUmVzcG9uc2USOQoIbWV0YWRhdGEYASABKAsyJy5wcnlvbi5jb21tb24udjFhbHBoYTEuUmVzb3VyY2VNZXRhZGF0YRJHCgRkYXRhGAIgASgLMjkucHJ5b24uYWNjZXNzLnBsYXRmb3JtLnYxYWxwaGExLmNvbmZpZy5QbGF0Zm9ybUNvbmZpZ0RhdGEqhwEKFERlcGxveW1lbnRUcmFpdEZsYWdzEiYKIkRFUExPWU1FTlRfVFJBSVRfRkxBR1NfVU5TUEVDSUZJRUQQABIiCh5ERVBMT1lNRU5UX1RSQUlUX0ZMQUdTX09GRkxJTkUQARIjCh9ERVBMT1lNRU5UX1RSQUlUX0ZMQUdTX0RBUktTSVRFEAIyrgEKDlBsYXRmb3JtQ29uZmlnEpsBChFHZXRQbGF0Zm9ybUNvbmZpZxIWLmdvb2dsZS5wcm90b2J1Zi5FbXB0eRpALnByeW9uLmFjY2Vzcy5wbGF0Zm9ybS52MWFscGhhMS5jb25maWcuR2V0UGxhdGZvcm1Db25maWdSZXNwb25zZSIsgtPkkwImEiQvYXBpL2FjY2Vzcy92MWFscGhhMS9wbGF0Zm9ybS9jb25maWdCd1p1Yml0YnVja2V0Lm9yZy9wcnlvbmluYy9hcGktc2NoZW1hL2dlbi9wYi1nby9wcnlvbi9hcGkvZXh0L2FjY2Vzcy9wbGF0Zm9ybS92MWFscGhhMS9jb25maWc7ZXh0YWNjZXNzcGxhdGZvcm1jb25maWd2MWExYgZwcm90bzM", [file_upstream_google_api_annotations, file_google_protobuf_empty, file_pryon_api_ext_common_v1alpha1_resource_metadata]);
 
 /**
  * @generated from message pryon.access.platform.v1alpha1.config.PlatformConfigData
@@ -67,6 +67,10 @@ export const GetPlatformConfigResponseSchema: GenMessage<GetPlatformConfigRespon
 
 /**
  * The complete list of supported Deployment Flags
+ * NOTES: 
+ * - If neither OFFLINE or DARKSITE are specified, online licensing mode is assumed.  
+ * - Either OFFLINE or DARKSITE can be specified.  Both are not a valid configuration option for licensing mode.
+ * - If both OFFLINE or DARKSITE are specified, in error, the most restrictive configuration will result, ie. DARKSITE 
  *
  * @generated from enum pryon.access.platform.v1alpha1.config.DeploymentTraitFlags
  */
@@ -77,11 +81,18 @@ export enum DeploymentTraitFlags {
   UNSPECIFIED = 0,
 
   /**
-   * When specified indicates that the deployment does not have access to web.  If not specified, online access assumed
+   * When specified indicates that the deployment does not have access to web, but operators can take data in and out of deployment.  
    *
    * @generated from enum value: DEPLOYMENT_TRAIT_FLAGS_OFFLINE = 1;
    */
   OFFLINE = 1,
+
+  /**
+   * When specified indicates that the deployment does not have access to the internet, with the added restriction that data cannot leave the deployment/facility.  
+   *
+   * @generated from enum value: DEPLOYMENT_TRAIT_FLAGS_DARKSITE = 2;
+   */
+  DARKSITE = 2,
 }
 
 /**

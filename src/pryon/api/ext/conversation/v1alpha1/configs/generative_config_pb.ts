@@ -171,7 +171,7 @@ export const GenerativeConfiguration: GenService<{
    * This config belongs to a single Collection,
    * and needs to be set as the active config before it
    * can affect exchanges.
-   * Only ORG_ADMINs can create configs.
+   * ORG_ADMINs and ORG_CONTENT_ADMINs can create configs.
    *
    * @generated from rpc pryon.conversation.v1alpha1.GenerativeConfiguration.CreateGenerativeConfig
    */
@@ -182,7 +182,7 @@ export const GenerativeConfiguration: GenService<{
   },
   /**
    * Retrieve an existing Generative configuration.
-   * Only ORG_ADMINs can retrieve configs.
+   * ORG_ADMINs and ORG_CONTENT_ADMINS can retrieve configs.
    *
    * @generated from rpc pryon.conversation.v1alpha1.GenerativeConfiguration.GetGenerativeConfig
    */

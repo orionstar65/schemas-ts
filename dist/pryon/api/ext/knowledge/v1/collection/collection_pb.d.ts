@@ -422,7 +422,7 @@ export declare const KnowledgeCollectionService: GenService<{
   },
   /**
    * Retrieve a Knowledge Collection's active domain. A Collection always has an active domain.
-   * An ORG_ADMIN can always get an active domain.
+   * An ORG_ADMIN or ORG_CONTENT_ADMIN can always get an active domain.
    * An ORG_WORKER can only get an active domain if their team memberships allow it.
    *
    * @generated from rpc pryon.knowledge.v1.collection.KnowledgeCollectionService.GetCollectionActiveDomain
@@ -433,7 +433,7 @@ export declare const KnowledgeCollectionService: GenService<{
     output: typeof GetDomainResponseSchema;
   },
   /**
-   * An ORG_ADMIN can list all active domains corresponding to the collections in their Org.
+   * An ORG_ADMIN or ORG_CONTENT_ADMIN can list all active domains corresponding to the collections in their Org.
    * An ORG_WORKER can list the active domains their team memberships allow.
    *
    * @generated from rpc pryon.knowledge.v1.collection.KnowledgeCollectionService.ListActiveDomains
@@ -475,7 +475,7 @@ export declare const KnowledgeCollectionService: GenService<{
   },
   /**
    * Deleting a Collection removes the item from the system. It will also locate and decommission all Knowledge Domain versions still associated with this record.
-   * If a collection is already set as an Org or User default the delete operation will fail. ORG_ADMIN may use the force flag to delete anyway.
+   * If a collection is already set as an Org or User default the delete operation will fail. ORG_ADMIN or ORG_CONTENT_ADMIN may use the force flag to delete anyway.
    *
    * @generated from rpc pryon.knowledge.v1.collection.KnowledgeCollectionService.DeleteCollection
    */

@@ -53,14 +53,6 @@ export declare type PlatformOIDCApplication = Message<"pryon.access.v1.platform.
    * @generated from field: pryon.access.v1.org.OIDCApplication.Grant grant_type = 5;
    */
   grantType: OIDCApplication_Grant;
-
-  /**
-   * When true, the app can use the X-Pryon-Authenticated-User header to impersonate a user.
-   * The value of the header is an email and the email domain must match one of the Org email_domains.
-   *
-   * @generated from field: bool allow_user_impersonation = 6;
-   */
-  allowUserImpersonation: boolean;
 };
 
 /**
@@ -112,18 +104,11 @@ export declare type CreatePlatformOIDCApplicationRequest_CreatePlatformOIDCAppli
 
   /**
    * Required. The authentication flow protocol supported by this application.
+   * Currently only AUTHORIZATION_CODE grant type can be specified
    *
    * @generated from field: pryon.access.v1.org.OIDCApplication.Grant grant_type = 3;
    */
   grantType: OIDCApplication_Grant;
-
-  /**
-   * When true, the app can use the X-Pryon-Authenticated-User header to impersonate a user.
-   * The value of the header is an email and the email domain must match one of the Org email_domains.
-   *
-   * @generated from field: bool allow_user_impersonation = 4;
-   */
-  allowUserImpersonation: boolean;
 };
 
 /**
@@ -206,8 +191,6 @@ export declare type UpdatePlatformOIDCApplicationRequest = Message<"pryon.access
    * The following fields are updatable:
    *  data.client_id
    *  data.display_name
-   *  data.grant_type
-   *  data.allow_user_impersonation
    * Example mask declaration in JSON format:
    *   updateMask: "data.display_name"
    * see https://developers.google.com/protocol-buffers/docs/reference/google.protobuf#fieldmask
@@ -240,21 +223,6 @@ export declare type UpdatePlatformOIDCApplicationRequest_UpdatePlatformOIDCAppli
    * @generated from field: string display_name = 2;
    */
   displayName: string;
-
-  /**
-   * Required. The authentication flow protocol supported by this application.
-   *
-   * @generated from field: pryon.access.v1.org.OIDCApplication.Grant grant_type = 3;
-   */
-  grantType: OIDCApplication_Grant;
-
-  /**
-   * When true, the app can use the X-Pryon-Authenticated-User header to impersonate a user.
-   * The value of the header is an email and the email domain must match one of the Org email_domains.
-   *
-   * @generated from field: bool allow_user_impersonation = 4;
-   */
-  allowUserImpersonation: boolean;
 };
 
 /**
@@ -275,12 +243,16 @@ export declare type ListPlatformOIDCApplicationsRequest = Message<"pryon.access.
   idpId: string;
 
   /**
-   * Filter the outputs to only include applications matching this grant. Defaults to UNSPECIFIED which disables this filter.
-   * The REST query parameter is "grant_type" with values given by the OIDCApplication.Grant enumeration.
+   * pagination
    *
-   * @generated from field: pryon.access.v1.org.OIDCApplication.Grant grant_type = 2;
+   * @generated from field: int32 page_size = 2;
    */
-  grantType: OIDCApplication_Grant;
+  pageSize: number;
+
+  /**
+   * @generated from field: string page_token = 3;
+   */
+  pageToken: string;
 };
 
 /**
@@ -299,16 +271,14 @@ export declare type ListPlatformOIDCApplicationsResponse = Message<"pryon.access
   metadata?: CollectionMetadata;
 
   /**
-   * Required. Returned for clarity and matches request value.
-   *
-   * @generated from field: pryon.access.v1.org.OIDCApplication.Grant grant_type = 2;
-   */
-  grantType: OIDCApplication_Grant;
-
-  /**
    * @generated from field: repeated pryon.access.v1.platform.idps.PlatformOIDCApplication items = 3;
    */
   items: PlatformOIDCApplication[];
+
+  /**
+   * @generated from field: string next_page_token = 4;
+   */
+  nextPageToken: string;
 };
 
 /**

@@ -2,8 +2,11 @@
 // @generated from file pryon/api/ext/access/platform/v1alpha1/idps/idps.proto (package pryon.access.platform.v1alpha1.idps, syntax proto3)
 /* eslint-disable */
 
-import type { GenEnum, GenFile, GenMessage } from "@bufbuild/protobuf/codegenv1";
+import type { GenFile, GenMessage, GenService } from "@bufbuild/protobuf/codegenv1";
 import type { Message } from "@bufbuild/protobuf";
+import type { PlatformIdentityProviderType } from "../../../common/v1alpha1/idp_pb.js";
+import type { FieldMask } from "@bufbuild/protobuf/wkt";
+import type { CollectionMetadata, ResourceMetadata } from "../../../../common/v1alpha1/resource_metadata_pb.js";
 
 /**
  * Describes the file pryon/api/ext/access/platform/v1alpha1/idps/idps.proto.
@@ -11,11 +14,77 @@ import type { Message } from "@bufbuild/protobuf";
 export declare const file_pryon_api_ext_access_platform_v1alpha1_idps_idps: GenFile;
 
 /**
- * Adding this here so the enum is availiable for the v1alpha1 org idp object only.
+ * Represents an OIDC compatible Identity Provider server.
  *
  * @generated from message pryon.access.platform.v1alpha1.idps.PlatformIdentityProvider
  */
 export declare type PlatformIdentityProvider = Message<"pryon.access.platform.v1alpha1.idps.PlatformIdentityProvider"> & {
+  /**
+   * Required. The idp_id is UUID4 generated server side. Ignored on create and immutable after.
+   *
+   * @generated from field: string idp_id = 1;
+   */
+  idpId: string;
+
+  /**
+   * Required. The type of the identity provider
+   *
+   * @generated from field: pryon.access.common.v1alpha1.PlatformIdentityProviderType idp_type = 2;
+   */
+  idpType: PlatformIdentityProviderType;
+
+  /**
+   * Required. Email domains that can be used to authenticate users belonging to this org (e.g. pryon.com, pryoninc.com).
+   * Provides disambiguation capabilities between different organizations.
+   *
+   * @generated from field: repeated string email_domains = 3;
+   */
+  emailDomains: string[];
+
+  /**
+   * Required. The well-known open id discovery endpoint.
+   * Example: https://login.pryon.net/.well-known/openid-configuration
+   *
+   * @generated from field: string discovery_uri = 4;
+   */
+  discoveryUri: string;
+
+  /**
+   * Required. The OAuth2 issuer url.
+   * Example: https://pryon-dev.auth0.com/
+   *
+   * @generated from field: string issuer_uri = 5;
+   */
+  issuerUri: string;
+
+  /**
+   * Required. The OIDC json web key set descriptor url.
+   * Example: https://dev.okta.com/oauth2/default/v1/keys
+   *
+   * @generated from field: string jwks_uri = 6;
+   */
+  jwksUri: string;
+
+  /**
+   * The redirect URI to supply in the OpenID Connect flow.
+   *
+   * @generated from field: string redirect_uri = 7;
+   */
+  redirectUri: string;
+
+  /**
+   * The OAuth2 scopes supported in token claims.
+   *
+   * @generated from field: repeated string scopes = 8;
+   */
+  scopes: string[];
+
+  /**
+   * The name of this IDP represented in the UI
+   *
+   * @generated from field: string display_name = 9;
+   */
+  displayName: string;
 };
 
 /**
@@ -25,54 +94,411 @@ export declare type PlatformIdentityProvider = Message<"pryon.access.platform.v1
 export declare const PlatformIdentityProviderSchema: GenMessage<PlatformIdentityProvider>;
 
 /**
- * @generated from enum pryon.access.platform.v1alpha1.idps.PlatformIdentityProvider.Type
+ * @generated from message pryon.access.platform.v1alpha1.idps.CreateIdentityProviderRequest
  */
-export enum PlatformIdentityProvider_Type {
+export declare type CreateIdentityProviderRequest = Message<"pryon.access.platform.v1alpha1.idps.CreateIdentityProviderRequest"> & {
   /**
-   * UNSPECIFIED: Default value indicating not set.
-   *
-   * @generated from enum value: TYPE_UNSPECIFIED = 0;
+   * @generated from field: pryon.access.platform.v1alpha1.idps.CreateIdentityProviderRequest.CreatePlatformIdentityProvider data = 2;
    */
-  UNSPECIFIED = 0,
-
-  /**
-   * TYPE_OKTA: Okta identity provider
-   *
-   * @generated from enum value: TYPE_OKTA = 1;
-   */
-  OKTA = 1,
-
-  /**
-   * TYPE_AZURE_AD: AzureAD Azure Active Directory identity provider
-   *
-   * @generated from enum value: TYPE_AZURE_AD = 2;
-   */
-  AZURE_AD = 2,
-
-  /**
-   * TYPE_AUTH0: Auth0 identity provider, with Pryon specific claims
-   *
-   * @generated from enum value: TYPE_AUTH0 = 3;
-   */
-  AUTH0 = 3,
-
-  /**
-   * TYPE_G_SUITE: GSuiteOAuth2 identity provider
-   *
-   * @generated from enum value: TYPE_G_SUITE = 4;
-   */
-  G_SUITE = 4,
-
-  /**
-   * TYPE_KEYCLOAK: keycloak identity provider
-   *
-   * @generated from enum value: TYPE_KEYCLOAK = 5;
-   */
-  KEYCLOAK = 5,
-}
+  data?: CreateIdentityProviderRequest_CreatePlatformIdentityProvider;
+};
 
 /**
- * Describes the enum pryon.access.platform.v1alpha1.idps.PlatformIdentityProvider.Type.
+ * Describes the message pryon.access.platform.v1alpha1.idps.CreateIdentityProviderRequest.
+ * Use `create(CreateIdentityProviderRequestSchema)` to create a new message.
  */
-export declare const PlatformIdentityProvider_TypeSchema: GenEnum<PlatformIdentityProvider_Type>;
+export declare const CreateIdentityProviderRequestSchema: GenMessage<CreateIdentityProviderRequest>;
+
+/**
+ * @generated from message pryon.access.platform.v1alpha1.idps.CreateIdentityProviderRequest.CreatePlatformIdentityProvider
+ */
+export declare type CreateIdentityProviderRequest_CreatePlatformIdentityProvider = Message<"pryon.access.platform.v1alpha1.idps.CreateIdentityProviderRequest.CreatePlatformIdentityProvider"> & {
+  /**
+   * Required. The type of the identity provider
+   *
+   * @generated from field: pryon.access.common.v1alpha1.PlatformIdentityProviderType idp_type = 1;
+   */
+  idpType: PlatformIdentityProviderType;
+
+  /**
+   * Required. Email domains that can be used to authenticate users belonging to this org (e.g. pryon.com, pryoninc.com).
+   * Provides disambiguation capabilities between different organizations.
+   *
+   * @generated from field: repeated string email_domains = 2;
+   */
+  emailDomains: string[];
+
+  /**
+   * Required. The well-known open id discovery endpoint.
+   * Example: https://login.pryon.net/.well-known/openid-configuration
+   *
+   * @generated from field: string discovery_uri = 3;
+   */
+  discoveryUri: string;
+
+  /**
+   * Required. The OAuth2 issuer url.
+   * Example: https://pryon-dev.auth0.com/
+   *
+   * @generated from field: string issuer_uri = 4;
+   */
+  issuerUri: string;
+
+  /**
+   * Required. The OIDC json web key set descriptor url.
+   * Example: https://dev.okta.com/oauth2/default/v1/keys
+   *
+   * @generated from field: string jwks_uri = 5;
+   */
+  jwksUri: string;
+
+  /**
+   * The redirect URI to supply in the OpenID Connect flow.
+   *
+   * @generated from field: string redirect_uri = 6;
+   */
+  redirectUri: string;
+
+  /**
+   * The OAuth2 scopes supported in token claims.
+   *
+   * @generated from field: repeated string scopes = 7;
+   */
+  scopes: string[];
+
+  /**
+   * Display name
+   *
+   * @generated from field: string display_name = 8;
+   */
+  displayName: string;
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.CreateIdentityProviderRequest.CreatePlatformIdentityProvider.
+ * Use `create(CreateIdentityProviderRequest_CreatePlatformIdentityProviderSchema)` to create a new message.
+ */
+export declare const CreateIdentityProviderRequest_CreatePlatformIdentityProviderSchema: GenMessage<CreateIdentityProviderRequest_CreatePlatformIdentityProvider>;
+
+/**
+ * @generated from message pryon.access.platform.v1alpha1.idps.GetIdentityProviderRequest
+ */
+export declare type GetIdentityProviderRequest = Message<"pryon.access.platform.v1alpha1.idps.GetIdentityProviderRequest"> & {
+  /**
+   * Required.
+   *
+   * @generated from field: string idp_id = 1;
+   */
+  idpId: string;
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.GetIdentityProviderRequest.
+ * Use `create(GetIdentityProviderRequestSchema)` to create a new message.
+ */
+export declare const GetIdentityProviderRequestSchema: GenMessage<GetIdentityProviderRequest>;
+
+/**
+ * @generated from message pryon.access.platform.v1alpha1.idps.UpdateIdentityProviderRequest
+ */
+export declare type UpdateIdentityProviderRequest = Message<"pryon.access.platform.v1alpha1.idps.UpdateIdentityProviderRequest"> & {
+  /**
+   * @generated from field: pryon.access.platform.v1alpha1.idps.PlatformIdentityProvider data = 1;
+   */
+  data?: PlatformIdentityProvider;
+
+  /**
+   * Required. A comma separated list of fields being updated in this request.
+   * The following fields are updatable:
+   *  data.type
+   *  data.email_domains
+   *  data.discovery_endpoint
+   *  data.redirect_uri
+   *  data.scopes
+   *  data.display_name
+   * Example mask declaration in JSON format:
+   *   updateMask: "data.emailDomains, data.redirectUri"
+   * see https://developers.google.com/protocol-buffers/docs/reference/google.protobuf#fieldmask
+   *
+   * @generated from field: google.protobuf.FieldMask update_mask = 2;
+   */
+  updateMask?: FieldMask;
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.UpdateIdentityProviderRequest.
+ * Use `create(UpdateIdentityProviderRequestSchema)` to create a new message.
+ */
+export declare const UpdateIdentityProviderRequestSchema: GenMessage<UpdateIdentityProviderRequest>;
+
+/**
+ * @generated from message pryon.access.platform.v1alpha1.idps.GetIdentityProviderResponse
+ */
+export declare type GetIdentityProviderResponse = Message<"pryon.access.platform.v1alpha1.idps.GetIdentityProviderResponse"> & {
+  /**
+   * @generated from field: pryon.common.v1alpha1.ResourceMetadata metadata = 1;
+   */
+  metadata?: ResourceMetadata;
+
+  /**
+   * @generated from field: pryon.access.platform.v1alpha1.idps.PlatformIdentityProvider data = 2;
+   */
+  data?: PlatformIdentityProvider;
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.GetIdentityProviderResponse.
+ * Use `create(GetIdentityProviderResponseSchema)` to create a new message.
+ */
+export declare const GetIdentityProviderResponseSchema: GenMessage<GetIdentityProviderResponse>;
+
+/**
+ * @generated from message pryon.access.platform.v1alpha1.idps.ListIdentityProviderRequest
+ */
+export declare type ListIdentityProviderRequest = Message<"pryon.access.platform.v1alpha1.idps.ListIdentityProviderRequest"> & {
+  /**
+   * @generated from field: int32 page_size = 1;
+   */
+  pageSize: number;
+
+  /**
+   * @generated from field: string page_token = 2;
+   */
+  pageToken: string;
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.ListIdentityProviderRequest.
+ * Use `create(ListIdentityProviderRequestSchema)` to create a new message.
+ */
+export declare const ListIdentityProviderRequestSchema: GenMessage<ListIdentityProviderRequest>;
+
+/**
+ * @generated from message pryon.access.platform.v1alpha1.idps.ListIdentityProviderResponse
+ */
+export declare type ListIdentityProviderResponse = Message<"pryon.access.platform.v1alpha1.idps.ListIdentityProviderResponse"> & {
+  /**
+   * @generated from field: pryon.common.v1alpha1.CollectionMetadata metadata = 1;
+   */
+  metadata?: CollectionMetadata;
+
+  /**
+   * @generated from field: repeated pryon.access.platform.v1alpha1.idps.PlatformIdentityProvider items = 2;
+   */
+  items: PlatformIdentityProvider[];
+
+  /**
+   * @generated from field: string next_page_token = 3;
+   */
+  nextPageToken: string;
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.ListIdentityProviderResponse.
+ * Use `create(ListIdentityProviderResponseSchema)` to create a new message.
+ */
+export declare const ListIdentityProviderResponseSchema: GenMessage<ListIdentityProviderResponse>;
+
+/**
+ * @generated from message pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderRequest
+ */
+export declare type DeleteIdentityProviderRequest = Message<"pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderRequest"> & {
+  /**
+   * Required.
+   *
+   * @generated from field: string idp_id = 1;
+   */
+  idpId: string;
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderRequest.
+ * Use `create(DeleteIdentityProviderRequestSchema)` to create a new message.
+ */
+export declare const DeleteIdentityProviderRequestSchema: GenMessage<DeleteIdentityProviderRequest>;
+
+/**
+ * Standard is to define empty response and not use google.protobuf.Empty
+ *
+ * @generated from message pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderResponse
+ */
+export declare type DeleteIdentityProviderResponse = Message<"pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderResponse"> & {
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderResponse.
+ * Use `create(DeleteIdentityProviderResponseSchema)` to create a new message.
+ */
+export declare const DeleteIdentityProviderResponseSchema: GenMessage<DeleteIdentityProviderResponse>;
+
+/**
+ * @generated from message pryon.access.platform.v1alpha1.idps.ListIdentityProviderOrgsRequest
+ */
+export declare type ListIdentityProviderOrgsRequest = Message<"pryon.access.platform.v1alpha1.idps.ListIdentityProviderOrgsRequest"> & {
+  /**
+   * Required.
+   *
+   * @generated from field: string idp_id = 1;
+   */
+  idpId: string;
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.ListIdentityProviderOrgsRequest.
+ * Use `create(ListIdentityProviderOrgsRequestSchema)` to create a new message.
+ */
+export declare const ListIdentityProviderOrgsRequestSchema: GenMessage<ListIdentityProviderOrgsRequest>;
+
+/**
+ * @generated from message pryon.access.platform.v1alpha1.idps.ListIdentityProviderOrgsResponse
+ */
+export declare type ListIdentityProviderOrgsResponse = Message<"pryon.access.platform.v1alpha1.idps.ListIdentityProviderOrgsResponse"> & {
+  /**
+   * @generated from field: pryon.common.v1alpha1.CollectionMetadata metadata = 1;
+   */
+  metadata?: CollectionMetadata;
+
+  /**
+   * Required.
+   *
+   * @generated from field: string idp_id = 2;
+   */
+  idpId: string;
+
+  /**
+   * List of Org IDs
+   *
+   * @generated from field: repeated string org_ids = 3;
+   */
+  orgIds: string[];
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.ListIdentityProviderOrgsResponse.
+ * Use `create(ListIdentityProviderOrgsResponseSchema)` to create a new message.
+ */
+export declare const ListIdentityProviderOrgsResponseSchema: GenMessage<ListIdentityProviderOrgsResponse>;
+
+/**
+ * @generated from message pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderOrgsRequest
+ */
+export declare type DeleteIdentityProviderOrgsRequest = Message<"pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderOrgsRequest"> & {
+  /**
+   * Required.
+   *
+   * @generated from field: string idp_id = 1;
+   */
+  idpId: string;
+
+  /**
+   * Required.
+   *
+   * @generated from field: string org_id = 2;
+   */
+  orgId: string;
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderOrgsRequest.
+ * Use `create(DeleteIdentityProviderOrgsRequestSchema)` to create a new message.
+ */
+export declare const DeleteIdentityProviderOrgsRequestSchema: GenMessage<DeleteIdentityProviderOrgsRequest>;
+
+/**
+ * Standard is to define empty response and not use google.protobuf.Empty
+ *
+ * @generated from message pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderOrgsResponse
+ */
+export declare type DeleteIdentityProviderOrgsResponse = Message<"pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderOrgsResponse"> & {
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderOrgsResponse.
+ * Use `create(DeleteIdentityProviderOrgsResponseSchema)` to create a new message.
+ */
+export declare const DeleteIdentityProviderOrgsResponseSchema: GenMessage<DeleteIdentityProviderOrgsResponse>;
+
+/**
+ * This service is used to manage the IDPs that the platform can use
+ * This Service requires Platform Administrator privileges
+ *
+ * @generated from service pryon.access.platform.v1alpha1.idps.PlatformIdentityProviders
+ */
+export declare const PlatformIdentityProviders: GenService<{
+  /**
+   * CreateIdentityProvider adds the OIDC provider information.
+   *
+   * @generated from rpc pryon.access.platform.v1alpha1.idps.PlatformIdentityProviders.CreateIdentityProvider
+   */
+  createIdentityProvider: {
+    methodKind: "unary";
+    input: typeof CreateIdentityProviderRequestSchema;
+    output: typeof GetIdentityProviderResponseSchema;
+  },
+  /**
+   * Get all IDP Providers 
+   *
+   * @generated from rpc pryon.access.platform.v1alpha1.idps.PlatformIdentityProviders.ListIdentityProvider
+   */
+  listIdentityProvider: {
+    methodKind: "unary";
+    input: typeof ListIdentityProviderRequestSchema;
+    output: typeof ListIdentityProviderResponseSchema;
+  },
+  /**
+   * GetIdentityProvider retrieves the specific IDP resource
+   *
+   * @generated from rpc pryon.access.platform.v1alpha1.idps.PlatformIdentityProviders.GetIdentityProvider
+   */
+  getIdentityProvider: {
+    methodKind: "unary";
+    input: typeof GetIdentityProviderRequestSchema;
+    output: typeof GetIdentityProviderResponseSchema;
+  },
+  /**
+   * UpdateIdentityProvider alows for changing of the authentication information.
+   * Operators should be careful with updating an active organization's IDP information. Existing user sessions relying on cached tokens may be immediately impacted.
+   *
+   * @generated from rpc pryon.access.platform.v1alpha1.idps.PlatformIdentityProviders.UpdateIdentityProvider
+   */
+  updateIdentityProvider: {
+    methodKind: "unary";
+    input: typeof UpdateIdentityProviderRequestSchema;
+    output: typeof GetIdentityProviderResponseSchema;
+  },
+  /**
+   * DeleteIdentityProvider removes the IDP from the platform.  
+   * When calling via REST, the `auto_remove_from_orgs` field is specified as a query parameter
+   * This command will fail if the IDP is currently associated with an Org
+   *
+   * @generated from rpc pryon.access.platform.v1alpha1.idps.PlatformIdentityProviders.DeleteIdentityProvider
+   */
+  deleteIdentityProvider: {
+    methodKind: "unary";
+    input: typeof DeleteIdentityProviderRequestSchema;
+    output: typeof DeleteIdentityProviderResponseSchema;
+  },
+  /**
+   * ListIdentityProviderOrgs retrieves the list of Pryon Organization's this IDP resource has been associated with.
+   *
+   * @generated from rpc pryon.access.platform.v1alpha1.idps.PlatformIdentityProviders.ListIdentityProviderOrgs
+   */
+  listIdentityProviderOrgs: {
+    methodKind: "unary";
+    input: typeof ListIdentityProviderOrgsRequestSchema;
+    output: typeof ListIdentityProviderOrgsResponseSchema;
+  },
+  /**
+   * DeleteIdentityProviderOrgs removes the specified Pryon Organization(s) from this IDP resource.
+   * Operators should be careful with updating an active organization's IDP information. Existing user sessions relying on cached tokens may be immediately impacted.
+   * Note: This is the same as the DeleteOrgIdentityProvider rpc.
+   *
+   * @generated from rpc pryon.access.platform.v1alpha1.idps.PlatformIdentityProviders.DeleteIdentityProviderOrgs
+   */
+  deleteIdentityProviderOrgs: {
+    methodKind: "unary";
+    input: typeof DeleteIdentityProviderOrgsRequestSchema;
+    output: typeof DeleteIdentityProviderOrgsResponseSchema;
+  },
+}>;
 

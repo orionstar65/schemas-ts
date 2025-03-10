@@ -2,22 +2,95 @@
 // @generated from file pryon/api/ext/access/platform/v1alpha1/idps/idps.proto (package pryon.access.platform.v1alpha1.idps, syntax proto3)
 /* eslint-disable */
 
-import type { GenEnum, GenFile, GenMessage } from "@bufbuild/protobuf/codegenv1";
-import { enumDesc, fileDesc, messageDesc } from "@bufbuild/protobuf/codegenv1";
+import type { GenFile, GenMessage, GenService } from "@bufbuild/protobuf/codegenv1";
+import { fileDesc, messageDesc, serviceDesc } from "@bufbuild/protobuf/codegenv1";
+import type { FieldMask } from "@bufbuild/protobuf/wkt";
+import { file_google_protobuf_field_mask } from "@bufbuild/protobuf/wkt";
+import type { CollectionMetadata, ResourceMetadata } from "../../../../common/v1alpha1/resource_metadata_pb.js";
+import { file_pryon_api_ext_common_v1alpha1_resource_metadata } from "../../../../common/v1alpha1/resource_metadata_pb.js";
+import { file_upstream_google_api_annotations } from "../../../../../../../upstream/google/api/annotations_pb.js";
+import type { PlatformIdentityProviderType } from "../../../common/v1alpha1/idp_pb.js";
+import { file_pryon_api_ext_access_common_v1alpha1_idp } from "../../../common/v1alpha1/idp_pb.js";
 import type { Message } from "@bufbuild/protobuf";
 
 /**
  * Describes the file pryon/api/ext/access/platform/v1alpha1/idps/idps.proto.
  */
 export const file_pryon_api_ext_access_platform_v1alpha1_idps_idps: GenFile = /*@__PURE__*/
-  fileDesc("CjZwcnlvbi9hcGkvZXh0L2FjY2Vzcy9wbGF0Zm9ybS92MWFscGhhMS9pZHBzL2lkcHMucHJvdG8SI3ByeW9uLmFjY2Vzcy5wbGF0Zm9ybS52MWFscGhhMS5pZHBzIo8BChhQbGF0Zm9ybUlkZW50aXR5UHJvdmlkZXIicwoEVHlwZRIUChBUWVBFX1VOU1BFQ0lGSUVEEAASDQoJVFlQRV9PS1RBEAESEQoNVFlQRV9BWlVSRV9BRBACEg4KClRZUEVfQVVUSDAQAxIQCgxUWVBFX0dfU1VJVEUQBBIRCg1UWVBFX0tFWUNMT0FLEAVCcVpvYml0YnVja2V0Lm9yZy9wcnlvbmluYy9hcGktc2NoZW1hL2dlbi9wYi1nby9wcnlvbi9hcGkvZXh0L2FjY2Vzcy9wbGF0Zm9ybS92MWFscGhhMS9pZHBzO2V4dGFjY2Vzc3BsYXRmb3JtaWR2MWExYgZwcm90bzM");
+  fileDesc("CjZwcnlvbi9hcGkvZXh0L2FjY2Vzcy9wbGF0Zm9ybS92MWFscGhhMS9pZHBzL2lkcHMucHJvdG8SI3ByeW9uLmFjY2Vzcy5wbGF0Zm9ybS52MWFscGhhMS5pZHBzIogCChhQbGF0Zm9ybUlkZW50aXR5UHJvdmlkZXISDgoGaWRwX2lkGAEgASgJEkwKCGlkcF90eXBlGAIgASgOMjoucHJ5b24uYWNjZXNzLmNvbW1vbi52MWFscGhhMS5QbGF0Zm9ybUlkZW50aXR5UHJvdmlkZXJUeXBlEhUKDWVtYWlsX2RvbWFpbnMYAyADKAkSFQoNZGlzY292ZXJ5X3VyaRgEIAEoCRISCgppc3N1ZXJfdXJpGAUgASgJEhAKCGp3a3NfdXJpGAYgASgJEhQKDHJlZGlyZWN0X3VyaRgHIAEoCRIOCgZzY29wZXMYCCADKAkSFAoMZGlzcGxheV9uYW1lGAkgASgJIpEDCh1DcmVhdGVJZGVudGl0eVByb3ZpZGVyUmVxdWVzdBJvCgRkYXRhGAIgASgLMmEucHJ5b24uYWNjZXNzLnBsYXRmb3JtLnYxYWxwaGExLmlkcHMuQ3JlYXRlSWRlbnRpdHlQcm92aWRlclJlcXVlc3QuQ3JlYXRlUGxhdGZvcm1JZGVudGl0eVByb3ZpZGVyGv4BCh5DcmVhdGVQbGF0Zm9ybUlkZW50aXR5UHJvdmlkZXISTAoIaWRwX3R5cGUYASABKA4yOi5wcnlvbi5hY2Nlc3MuY29tbW9uLnYxYWxwaGExLlBsYXRmb3JtSWRlbnRpdHlQcm92aWRlclR5cGUSFQoNZW1haWxfZG9tYWlucxgCIAMoCRIVCg1kaXNjb3ZlcnlfdXJpGAMgASgJEhIKCmlzc3Vlcl91cmkYBCABKAkSEAoIandrc191cmkYBSABKAkSFAoMcmVkaXJlY3RfdXJpGAYgASgJEg4KBnNjb3BlcxgHIAMoCRIUCgxkaXNwbGF5X25hbWUYCCABKAkiLAoaR2V0SWRlbnRpdHlQcm92aWRlclJlcXVlc3QSDgoGaWRwX2lkGAEgASgJIp0BCh1VcGRhdGVJZGVudGl0eVByb3ZpZGVyUmVxdWVzdBJLCgRkYXRhGAEgASgLMj0ucHJ5b24uYWNjZXNzLnBsYXRmb3JtLnYxYWxwaGExLmlkcHMuUGxhdGZvcm1JZGVudGl0eVByb3ZpZGVyEi8KC3VwZGF0ZV9tYXNrGAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLkZpZWxkTWFzayKlAQobR2V0SWRlbnRpdHlQcm92aWRlclJlc3BvbnNlEjkKCG1ldGFkYXRhGAEgASgLMicucHJ5b24uY29tbW9uLnYxYWxwaGExLlJlc291cmNlTWV0YWRhdGESSwoEZGF0YRgCIAEoCzI9LnByeW9uLmFjY2Vzcy5wbGF0Zm9ybS52MWFscGhhMS5pZHBzLlBsYXRmb3JtSWRlbnRpdHlQcm92aWRlciJEChtMaXN0SWRlbnRpdHlQcm92aWRlclJlcXVlc3QSEQoJcGFnZV9zaXplGAEgASgFEhIKCnBhZ2VfdG9rZW4YAiABKAkiwgEKHExpc3RJZGVudGl0eVByb3ZpZGVyUmVzcG9uc2USOwoIbWV0YWRhdGEYASABKAsyKS5wcnlvbi5jb21tb24udjFhbHBoYTEuQ29sbGVjdGlvbk1ldGFkYXRhEkwKBWl0ZW1zGAIgAygLMj0ucHJ5b24uYWNjZXNzLnBsYXRmb3JtLnYxYWxwaGExLmlkcHMuUGxhdGZvcm1JZGVudGl0eVByb3ZpZGVyEhcKD25leHRfcGFnZV90b2tlbhgDIAEoCSIvCh1EZWxldGVJZGVudGl0eVByb3ZpZGVyUmVxdWVzdBIOCgZpZHBfaWQYASABKAkiIAoeRGVsZXRlSWRlbnRpdHlQcm92aWRlclJlc3BvbnNlIjEKH0xpc3RJZGVudGl0eVByb3ZpZGVyT3Jnc1JlcXVlc3QSDgoGaWRwX2lkGAEgASgJIoABCiBMaXN0SWRlbnRpdHlQcm92aWRlck9yZ3NSZXNwb25zZRI7CghtZXRhZGF0YRgBIAEoCzIpLnByeW9uLmNvbW1vbi52MWFscGhhMS5Db2xsZWN0aW9uTWV0YWRhdGESDgoGaWRwX2lkGAIgASgJEg8KB29yZ19pZHMYAyADKAkiQwohRGVsZXRlSWRlbnRpdHlQcm92aWRlck9yZ3NSZXF1ZXN0Eg4KBmlkcF9pZBgBIAEoCRIOCgZvcmdfaWQYAiABKAkiJAoiRGVsZXRlSWRlbnRpdHlQcm92aWRlck9yZ3NSZXNwb25zZTKTDAoZUGxhdGZvcm1JZGVudGl0eVByb3ZpZGVycxLNAQoWQ3JlYXRlSWRlbnRpdHlQcm92aWRlchJCLnByeW9uLmFjY2Vzcy5wbGF0Zm9ybS52MWFscGhhMS5pZHBzLkNyZWF0ZUlkZW50aXR5UHJvdmlkZXJSZXF1ZXN0GkAucHJ5b24uYWNjZXNzLnBsYXRmb3JtLnYxYWxwaGExLmlkcHMuR2V0SWRlbnRpdHlQcm92aWRlclJlc3BvbnNlIi2C0+STAic6ASoiIi9hcGkvYWNjZXNzL3YxYWxwaGExL3BsYXRmb3JtL2lkcHMSxwEKFExpc3RJZGVudGl0eVByb3ZpZGVyEkAucHJ5b24uYWNjZXNzLnBsYXRmb3JtLnYxYWxwaGExLmlkcHMuTGlzdElkZW50aXR5UHJvdmlkZXJSZXF1ZXN0GkEucHJ5b24uYWNjZXNzLnBsYXRmb3JtLnYxYWxwaGExLmlkcHMuTGlzdElkZW50aXR5UHJvdmlkZXJSZXNwb25zZSIqgtPkkwIkEiIvYXBpL2FjY2Vzcy92MWFscGhhMS9wbGF0Zm9ybS9pZHBzEs0BChNHZXRJZGVudGl0eVByb3ZpZGVyEj8ucHJ5b24uYWNjZXNzLnBsYXRmb3JtLnYxYWxwaGExLmlkcHMuR2V0SWRlbnRpdHlQcm92aWRlclJlcXVlc3QaQC5wcnlvbi5hY2Nlc3MucGxhdGZvcm0udjFhbHBoYTEuaWRwcy5HZXRJZGVudGl0eVByb3ZpZGVyUmVzcG9uc2UiM4LT5JMCLRIrL2FwaS9hY2Nlc3MvdjFhbHBoYTEvcGxhdGZvcm0vaWRwcy97aWRwX2lkfRLbAQoWVXBkYXRlSWRlbnRpdHlQcm92aWRlchJCLnByeW9uLmFjY2Vzcy5wbGF0Zm9ybS52MWFscGhhMS5pZHBzLlVwZGF0ZUlkZW50aXR5UHJvdmlkZXJSZXF1ZXN0GkAucHJ5b24uYWNjZXNzLnBsYXRmb3JtLnYxYWxwaGExLmlkcHMuR2V0SWRlbnRpdHlQcm92aWRlclJlc3BvbnNlIjuC0+STAjU6ASoyMC9hcGkvYWNjZXNzL3YxYWxwaGExL3BsYXRmb3JtL2lkcHMve2RhdGEuaWRwX2lkfRLWAQoWRGVsZXRlSWRlbnRpdHlQcm92aWRlchJCLnByeW9uLmFjY2Vzcy5wbGF0Zm9ybS52MWFscGhhMS5pZHBzLkRlbGV0ZUlkZW50aXR5UHJvdmlkZXJSZXF1ZXN0GkMucHJ5b24uYWNjZXNzLnBsYXRmb3JtLnYxYWxwaGExLmlkcHMuRGVsZXRlSWRlbnRpdHlQcm92aWRlclJlc3BvbnNlIjOC0+STAi0qKy9hcGkvYWNjZXNzL3YxYWxwaGExL3BsYXRmb3JtL2lkcHMve2lkcF9pZH0S4QEKGExpc3RJZGVudGl0eVByb3ZpZGVyT3JncxJELnByeW9uLmFjY2Vzcy5wbGF0Zm9ybS52MWFscGhhMS5pZHBzLkxpc3RJZGVudGl0eVByb3ZpZGVyT3Jnc1JlcXVlc3QaRS5wcnlvbi5hY2Nlc3MucGxhdGZvcm0udjFhbHBoYTEuaWRwcy5MaXN0SWRlbnRpdHlQcm92aWRlck9yZ3NSZXNwb25zZSI4gtPkkwIyEjAvYXBpL2FjY2Vzcy92MWFscGhhMS9wbGF0Zm9ybS9pZHBzL3tpZHBfaWR9L29yZ3MS8AEKGkRlbGV0ZUlkZW50aXR5UHJvdmlkZXJPcmdzEkYucHJ5b24uYWNjZXNzLnBsYXRmb3JtLnYxYWxwaGExLmlkcHMuRGVsZXRlSWRlbnRpdHlQcm92aWRlck9yZ3NSZXF1ZXN0GkcucHJ5b24uYWNjZXNzLnBsYXRmb3JtLnYxYWxwaGExLmlkcHMuRGVsZXRlSWRlbnRpdHlQcm92aWRlck9yZ3NSZXNwb25zZSJBgtPkkwI7KjkvYXBpL2FjY2Vzcy92MWFscGhhMS9wbGF0Zm9ybS9pZHBzL3tpZHBfaWR9L29yZ3Mve29yZ19pZH1CcVpvYml0YnVja2V0Lm9yZy9wcnlvbmluYy9hcGktc2NoZW1hL2dlbi9wYi1nby9wcnlvbi9hcGkvZXh0L2FjY2Vzcy9wbGF0Zm9ybS92MWFscGhhMS9pZHBzO2V4dGFjY2Vzc3BsYXRmb3JtaWR2MWExYgZwcm90bzM", [file_google_protobuf_field_mask, file_pryon_api_ext_common_v1alpha1_resource_metadata, file_upstream_google_api_annotations, file_pryon_api_ext_access_common_v1alpha1_idp]);
 
 /**
- * Adding this here so the enum is availiable for the v1alpha1 org idp object only.
+ * Represents an OIDC compatible Identity Provider server.
  *
  * @generated from message pryon.access.platform.v1alpha1.idps.PlatformIdentityProvider
  */
 export type PlatformIdentityProvider = Message<"pryon.access.platform.v1alpha1.idps.PlatformIdentityProvider"> & {
+  /**
+   * Required. The idp_id is UUID4 generated server side. Ignored on create and immutable after.
+   *
+   * @generated from field: string idp_id = 1;
+   */
+  idpId: string;
+
+  /**
+   * Required. The type of the identity provider
+   *
+   * @generated from field: pryon.access.common.v1alpha1.PlatformIdentityProviderType idp_type = 2;
+   */
+  idpType: PlatformIdentityProviderType;
+
+  /**
+   * Required. Email domains that can be used to authenticate users belonging to this org (e.g. pryon.com, pryoninc.com).
+   * Provides disambiguation capabilities between different organizations.
+   *
+   * @generated from field: repeated string email_domains = 3;
+   */
+  emailDomains: string[];
+
+  /**
+   * Required. The well-known open id discovery endpoint.
+   * Example: https://login.pryon.net/.well-known/openid-configuration
+   *
+   * @generated from field: string discovery_uri = 4;
+   */
+  discoveryUri: string;
+
+  /**
+   * Required. The OAuth2 issuer url.
+   * Example: https://pryon-dev.auth0.com/
+   *
+   * @generated from field: string issuer_uri = 5;
+   */
+  issuerUri: string;
+
+  /**
+   * Required. The OIDC json web key set descriptor url.
+   * Example: https://dev.okta.com/oauth2/default/v1/keys
+   *
+   * @generated from field: string jwks_uri = 6;
+   */
+  jwksUri: string;
+
+  /**
+   * The redirect URI to supply in the OpenID Connect flow.
+   *
+   * @generated from field: string redirect_uri = 7;
+   */
+  redirectUri: string;
+
+  /**
+   * The OAuth2 scopes supported in token claims.
+   *
+   * @generated from field: repeated string scopes = 8;
+   */
+  scopes: string[];
+
+  /**
+   * The name of this IDP represented in the UI
+   *
+   * @generated from field: string display_name = 9;
+   */
+  displayName: string;
 };
 
 /**
@@ -28,55 +101,425 @@ export const PlatformIdentityProviderSchema: GenMessage<PlatformIdentityProvider
   messageDesc(file_pryon_api_ext_access_platform_v1alpha1_idps_idps, 0);
 
 /**
- * @generated from enum pryon.access.platform.v1alpha1.idps.PlatformIdentityProvider.Type
+ * @generated from message pryon.access.platform.v1alpha1.idps.CreateIdentityProviderRequest
  */
-export enum PlatformIdentityProvider_Type {
+export type CreateIdentityProviderRequest = Message<"pryon.access.platform.v1alpha1.idps.CreateIdentityProviderRequest"> & {
   /**
-   * UNSPECIFIED: Default value indicating not set.
-   *
-   * @generated from enum value: TYPE_UNSPECIFIED = 0;
+   * @generated from field: pryon.access.platform.v1alpha1.idps.CreateIdentityProviderRequest.CreatePlatformIdentityProvider data = 2;
    */
-  UNSPECIFIED = 0,
-
-  /**
-   * TYPE_OKTA: Okta identity provider
-   *
-   * @generated from enum value: TYPE_OKTA = 1;
-   */
-  OKTA = 1,
-
-  /**
-   * TYPE_AZURE_AD: AzureAD Azure Active Directory identity provider
-   *
-   * @generated from enum value: TYPE_AZURE_AD = 2;
-   */
-  AZURE_AD = 2,
-
-  /**
-   * TYPE_AUTH0: Auth0 identity provider, with Pryon specific claims
-   *
-   * @generated from enum value: TYPE_AUTH0 = 3;
-   */
-  AUTH0 = 3,
-
-  /**
-   * TYPE_G_SUITE: GSuiteOAuth2 identity provider
-   *
-   * @generated from enum value: TYPE_G_SUITE = 4;
-   */
-  G_SUITE = 4,
-
-  /**
-   * TYPE_KEYCLOAK: keycloak identity provider
-   *
-   * @generated from enum value: TYPE_KEYCLOAK = 5;
-   */
-  KEYCLOAK = 5,
-}
+  data?: CreateIdentityProviderRequest_CreatePlatformIdentityProvider;
+};
 
 /**
- * Describes the enum pryon.access.platform.v1alpha1.idps.PlatformIdentityProvider.Type.
+ * Describes the message pryon.access.platform.v1alpha1.idps.CreateIdentityProviderRequest.
+ * Use `create(CreateIdentityProviderRequestSchema)` to create a new message.
  */
-export const PlatformIdentityProvider_TypeSchema: GenEnum<PlatformIdentityProvider_Type> = /*@__PURE__*/
-  enumDesc(file_pryon_api_ext_access_platform_v1alpha1_idps_idps, 0, 0);
+export const CreateIdentityProviderRequestSchema: GenMessage<CreateIdentityProviderRequest> = /*@__PURE__*/
+  messageDesc(file_pryon_api_ext_access_platform_v1alpha1_idps_idps, 1);
+
+/**
+ * @generated from message pryon.access.platform.v1alpha1.idps.CreateIdentityProviderRequest.CreatePlatformIdentityProvider
+ */
+export type CreateIdentityProviderRequest_CreatePlatformIdentityProvider = Message<"pryon.access.platform.v1alpha1.idps.CreateIdentityProviderRequest.CreatePlatformIdentityProvider"> & {
+  /**
+   * Required. The type of the identity provider
+   *
+   * @generated from field: pryon.access.common.v1alpha1.PlatformIdentityProviderType idp_type = 1;
+   */
+  idpType: PlatformIdentityProviderType;
+
+  /**
+   * Required. Email domains that can be used to authenticate users belonging to this org (e.g. pryon.com, pryoninc.com).
+   * Provides disambiguation capabilities between different organizations.
+   *
+   * @generated from field: repeated string email_domains = 2;
+   */
+  emailDomains: string[];
+
+  /**
+   * Required. The well-known open id discovery endpoint.
+   * Example: https://login.pryon.net/.well-known/openid-configuration
+   *
+   * @generated from field: string discovery_uri = 3;
+   */
+  discoveryUri: string;
+
+  /**
+   * Required. The OAuth2 issuer url.
+   * Example: https://pryon-dev.auth0.com/
+   *
+   * @generated from field: string issuer_uri = 4;
+   */
+  issuerUri: string;
+
+  /**
+   * Required. The OIDC json web key set descriptor url.
+   * Example: https://dev.okta.com/oauth2/default/v1/keys
+   *
+   * @generated from field: string jwks_uri = 5;
+   */
+  jwksUri: string;
+
+  /**
+   * The redirect URI to supply in the OpenID Connect flow.
+   *
+   * @generated from field: string redirect_uri = 6;
+   */
+  redirectUri: string;
+
+  /**
+   * The OAuth2 scopes supported in token claims.
+   *
+   * @generated from field: repeated string scopes = 7;
+   */
+  scopes: string[];
+
+  /**
+   * Display name
+   *
+   * @generated from field: string display_name = 8;
+   */
+  displayName: string;
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.CreateIdentityProviderRequest.CreatePlatformIdentityProvider.
+ * Use `create(CreateIdentityProviderRequest_CreatePlatformIdentityProviderSchema)` to create a new message.
+ */
+export const CreateIdentityProviderRequest_CreatePlatformIdentityProviderSchema: GenMessage<CreateIdentityProviderRequest_CreatePlatformIdentityProvider> = /*@__PURE__*/
+  messageDesc(file_pryon_api_ext_access_platform_v1alpha1_idps_idps, 1, 0);
+
+/**
+ * @generated from message pryon.access.platform.v1alpha1.idps.GetIdentityProviderRequest
+ */
+export type GetIdentityProviderRequest = Message<"pryon.access.platform.v1alpha1.idps.GetIdentityProviderRequest"> & {
+  /**
+   * Required.
+   *
+   * @generated from field: string idp_id = 1;
+   */
+  idpId: string;
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.GetIdentityProviderRequest.
+ * Use `create(GetIdentityProviderRequestSchema)` to create a new message.
+ */
+export const GetIdentityProviderRequestSchema: GenMessage<GetIdentityProviderRequest> = /*@__PURE__*/
+  messageDesc(file_pryon_api_ext_access_platform_v1alpha1_idps_idps, 2);
+
+/**
+ * @generated from message pryon.access.platform.v1alpha1.idps.UpdateIdentityProviderRequest
+ */
+export type UpdateIdentityProviderRequest = Message<"pryon.access.platform.v1alpha1.idps.UpdateIdentityProviderRequest"> & {
+  /**
+   * @generated from field: pryon.access.platform.v1alpha1.idps.PlatformIdentityProvider data = 1;
+   */
+  data?: PlatformIdentityProvider;
+
+  /**
+   * Required. A comma separated list of fields being updated in this request.
+   * The following fields are updatable:
+   *  data.type
+   *  data.email_domains
+   *  data.discovery_endpoint
+   *  data.redirect_uri
+   *  data.scopes
+   *  data.display_name
+   * Example mask declaration in JSON format:
+   *   updateMask: "data.emailDomains, data.redirectUri"
+   * see https://developers.google.com/protocol-buffers/docs/reference/google.protobuf#fieldmask
+   *
+   * @generated from field: google.protobuf.FieldMask update_mask = 2;
+   */
+  updateMask?: FieldMask;
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.UpdateIdentityProviderRequest.
+ * Use `create(UpdateIdentityProviderRequestSchema)` to create a new message.
+ */
+export const UpdateIdentityProviderRequestSchema: GenMessage<UpdateIdentityProviderRequest> = /*@__PURE__*/
+  messageDesc(file_pryon_api_ext_access_platform_v1alpha1_idps_idps, 3);
+
+/**
+ * @generated from message pryon.access.platform.v1alpha1.idps.GetIdentityProviderResponse
+ */
+export type GetIdentityProviderResponse = Message<"pryon.access.platform.v1alpha1.idps.GetIdentityProviderResponse"> & {
+  /**
+   * @generated from field: pryon.common.v1alpha1.ResourceMetadata metadata = 1;
+   */
+  metadata?: ResourceMetadata;
+
+  /**
+   * @generated from field: pryon.access.platform.v1alpha1.idps.PlatformIdentityProvider data = 2;
+   */
+  data?: PlatformIdentityProvider;
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.GetIdentityProviderResponse.
+ * Use `create(GetIdentityProviderResponseSchema)` to create a new message.
+ */
+export const GetIdentityProviderResponseSchema: GenMessage<GetIdentityProviderResponse> = /*@__PURE__*/
+  messageDesc(file_pryon_api_ext_access_platform_v1alpha1_idps_idps, 4);
+
+/**
+ * @generated from message pryon.access.platform.v1alpha1.idps.ListIdentityProviderRequest
+ */
+export type ListIdentityProviderRequest = Message<"pryon.access.platform.v1alpha1.idps.ListIdentityProviderRequest"> & {
+  /**
+   * @generated from field: int32 page_size = 1;
+   */
+  pageSize: number;
+
+  /**
+   * @generated from field: string page_token = 2;
+   */
+  pageToken: string;
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.ListIdentityProviderRequest.
+ * Use `create(ListIdentityProviderRequestSchema)` to create a new message.
+ */
+export const ListIdentityProviderRequestSchema: GenMessage<ListIdentityProviderRequest> = /*@__PURE__*/
+  messageDesc(file_pryon_api_ext_access_platform_v1alpha1_idps_idps, 5);
+
+/**
+ * @generated from message pryon.access.platform.v1alpha1.idps.ListIdentityProviderResponse
+ */
+export type ListIdentityProviderResponse = Message<"pryon.access.platform.v1alpha1.idps.ListIdentityProviderResponse"> & {
+  /**
+   * @generated from field: pryon.common.v1alpha1.CollectionMetadata metadata = 1;
+   */
+  metadata?: CollectionMetadata;
+
+  /**
+   * @generated from field: repeated pryon.access.platform.v1alpha1.idps.PlatformIdentityProvider items = 2;
+   */
+  items: PlatformIdentityProvider[];
+
+  /**
+   * @generated from field: string next_page_token = 3;
+   */
+  nextPageToken: string;
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.ListIdentityProviderResponse.
+ * Use `create(ListIdentityProviderResponseSchema)` to create a new message.
+ */
+export const ListIdentityProviderResponseSchema: GenMessage<ListIdentityProviderResponse> = /*@__PURE__*/
+  messageDesc(file_pryon_api_ext_access_platform_v1alpha1_idps_idps, 6);
+
+/**
+ * @generated from message pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderRequest
+ */
+export type DeleteIdentityProviderRequest = Message<"pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderRequest"> & {
+  /**
+   * Required.
+   *
+   * @generated from field: string idp_id = 1;
+   */
+  idpId: string;
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderRequest.
+ * Use `create(DeleteIdentityProviderRequestSchema)` to create a new message.
+ */
+export const DeleteIdentityProviderRequestSchema: GenMessage<DeleteIdentityProviderRequest> = /*@__PURE__*/
+  messageDesc(file_pryon_api_ext_access_platform_v1alpha1_idps_idps, 7);
+
+/**
+ * Standard is to define empty response and not use google.protobuf.Empty
+ *
+ * @generated from message pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderResponse
+ */
+export type DeleteIdentityProviderResponse = Message<"pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderResponse"> & {
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderResponse.
+ * Use `create(DeleteIdentityProviderResponseSchema)` to create a new message.
+ */
+export const DeleteIdentityProviderResponseSchema: GenMessage<DeleteIdentityProviderResponse> = /*@__PURE__*/
+  messageDesc(file_pryon_api_ext_access_platform_v1alpha1_idps_idps, 8);
+
+/**
+ * @generated from message pryon.access.platform.v1alpha1.idps.ListIdentityProviderOrgsRequest
+ */
+export type ListIdentityProviderOrgsRequest = Message<"pryon.access.platform.v1alpha1.idps.ListIdentityProviderOrgsRequest"> & {
+  /**
+   * Required.
+   *
+   * @generated from field: string idp_id = 1;
+   */
+  idpId: string;
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.ListIdentityProviderOrgsRequest.
+ * Use `create(ListIdentityProviderOrgsRequestSchema)` to create a new message.
+ */
+export const ListIdentityProviderOrgsRequestSchema: GenMessage<ListIdentityProviderOrgsRequest> = /*@__PURE__*/
+  messageDesc(file_pryon_api_ext_access_platform_v1alpha1_idps_idps, 9);
+
+/**
+ * @generated from message pryon.access.platform.v1alpha1.idps.ListIdentityProviderOrgsResponse
+ */
+export type ListIdentityProviderOrgsResponse = Message<"pryon.access.platform.v1alpha1.idps.ListIdentityProviderOrgsResponse"> & {
+  /**
+   * @generated from field: pryon.common.v1alpha1.CollectionMetadata metadata = 1;
+   */
+  metadata?: CollectionMetadata;
+
+  /**
+   * Required.
+   *
+   * @generated from field: string idp_id = 2;
+   */
+  idpId: string;
+
+  /**
+   * List of Org IDs
+   *
+   * @generated from field: repeated string org_ids = 3;
+   */
+  orgIds: string[];
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.ListIdentityProviderOrgsResponse.
+ * Use `create(ListIdentityProviderOrgsResponseSchema)` to create a new message.
+ */
+export const ListIdentityProviderOrgsResponseSchema: GenMessage<ListIdentityProviderOrgsResponse> = /*@__PURE__*/
+  messageDesc(file_pryon_api_ext_access_platform_v1alpha1_idps_idps, 10);
+
+/**
+ * @generated from message pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderOrgsRequest
+ */
+export type DeleteIdentityProviderOrgsRequest = Message<"pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderOrgsRequest"> & {
+  /**
+   * Required.
+   *
+   * @generated from field: string idp_id = 1;
+   */
+  idpId: string;
+
+  /**
+   * Required.
+   *
+   * @generated from field: string org_id = 2;
+   */
+  orgId: string;
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderOrgsRequest.
+ * Use `create(DeleteIdentityProviderOrgsRequestSchema)` to create a new message.
+ */
+export const DeleteIdentityProviderOrgsRequestSchema: GenMessage<DeleteIdentityProviderOrgsRequest> = /*@__PURE__*/
+  messageDesc(file_pryon_api_ext_access_platform_v1alpha1_idps_idps, 11);
+
+/**
+ * Standard is to define empty response and not use google.protobuf.Empty
+ *
+ * @generated from message pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderOrgsResponse
+ */
+export type DeleteIdentityProviderOrgsResponse = Message<"pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderOrgsResponse"> & {
+};
+
+/**
+ * Describes the message pryon.access.platform.v1alpha1.idps.DeleteIdentityProviderOrgsResponse.
+ * Use `create(DeleteIdentityProviderOrgsResponseSchema)` to create a new message.
+ */
+export const DeleteIdentityProviderOrgsResponseSchema: GenMessage<DeleteIdentityProviderOrgsResponse> = /*@__PURE__*/
+  messageDesc(file_pryon_api_ext_access_platform_v1alpha1_idps_idps, 12);
+
+/**
+ * This service is used to manage the IDPs that the platform can use
+ * This Service requires Platform Administrator privileges
+ *
+ * @generated from service pryon.access.platform.v1alpha1.idps.PlatformIdentityProviders
+ */
+export const PlatformIdentityProviders: GenService<{
+  /**
+   * CreateIdentityProvider adds the OIDC provider information.
+   *
+   * @generated from rpc pryon.access.platform.v1alpha1.idps.PlatformIdentityProviders.CreateIdentityProvider
+   */
+  createIdentityProvider: {
+    methodKind: "unary";
+    input: typeof CreateIdentityProviderRequestSchema;
+    output: typeof GetIdentityProviderResponseSchema;
+  },
+  /**
+   * Get all IDP Providers 
+   *
+   * @generated from rpc pryon.access.platform.v1alpha1.idps.PlatformIdentityProviders.ListIdentityProvider
+   */
+  listIdentityProvider: {
+    methodKind: "unary";
+    input: typeof ListIdentityProviderRequestSchema;
+    output: typeof ListIdentityProviderResponseSchema;
+  },
+  /**
+   * GetIdentityProvider retrieves the specific IDP resource
+   *
+   * @generated from rpc pryon.access.platform.v1alpha1.idps.PlatformIdentityProviders.GetIdentityProvider
+   */
+  getIdentityProvider: {
+    methodKind: "unary";
+    input: typeof GetIdentityProviderRequestSchema;
+    output: typeof GetIdentityProviderResponseSchema;
+  },
+  /**
+   * UpdateIdentityProvider alows for changing of the authentication information.
+   * Operators should be careful with updating an active organization's IDP information. Existing user sessions relying on cached tokens may be immediately impacted.
+   *
+   * @generated from rpc pryon.access.platform.v1alpha1.idps.PlatformIdentityProviders.UpdateIdentityProvider
+   */
+  updateIdentityProvider: {
+    methodKind: "unary";
+    input: typeof UpdateIdentityProviderRequestSchema;
+    output: typeof GetIdentityProviderResponseSchema;
+  },
+  /**
+   * DeleteIdentityProvider removes the IDP from the platform.  
+   * When calling via REST, the `auto_remove_from_orgs` field is specified as a query parameter
+   * This command will fail if the IDP is currently associated with an Org
+   *
+   * @generated from rpc pryon.access.platform.v1alpha1.idps.PlatformIdentityProviders.DeleteIdentityProvider
+   */
+  deleteIdentityProvider: {
+    methodKind: "unary";
+    input: typeof DeleteIdentityProviderRequestSchema;
+    output: typeof DeleteIdentityProviderResponseSchema;
+  },
+  /**
+   * ListIdentityProviderOrgs retrieves the list of Pryon Organization's this IDP resource has been associated with.
+   *
+   * @generated from rpc pryon.access.platform.v1alpha1.idps.PlatformIdentityProviders.ListIdentityProviderOrgs
+   */
+  listIdentityProviderOrgs: {
+    methodKind: "unary";
+    input: typeof ListIdentityProviderOrgsRequestSchema;
+    output: typeof ListIdentityProviderOrgsResponseSchema;
+  },
+  /**
+   * DeleteIdentityProviderOrgs removes the specified Pryon Organization(s) from this IDP resource.
+   * Operators should be careful with updating an active organization's IDP information. Existing user sessions relying on cached tokens may be immediately impacted.
+   * Note: This is the same as the DeleteOrgIdentityProvider rpc.
+   *
+   * @generated from rpc pryon.access.platform.v1alpha1.idps.PlatformIdentityProviders.DeleteIdentityProviderOrgs
+   */
+  deleteIdentityProviderOrgs: {
+    methodKind: "unary";
+    input: typeof DeleteIdentityProviderOrgsRequestSchema;
+    output: typeof DeleteIdentityProviderOrgsResponseSchema;
+  },
+}> = /*@__PURE__*/
+  serviceDesc(file_pryon_api_ext_access_platform_v1alpha1_idps_idps, 0);
 

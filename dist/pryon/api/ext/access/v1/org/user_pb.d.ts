@@ -371,6 +371,11 @@ export enum Role {
    * @generated from enum value: ORG_ADMIN = 1;
    */
   ORG_ADMIN = 1,
+
+  /**
+   * @generated from enum value: ORG_CONTENT_ADMIN = 2;
+   */
+  ORG_CONTENT_ADMIN = 2,
 }
 
 /**

@@ -36,6 +36,13 @@ export declare type CreateExchangeRequest = Message<"pryon.conversation.v1alpha1
    * @generated from field: pryon.conversation.v1alpha1.ExchangeInput input = 2;
    */
   input?: ExchangeInput;
+
+  /**
+   * Optional. Set IR configurations for CreateExchangeRequest
+   *
+   * @generated from field: pryon.conversation.v1alpha1.RetrievalRuntimeConfiguration retrieval_config = 3;
+   */
+  retrievalConfig?: RetrievalRuntimeConfiguration;
 };
 
 /**
@@ -102,6 +109,226 @@ export enum CreateWsExchangeRequest_Action {
  * Describes the enum pryon.conversation.v1alpha1.CreateWsExchangeRequest.Action.
  */
 export declare const CreateWsExchangeRequest_ActionSchema: GenEnum<CreateWsExchangeRequest_Action>;
+
+/**
+ * Configures exchange retrieval. 
+ * All fields are optional
+ *
+ * @generated from message pryon.conversation.v1alpha1.RetrievalRuntimeConfiguration
+ */
+export declare type RetrievalRuntimeConfiguration = Message<"pryon.conversation.v1alpha1.RetrievalRuntimeConfiguration"> & {
+  /**
+   * Determines minimum fusion score for retrieved answers.
+   * Value between 0 and 1. 
+   * Default is 0.0
+   *
+   * @generated from field: optional float min_score_threshold = 1;
+   */
+  minScoreThreshold?: number;
+
+  /**
+   * Up to 5 text responses for queries with no answer above min_score_threshold
+   * Default is ["Answer score did not exceed minimum threshold.""]
+   *
+   * @generated from field: repeated string below_threshold_response_text = 2;
+   */
+  belowThresholdResponseText: string[];
+
+  /**
+   * Minimum condifence score to surface a VA as top answer
+   * Value between 0 and 1
+   * Default is 0.6
+   *
+   * @generated from field: optional float verified_answer_min_score = 3;
+   */
+  verifiedAnswerMinScore?: number;
+
+  /**
+   * Upper limits for confidence score based labeling
+   *
+   * @generated from field: pryon.conversation.v1alpha1.AcceptanceThresholds acceptance_thresholds = 4;
+   */
+  acceptanceThresholds?: AcceptanceThresholds;
+
+  /**
+   * Enable out of domain detection in OOD enabled collections
+   * Default is false
+   *
+   * @generated from field: optional bool enable_ood_detection = 5;
+   */
+  enableOodDetection?: boolean;
+
+  /**
+   * Query Canonicalization maps unique queries to a user-defined canonical form 
+   * Value between 0 and 1
+   * Default is 0.0
+   *
+   * @generated from field: optional float query_canonicalization_min_score = 6;
+   */
+  queryCanonicalizationMinScore?: number;
+
+  /**
+   * List of strings that will be prefixed to short queries. 
+   * Up to 4 strings with maximum length of 5 words
+   * Default is ["what is the"]
+   *
+   * @generated from field: repeated string short_query_prefix_phrases = 7;
+   */
+  shortQueryPrefixPhrases: string[];
+
+  /**
+   * Max word count to label query as a short query for prefixing
+   * Value greater than 0, less than or equal to 3. 
+   * Default is 2.
+   *
+   * @generated from field: int32 short_query_max_words = 8;
+   */
+  shortQueryMaxWords: number;
+
+  /**
+   * Maximum number of synonym queries 
+   * Value greater than 0, less than or equal to 4.
+   * Default is 4.
+   *
+   * @generated from field: int32 num_query_rewrites = 9;
+   */
+  numQueryRewrites: number;
+
+  /**
+   * QueryClassification labels user queries before retrieval
+   *
+   * @generated from field: pryon.conversation.v1alpha1.QueryClassification query_classification = 10;
+   */
+  queryClassification?: QueryClassification;
+
+  /**
+   * QueryExtraction identifies filter terms in a user query
+   *
+   * @generated from field: pryon.conversation.v1alpha1.QueryExtraction query_extraction = 11;
+   */
+  queryExtraction?: QueryExtraction;
+};
+
+/**
+ * Describes the message pryon.conversation.v1alpha1.RetrievalRuntimeConfiguration.
+ * Use `create(RetrievalRuntimeConfigurationSchema)` to create a new message.
+ */
+export declare const RetrievalRuntimeConfigurationSchema: GenMessage<RetrievalRuntimeConfiguration>;
+
+/**
+ * Set upper limits for score based labeling
+ * Label queries as "REJECT", "WEAK ACCEPT" and "ACCEPT"
+ * "STRONG ACCEPT" upper limit is always 1.0
+ *
+ * @generated from message pryon.conversation.v1alpha1.AcceptanceThresholds
+ */
+export declare type AcceptanceThresholds = Message<"pryon.conversation.v1alpha1.AcceptanceThresholds"> & {
+  /**
+   * Required. Float less than weak_accept_upper_limit
+   *
+   * @generated from field: float reject_upper_limit = 1;
+   */
+  rejectUpperLimit: number;
+
+  /**
+   * Required. Float greater than reject_upper_limit, less than accept_upper_limit
+   *
+   * @generated from field: float weak_accept_upper_limit = 2;
+   */
+  weakAcceptUpperLimit: number;
+
+  /**
+   * Required. Float greater than weak_accept_upper_limit less than 1 
+   *
+   * @generated from field: float accept_upper_limit = 3;
+   */
+  acceptUpperLimit: number;
+};
+
+/**
+ * Describes the message pryon.conversation.v1alpha1.AcceptanceThresholds.
+ * Use `create(AcceptanceThresholdsSchema)` to create a new message.
+ */
+export declare const AcceptanceThresholdsSchema: GenMessage<AcceptanceThresholds>;
+
+/**
+ * QueryClassification labels user queries before retrieval
+ *
+ * @generated from message pryon.conversation.v1alpha1.QueryClassification
+ */
+export declare type QueryClassification = Message<"pryon.conversation.v1alpha1.QueryClassification"> & {
+  /**
+   * Default is False
+   *
+   * @generated from field: optional bool enable_query_classification = 1;
+   */
+  enableQueryClassification?: boolean;
+
+  /**
+   * List of strings, up to 128 characters each
+   * A response from this list is used for queries labeled as unintelligible
+   *
+   * @generated from field: repeated string unintelligible_query_message = 2;
+   */
+  unintelligibleQueryMessage: string[];
+
+  /**
+   * List of strings up to 128 characters each 
+   * A response from this list is used for queries labeled as unsupported language
+   *
+   * @generated from field: repeated string unsupported_lang_query_message = 3;
+   */
+  unsupportedLangQueryMessage: string[];
+
+  /**
+   * String up to 1024 characters 
+   * Collection domain, brief description of the contents of the collection
+   * Examples: "technical support" or "city public resources"
+   *
+   * @generated from field: string query_domain_prompt_excerpt = 4;
+   */
+  queryDomainPromptExcerpt: string;
+};
+
+/**
+ * Describes the message pryon.conversation.v1alpha1.QueryClassification.
+ * Use `create(QueryClassificationSchema)` to create a new message.
+ */
+export declare const QueryClassificationSchema: GenMessage<QueryClassification>;
+
+/**
+ * QueryExtraction identifies filter terms in user queries
+ *
+ * @generated from message pryon.conversation.v1alpha1.QueryExtraction
+ */
+export declare type QueryExtraction = Message<"pryon.conversation.v1alpha1.QueryExtraction"> & {
+  /**
+   * Default is true.
+   *
+   * @generated from field: optional bool enable_query_entity_extraction = 1;
+   */
+  enableQueryEntityExtraction?: boolean;
+
+  /**
+   * Default is false
+   *
+   * @generated from field: optional bool enable_query_date_extraction = 2;
+   */
+  enableQueryDateExtraction?: boolean;
+
+  /**
+   * Number of turns to use query context. Default is -1 (no turns)
+   *
+   * @generated from field: optional int32 query_context_lifespan = 3;
+   */
+  queryContextLifespan?: number;
+};
+
+/**
+ * Describes the message pryon.conversation.v1alpha1.QueryExtraction.
+ * Use `create(QueryExtractionSchema)` to create a new message.
+ */
+export declare const QueryExtractionSchema: GenMessage<QueryExtraction>;
 
 /**
  * @generated from message pryon.conversation.v1alpha1.ExchangeInput

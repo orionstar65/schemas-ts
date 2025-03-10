@@ -22,7 +22,7 @@ import type { JsonObject, Message } from "@bufbuild/protobuf";
  * Describes the file pryon/api/ext/conversation/v1alpha1/exchange.proto.
  */
 export const file_pryon_api_ext_conversation_v1alpha1_exchange: GenFile = /*@__PURE__*/
-  fileDesc("CjJwcnlvbi9hcGkvZXh0L2NvbnZlcnNhdGlvbi92MWFscGhhMS9leGNoYW5nZS5wcm90bxIbcHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExImsKFUNyZWF0ZUV4Y2hhbmdlUmVxdWVzdBIXCg9jb252ZXJzYXRpb25faWQYASABKAkSOQoFaW5wdXQYAiABKAsyKi5wcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTEuRXhjaGFuZ2VJbnB1dCLrAQoXQ3JlYXRlV3NFeGNoYW5nZVJlcXVlc3QSSwoGYWN0aW9uGAEgASgOMjsucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkNyZWF0ZVdzRXhjaGFuZ2VSZXF1ZXN0LkFjdGlvbhJMChBleGNoYW5nZV9yZXF1ZXN0GAIgASgLMjIucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkNyZWF0ZUV4Y2hhbmdlUmVxdWVzdCI1CgZBY3Rpb24SFgoSVU5TUEVDSUZJRURfQUNUSU9OEAASCQoFU1RBUlQQARIICgRTVE9QEAIihAMKDUV4Y2hhbmdlSW5wdXQSQAoGb3B0aW9uGAEgASgLMjAucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkV4Y2hhbmdlSW5wdXRPcHRpb24SEwoLbGFuZ3VhZ2VfaWQYAiABKAkSEAoIcmF3X3RleHQYAyABKAkSQgoJcmF3X2F1ZGlvGAQgASgLMi8ucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkV4Y2hhbmdlQXVkaW9JbnB1dBJjChVyZWNvbW1lbmRlZF9xdWVzdGlvbnMYBSABKA4yRC5wcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTEuRXhjaGFuZ2VJbnB1dC5BZGRpdGlvbmFsUXVlc3Rpb25SZXF1ZXN0ImEKGUFkZGl0aW9uYWxRdWVzdGlvblJlcXVlc3QSDwoLVU5TUEVDSUZJRUQQABILCgdSRUxBVEVEEAESDAoIRk9MTE9XVVAQAhIYChRSRUxBVEVEX0FORF9GT0xMT1dVUBADIvUDChNFeGNoYW5nZUlucHV0T3B0aW9uEhwKFGF1ZGlvX291dHB1dF9lbmFibGVkGAEgASgIEhsKE2tub3dsZWRnZV9kb21haW5faWQYAiABKAkSEwoLbWF4X291dHB1dHMYAyABKAUSFQoNY29sbGVjdGlvbl9pZBgEIAEoCRIcChRtYXhfc2VudGVuY2Vfb3V0cHV0cxgFIAEoBRIbChNtYXhfY29uY2lzZV9vdXRwdXRzGAYgASgFEhkKEWNvbnRlbnRfZ3JvdXBfaWRzGAcgAygJEhMKC3N1YmplY3RfaWRzGAggAygJEkAKBmZpbHRlchgJIAEoCzIwLnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5FeGNoYW5nZUlucHV0RmlsdGVyEigKB2NvbnRleHQYCiABKAsyFy5nb29nbGUucHJvdG9idWYuU3RydWN0EloKG2RhdGFfc291cmNlX21ldGFkYXRhX2ZpbHRlchgLIAEoCzI1LnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5EYXRhU291cmNlTWV0YWRhdGFGaWx0ZXISRAoPbWV0YWRhdGFfZmlsdGVyGAwgASgLMisucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLk1ldGFkYXRhRmlsdGVyIiMKDk1ldGFkYXRhRmlsdGVyEhEKCWNvbmRpdGlvbhgBIAEoCSItChhEYXRhU291cmNlTWV0YWRhdGFGaWx0ZXISEQoJY29uZGl0aW9uGAEgASgJIigKE0V4Y2hhbmdlSW5wdXRGaWx0ZXISEQoJY29uZGl0aW9uGAEgASgJItYBChJFeGNoYW5nZUF1ZGlvSW5wdXQSVQoOYXVkaW9fZW5jb2RpbmcYASABKA4yPS5wcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTEuRXhjaGFuZ2VBdWRpb0lucHV0LkF1ZGlvRW5jb2RpbmcSGQoRc2FtcGxlX3JhdGVfaGVydHoYAiABKAUSDwoHY29udGVudBgDIAEoDCI9Cg1BdWRpb0VuY29kaW5nEh4KGlVOU1BFQ0lGSUVEX0FVRElPX0VOQ09ESU5HEAASDAoITElORUFSMTYQASLZAQoWQ3JlYXRlRXhjaGFuZ2VSZXNwb25zZRI5CghtZXRhZGF0YRgBIAEoCzInLnByeW9uLmNvbW1vbi52MWFscGhhMS5SZXNvdXJjZU1ldGFkYXRhEj8KBGRhdGEYAiABKAsyMS5wcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTEuRXhjaGFuZ2VSZXNwb25zZURhdGESDwoHdXNlcl9pZBgDIAEoCRIbChNrbm93bGVkZ2VfZG9tYWluX2lkGAQgASgJEhUKDWNvbGxlY3Rpb25faWQYBSABKAki3QEKGENyZWF0ZVdzRXhjaGFuZ2VSZXNwb25zZRI5CghtZXRhZGF0YRgBIAEoCzInLnByeW9uLmNvbW1vbi52MWFscGhhMS5SZXNvdXJjZU1ldGFkYXRhEkEKBGRhdGEYAiABKAsyMy5wcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTEuV3NFeGNoYW5nZVJlc3BvbnNlRGF0YRIPCgd1c2VyX2lkGAMgASgJEhsKE2tub3dsZWRnZV9kb21haW5faWQYBCABKAkSFQoNY29sbGVjdGlvbl9pZBgFIAEoCSKxAgoWV3NFeGNoYW5nZVJlc3BvbnNlRGF0YRJICgVzdGF0ZRgBIAEoDjI5LnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5Xc0V4Y2hhbmdlUmVzcG9uc2VEYXRhLlN0YXRlEkMKCGV4Y2hhbmdlGAIgASgLMjEucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkV4Y2hhbmdlUmVzcG9uc2VEYXRhEiEKBWVycm9yGAMgASgLMhIuZ29vZ2xlLnJwYy5TdGF0dXMiZQoFU3RhdGUSFQoRVU5TUEVDSUZJRURfU1RBVEUQABIJCgVFUlJPUhABEg4KClBST0NFU1NJTkcQAhIQCgxRVUVSWV9SRVNVTFQQAxIYChRQUk9DRVNTSU5HX0NPTVBMRVRFRBAEItEBChRFeGNoYW5nZVJlc3BvbnNlRGF0YRITCgtleGNoYW5nZV9pZBgBIAEoCRIXCg9jb252ZXJzYXRpb25faWQYAiABKAkSTgoQbm9ybWFsaXplZF9pbnB1dBgDIAEoCzI0LnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5Ob3JtYWxpemVkRXhjaGFuZ2VJbnB1dBI7CgZvdXRwdXQYBCADKAsyKy5wcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTEuRXhjaGFuZ2VPdXRwdXQingEKF05vcm1hbGl6ZWRFeGNoYW5nZUlucHV0EhsKE25vcm1hbGl6ZWRfaW5wdXRfaWQYASABKAkSEAoIcmF3X3RleHQYAiABKAkSFwoPdW5kZXJzdG9vZF90ZXh0GAMgASgJEh4KFnVuZGVyc3Rvb2Rfc3ViamVjdF9pZHMYBCADKAkSGwoTc3VnZ2VzdGVkX3Jhd190ZXh0cxgFIAMoCSLYBAoORXhjaGFuZ2VPdXRwdXQSEQoJb3V0cHV0X2lkGAEgASgJEgwKBHRleHQYAiABKAkSFAoMc3VtbWFyeV90ZXh0GAMgASgJEj8KBWF1ZGlvGAQgASgLMjAucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkV4Y2hhbmdlQXVkaW9PdXRwdXQSUQoLYXR0YWNobWVudHMYBSADKAsyPC5wcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTEuRXhjaGFuZ2VPdXRwdXQuQXR0YWNobWVudHNFbnRyeRITCgtzdWJqZWN0X2lkcxgHIAMoCRI1Cgdjb250ZXh0GAggASgLMiQucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkNvbnRleHQSYQoUZGF0YV9zb3VyY2VfbWV0YWRhdGEYCSADKAsyQy5wcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTEuRXhjaGFuZ2VPdXRwdXQuRGF0YVNvdXJjZU1ldGFkYXRhRW50cnkaWwoQQXR0YWNobWVudHNFbnRyeRILCgNrZXkYASABKAkSNgoFdmFsdWUYAiABKAsyJy5wcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTEuQXR0YWNobWVudDoCOAEabwoXRGF0YVNvdXJjZU1ldGFkYXRhRW50cnkSCwoDa2V5GAEgASgJEkMKBXZhbHVlGAIgASgLMjQucHJ5b24ua25vd2xlZGdlLmNvbnRlbnQudjFhbHBoYTEuRGF0YVNvdXJjZU1ldGFkYXRhOgI4ASI4CgdDb250ZXh0Ei0KDGF1Z21lbnRhdGlvbhgBIAEoCzIXLmdvb2dsZS5wcm90b2J1Zi5TdHJ1Y3Qi+gEKE0V4Y2hhbmdlQXVkaW9PdXRwdXQSFwoPYXVkaW9fb3V0cHV0X2lkGAEgASgJElYKDmF1ZGlvX2VuY29kaW5nGAIgASgOMj4ucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkV4Y2hhbmdlQXVkaW9PdXRwdXQuQXVkaW9FbmNvZGluZxIZChFzYW1wbGVfcmF0ZV9oZXJ0ehgDIAEoBRIPCgdjb250ZW50GAQgASgMIkYKDUF1ZGlvRW5jb2RpbmcSHgoaVU5TUEVDSUZJRURfQVVESU9fRU5DT0RJTkcQABIMCghMSU5FQVIxNhABEgcKA01QMxACIjwKEkdldEV4Y2hhbmdlUmVxdWVzdBITCgtleGNoYW5nZV9pZBgBIAEoCRIRCglvdXRwdXRfaWQYAiABKAki1gEKE0dldEV4Y2hhbmdlUmVzcG9uc2USOQoIbWV0YWRhdGEYASABKAsyJy5wcnlvbi5jb21tb24udjFhbHBoYTEuUmVzb3VyY2VNZXRhZGF0YRI/CgRkYXRhGAIgASgLMjEucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkV4Y2hhbmdlUmVzcG9uc2VEYXRhEg8KB3VzZXJfaWQYAyABKAkSGwoTa25vd2xlZGdlX2RvbWFpbl9pZBgEIAEoCRIVCg1jb2xsZWN0aW9uX2lkGAUgASgJIuEBChRMaXN0RXhjaGFuZ2VzUmVxdWVzdBIVCg1jb2xsZWN0aW9uX2lkGAEgASgJEhsKE2tub3dsZWRnZV9kb21haW5faWQYAiABKAkSLgoKc3RhcnRfdGltZRgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5UaW1lc3RhbXASLAoIZW5kX3RpbWUYBCABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wEhEKCXBhZ2Vfc2l6ZRgFIAEoBRISCgpwYWdlX3Rva2VuGAYgASgJEhAKCG9yZGVyX2J5GAcgASgJItMBChVMaXN0RXhjaGFuZ2VzUmVzcG9uc2USOwoIbWV0YWRhdGEYASABKAsyKS5wcnlvbi5jb21tb24udjFhbHBoYTEuQ29sbGVjdGlvbk1ldGFkYXRhEj8KBWl0ZW1zGAIgAygLMjAucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkdldEV4Y2hhbmdlUmVzcG9uc2USFwoPbmV4dF9wYWdlX3Rva2VuGAMgASgJEhEKCXBhZ2Vfc2l6ZRgEIAEoBRIQCghvcmRlcl9ieRgFIAEoCTLaBQoIRXhjaGFuZ2USsQEKDkNyZWF0ZUV4Y2hhbmdlEjIucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkNyZWF0ZUV4Y2hhbmdlUmVxdWVzdBozLnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5DcmVhdGVFeGNoYW5nZVJlc3BvbnNlIjaC0+STAig6ASoiIy9hcGkvY29udmVyc2F0aW9uL3YxYWxwaGExL2V4Y2hhbmdlgqu1qQICGAEStAEKC0dldEV4Y2hhbmdlEi8ucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkdldEV4Y2hhbmdlUmVxdWVzdBowLnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5HZXRFeGNoYW5nZVJlc3BvbnNlIkKC0+STAjQSMi9hcGkvY29udmVyc2F0aW9uL3YxYWxwaGExL2V4Y2hhbmdlcy97ZXhjaGFuZ2VfaWR9gqu1qQICGAESuwEKEENyZWF0ZVdzRXhjaGFuZ2USNC5wcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTEuQ3JlYXRlV3NFeGNoYW5nZVJlcXVlc3QaNS5wcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTEuQ3JlYXRlV3NFeGNoYW5nZVJlc3BvbnNlIjqC0+STAiw6ASoiJy9hcGkvY29udmVyc2F0aW9uL3YxYWxwaGExL2V4Y2hhbmdlL3dzc4KrtakCAhgBEqQBCg1MaXN0RXhjaGFuZ2VzEjEucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkxpc3RFeGNoYW5nZXNSZXF1ZXN0GjIucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkxpc3RFeGNoYW5nZXNSZXNwb25zZSIsgtPkkwImEiQvYXBpL2NvbnZlcnNhdGlvbi92MWFscGhhMS9leGNoYW5nZXNCjAEKG3ByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMUINRXhjaGFuZ2VQcm90b1ABWlxiaXRidWNrZXQub3JnL3ByeW9uaW5jL2FwaS1zY2hlbWEvZ2VuL3BiLWdvL3ByeW9uL2FwaS9leHQvY29udmVyc2F0aW9uL3YxYWxwaGExO2NvbnZlcnNhdGlvbmIGcHJvdG8z", [file_upstream_google_api_annotations, file_google_protobuf_timestamp, file_google_protobuf_struct, file_google_rpc_status, file_pryon_api_ext_common_v1alpha1_resource_metadata, file_pryon_api_ext_conversation_v1alpha1_common, file_pryon_api_ext_knowledge_content_v1alpha1_content_extract, file_pryon_api_annotations_annotations]);
+  fileDesc("CjJwcnlvbi9hcGkvZXh0L2NvbnZlcnNhdGlvbi92MWFscGhhMS9leGNoYW5nZS5wcm90bxIbcHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExIsEBChVDcmVhdGVFeGNoYW5nZVJlcXVlc3QSFwoPY29udmVyc2F0aW9uX2lkGAEgASgJEjkKBWlucHV0GAIgASgLMioucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkV4Y2hhbmdlSW5wdXQSVAoQcmV0cmlldmFsX2NvbmZpZxgDIAEoCzI6LnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5SZXRyaWV2YWxSdW50aW1lQ29uZmlndXJhdGlvbiLrAQoXQ3JlYXRlV3NFeGNoYW5nZVJlcXVlc3QSSwoGYWN0aW9uGAEgASgOMjsucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkNyZWF0ZVdzRXhjaGFuZ2VSZXF1ZXN0LkFjdGlvbhJMChBleGNoYW5nZV9yZXF1ZXN0GAIgASgLMjIucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkNyZWF0ZUV4Y2hhbmdlUmVxdWVzdCI1CgZBY3Rpb24SFgoSVU5TUEVDSUZJRURfQUNUSU9OEAASCQoFU1RBUlQQARIICgRTVE9QEAIinwUKHVJldHJpZXZhbFJ1bnRpbWVDb25maWd1cmF0aW9uEiAKE21pbl9zY29yZV90aHJlc2hvbGQYASABKAJIAIgBARIlCh1iZWxvd190aHJlc2hvbGRfcmVzcG9uc2VfdGV4dBgCIAMoCRImChl2ZXJpZmllZF9hbnN3ZXJfbWluX3Njb3JlGAMgASgCSAGIAQESUAoVYWNjZXB0YW5jZV90aHJlc2hvbGRzGAQgASgLMjEucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkFjY2VwdGFuY2VUaHJlc2hvbGRzEiEKFGVuYWJsZV9vb2RfZGV0ZWN0aW9uGAUgASgISAKIAQESLQogcXVlcnlfY2Fub25pY2FsaXphdGlvbl9taW5fc2NvcmUYBiABKAJIA4gBARIiChpzaG9ydF9xdWVyeV9wcmVmaXhfcGhyYXNlcxgHIAMoCRIdChVzaG9ydF9xdWVyeV9tYXhfd29yZHMYCCABKAUSGgoSbnVtX3F1ZXJ5X3Jld3JpdGVzGAkgASgFEk4KFHF1ZXJ5X2NsYXNzaWZpY2F0aW9uGAogASgLMjAucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLlF1ZXJ5Q2xhc3NpZmljYXRpb24SRgoQcXVlcnlfZXh0cmFjdGlvbhgLIAEoCzIsLnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5RdWVyeUV4dHJhY3Rpb25CFgoUX21pbl9zY29yZV90aHJlc2hvbGRCHAoaX3ZlcmlmaWVkX2Fuc3dlcl9taW5fc2NvcmVCFwoVX2VuYWJsZV9vb2RfZGV0ZWN0aW9uQiMKIV9xdWVyeV9jYW5vbmljYWxpemF0aW9uX21pbl9zY29yZSJvChRBY2NlcHRhbmNlVGhyZXNob2xkcxIaChJyZWplY3RfdXBwZXJfbGltaXQYASABKAISHwoXd2Vha19hY2NlcHRfdXBwZXJfbGltaXQYAiABKAISGgoSYWNjZXB0X3VwcGVyX2xpbWl0GAMgASgCItIBChNRdWVyeUNsYXNzaWZpY2F0aW9uEigKG2VuYWJsZV9xdWVyeV9jbGFzc2lmaWNhdGlvbhgBIAEoCEgAiAEBEiQKHHVuaW50ZWxsaWdpYmxlX3F1ZXJ5X21lc3NhZ2UYAiADKAkSJgoedW5zdXBwb3J0ZWRfbGFuZ19xdWVyeV9tZXNzYWdlGAMgAygJEiMKG3F1ZXJ5X2RvbWFpbl9wcm9tcHRfZXhjZXJwdBgEIAEoCUIeChxfZW5hYmxlX3F1ZXJ5X2NsYXNzaWZpY2F0aW9uIu0BCg9RdWVyeUV4dHJhY3Rpb24SKwoeZW5hYmxlX3F1ZXJ5X2VudGl0eV9leHRyYWN0aW9uGAEgASgISACIAQESKQocZW5hYmxlX3F1ZXJ5X2RhdGVfZXh0cmFjdGlvbhgCIAEoCEgBiAEBEiMKFnF1ZXJ5X2NvbnRleHRfbGlmZXNwYW4YAyABKAVIAogBAUIhCh9fZW5hYmxlX3F1ZXJ5X2VudGl0eV9leHRyYWN0aW9uQh8KHV9lbmFibGVfcXVlcnlfZGF0ZV9leHRyYWN0aW9uQhkKF19xdWVyeV9jb250ZXh0X2xpZmVzcGFuIoQDCg1FeGNoYW5nZUlucHV0EkAKBm9wdGlvbhgBIAEoCzIwLnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5FeGNoYW5nZUlucHV0T3B0aW9uEhMKC2xhbmd1YWdlX2lkGAIgASgJEhAKCHJhd190ZXh0GAMgASgJEkIKCXJhd19hdWRpbxgEIAEoCzIvLnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5FeGNoYW5nZUF1ZGlvSW5wdXQSYwoVcmVjb21tZW5kZWRfcXVlc3Rpb25zGAUgASgOMkQucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkV4Y2hhbmdlSW5wdXQuQWRkaXRpb25hbFF1ZXN0aW9uUmVxdWVzdCJhChlBZGRpdGlvbmFsUXVlc3Rpb25SZXF1ZXN0Eg8KC1VOU1BFQ0lGSUVEEAASCwoHUkVMQVRFRBABEgwKCEZPTExPV1VQEAISGAoUUkVMQVRFRF9BTkRfRk9MTE9XVVAQAyL1AwoTRXhjaGFuZ2VJbnB1dE9wdGlvbhIcChRhdWRpb19vdXRwdXRfZW5hYmxlZBgBIAEoCBIbChNrbm93bGVkZ2VfZG9tYWluX2lkGAIgASgJEhMKC21heF9vdXRwdXRzGAMgASgFEhUKDWNvbGxlY3Rpb25faWQYBCABKAkSHAoUbWF4X3NlbnRlbmNlX291dHB1dHMYBSABKAUSGwoTbWF4X2NvbmNpc2Vfb3V0cHV0cxgGIAEoBRIZChFjb250ZW50X2dyb3VwX2lkcxgHIAMoCRITCgtzdWJqZWN0X2lkcxgIIAMoCRJACgZmaWx0ZXIYCSABKAsyMC5wcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTEuRXhjaGFuZ2VJbnB1dEZpbHRlchIoCgdjb250ZXh0GAogASgLMhcuZ29vZ2xlLnByb3RvYnVmLlN0cnVjdBJaChtkYXRhX3NvdXJjZV9tZXRhZGF0YV9maWx0ZXIYCyABKAsyNS5wcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTEuRGF0YVNvdXJjZU1ldGFkYXRhRmlsdGVyEkQKD21ldGFkYXRhX2ZpbHRlchgMIAEoCzIrLnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5NZXRhZGF0YUZpbHRlciIjCg5NZXRhZGF0YUZpbHRlchIRCgljb25kaXRpb24YASABKAkiLQoYRGF0YVNvdXJjZU1ldGFkYXRhRmlsdGVyEhEKCWNvbmRpdGlvbhgBIAEoCSIoChNFeGNoYW5nZUlucHV0RmlsdGVyEhEKCWNvbmRpdGlvbhgBIAEoCSLWAQoSRXhjaGFuZ2VBdWRpb0lucHV0ElUKDmF1ZGlvX2VuY29kaW5nGAEgASgOMj0ucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkV4Y2hhbmdlQXVkaW9JbnB1dC5BdWRpb0VuY29kaW5nEhkKEXNhbXBsZV9yYXRlX2hlcnR6GAIgASgFEg8KB2NvbnRlbnQYAyABKAwiPQoNQXVkaW9FbmNvZGluZxIeChpVTlNQRUNJRklFRF9BVURJT19FTkNPRElORxAAEgwKCExJTkVBUjE2EAEi2QEKFkNyZWF0ZUV4Y2hhbmdlUmVzcG9uc2USOQoIbWV0YWRhdGEYASABKAsyJy5wcnlvbi5jb21tb24udjFhbHBoYTEuUmVzb3VyY2VNZXRhZGF0YRI/CgRkYXRhGAIgASgLMjEucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkV4Y2hhbmdlUmVzcG9uc2VEYXRhEg8KB3VzZXJfaWQYAyABKAkSGwoTa25vd2xlZGdlX2RvbWFpbl9pZBgEIAEoCRIVCg1jb2xsZWN0aW9uX2lkGAUgASgJIt0BChhDcmVhdGVXc0V4Y2hhbmdlUmVzcG9uc2USOQoIbWV0YWRhdGEYASABKAsyJy5wcnlvbi5jb21tb24udjFhbHBoYTEuUmVzb3VyY2VNZXRhZGF0YRJBCgRkYXRhGAIgASgLMjMucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLldzRXhjaGFuZ2VSZXNwb25zZURhdGESDwoHdXNlcl9pZBgDIAEoCRIbChNrbm93bGVkZ2VfZG9tYWluX2lkGAQgASgJEhUKDWNvbGxlY3Rpb25faWQYBSABKAkisQIKFldzRXhjaGFuZ2VSZXNwb25zZURhdGESSAoFc3RhdGUYASABKA4yOS5wcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTEuV3NFeGNoYW5nZVJlc3BvbnNlRGF0YS5TdGF0ZRJDCghleGNoYW5nZRgCIAEoCzIxLnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5FeGNoYW5nZVJlc3BvbnNlRGF0YRIhCgVlcnJvchgDIAEoCzISLmdvb2dsZS5ycGMuU3RhdHVzImUKBVN0YXRlEhUKEVVOU1BFQ0lGSUVEX1NUQVRFEAASCQoFRVJST1IQARIOCgpQUk9DRVNTSU5HEAISEAoMUVVFUllfUkVTVUxUEAMSGAoUUFJPQ0VTU0lOR19DT01QTEVURUQQBCLRAQoURXhjaGFuZ2VSZXNwb25zZURhdGESEwoLZXhjaGFuZ2VfaWQYASABKAkSFwoPY29udmVyc2F0aW9uX2lkGAIgASgJEk4KEG5vcm1hbGl6ZWRfaW5wdXQYAyABKAsyNC5wcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTEuTm9ybWFsaXplZEV4Y2hhbmdlSW5wdXQSOwoGb3V0cHV0GAQgAygLMisucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkV4Y2hhbmdlT3V0cHV0Ip4BChdOb3JtYWxpemVkRXhjaGFuZ2VJbnB1dBIbChNub3JtYWxpemVkX2lucHV0X2lkGAEgASgJEhAKCHJhd190ZXh0GAIgASgJEhcKD3VuZGVyc3Rvb2RfdGV4dBgDIAEoCRIeChZ1bmRlcnN0b29kX3N1YmplY3RfaWRzGAQgAygJEhsKE3N1Z2dlc3RlZF9yYXdfdGV4dHMYBSADKAki2AQKDkV4Y2hhbmdlT3V0cHV0EhEKCW91dHB1dF9pZBgBIAEoCRIMCgR0ZXh0GAIgASgJEhQKDHN1bW1hcnlfdGV4dBgDIAEoCRI/CgVhdWRpbxgEIAEoCzIwLnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5FeGNoYW5nZUF1ZGlvT3V0cHV0ElEKC2F0dGFjaG1lbnRzGAUgAygLMjwucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkV4Y2hhbmdlT3V0cHV0LkF0dGFjaG1lbnRzRW50cnkSEwoLc3ViamVjdF9pZHMYByADKAkSNQoHY29udGV4dBgIIAEoCzIkLnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5Db250ZXh0EmEKFGRhdGFfc291cmNlX21ldGFkYXRhGAkgAygLMkMucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkV4Y2hhbmdlT3V0cHV0LkRhdGFTb3VyY2VNZXRhZGF0YUVudHJ5GlsKEEF0dGFjaG1lbnRzRW50cnkSCwoDa2V5GAEgASgJEjYKBXZhbHVlGAIgASgLMicucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkF0dGFjaG1lbnQ6AjgBGm8KF0RhdGFTb3VyY2VNZXRhZGF0YUVudHJ5EgsKA2tleRgBIAEoCRJDCgV2YWx1ZRgCIAEoCzI0LnByeW9uLmtub3dsZWRnZS5jb250ZW50LnYxYWxwaGExLkRhdGFTb3VyY2VNZXRhZGF0YToCOAEiOAoHQ29udGV4dBItCgxhdWdtZW50YXRpb24YASABKAsyFy5nb29nbGUucHJvdG9idWYuU3RydWN0IvoBChNFeGNoYW5nZUF1ZGlvT3V0cHV0EhcKD2F1ZGlvX291dHB1dF9pZBgBIAEoCRJWCg5hdWRpb19lbmNvZGluZxgCIAEoDjI+LnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5FeGNoYW5nZUF1ZGlvT3V0cHV0LkF1ZGlvRW5jb2RpbmcSGQoRc2FtcGxlX3JhdGVfaGVydHoYAyABKAUSDwoHY29udGVudBgEIAEoDCJGCg1BdWRpb0VuY29kaW5nEh4KGlVOU1BFQ0lGSUVEX0FVRElPX0VOQ09ESU5HEAASDAoITElORUFSMTYQARIHCgNNUDMQAiI8ChJHZXRFeGNoYW5nZVJlcXVlc3QSEwoLZXhjaGFuZ2VfaWQYASABKAkSEQoJb3V0cHV0X2lkGAIgASgJItYBChNHZXRFeGNoYW5nZVJlc3BvbnNlEjkKCG1ldGFkYXRhGAEgASgLMicucHJ5b24uY29tbW9uLnYxYWxwaGExLlJlc291cmNlTWV0YWRhdGESPwoEZGF0YRgCIAEoCzIxLnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5FeGNoYW5nZVJlc3BvbnNlRGF0YRIPCgd1c2VyX2lkGAMgASgJEhsKE2tub3dsZWRnZV9kb21haW5faWQYBCABKAkSFQoNY29sbGVjdGlvbl9pZBgFIAEoCSLhAQoUTGlzdEV4Y2hhbmdlc1JlcXVlc3QSFQoNY29sbGVjdGlvbl9pZBgBIAEoCRIbChNrbm93bGVkZ2VfZG9tYWluX2lkGAIgASgJEi4KCnN0YXJ0X3RpbWUYAyABKAsyGi5nb29nbGUucHJvdG9idWYuVGltZXN0YW1wEiwKCGVuZF90aW1lGAQgASgLMhouZ29vZ2xlLnByb3RvYnVmLlRpbWVzdGFtcBIRCglwYWdlX3NpemUYBSABKAUSEgoKcGFnZV90b2tlbhgGIAEoCRIQCghvcmRlcl9ieRgHIAEoCSLTAQoVTGlzdEV4Y2hhbmdlc1Jlc3BvbnNlEjsKCG1ldGFkYXRhGAEgASgLMikucHJ5b24uY29tbW9uLnYxYWxwaGExLkNvbGxlY3Rpb25NZXRhZGF0YRI/CgVpdGVtcxgCIAMoCzIwLnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5HZXRFeGNoYW5nZVJlc3BvbnNlEhcKD25leHRfcGFnZV90b2tlbhgDIAEoCRIRCglwYWdlX3NpemUYBCABKAUSEAoIb3JkZXJfYnkYBSABKAky2gUKCEV4Y2hhbmdlErEBCg5DcmVhdGVFeGNoYW5nZRIyLnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5DcmVhdGVFeGNoYW5nZVJlcXVlc3QaMy5wcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTEuQ3JlYXRlRXhjaGFuZ2VSZXNwb25zZSI2gtPkkwIoOgEqIiMvYXBpL2NvbnZlcnNhdGlvbi92MWFscGhhMS9leGNoYW5nZYKrtakCAhgBErQBCgtHZXRFeGNoYW5nZRIvLnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5HZXRFeGNoYW5nZVJlcXVlc3QaMC5wcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTEuR2V0RXhjaGFuZ2VSZXNwb25zZSJCgtPkkwI0EjIvYXBpL2NvbnZlcnNhdGlvbi92MWFscGhhMS9leGNoYW5nZXMve2V4Y2hhbmdlX2lkfYKrtakCAhgBErsBChBDcmVhdGVXc0V4Y2hhbmdlEjQucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkNyZWF0ZVdzRXhjaGFuZ2VSZXF1ZXN0GjUucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkNyZWF0ZVdzRXhjaGFuZ2VSZXNwb25zZSI6gtPkkwIsOgEqIicvYXBpL2NvbnZlcnNhdGlvbi92MWFscGhhMS9leGNoYW5nZS93c3OCq7WpAgIYARKkAQoNTGlzdEV4Y2hhbmdlcxIxLnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5MaXN0RXhjaGFuZ2VzUmVxdWVzdBoyLnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5MaXN0RXhjaGFuZ2VzUmVzcG9uc2UiLILT5JMCJhIkL2FwaS9jb252ZXJzYXRpb24vdjFhbHBoYTEvZXhjaGFuZ2VzQowBChtwcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTFCDUV4Y2hhbmdlUHJvdG9QAVpcYml0YnVja2V0Lm9yZy9wcnlvbmluYy9hcGktc2NoZW1hL2dlbi9wYi1nby9wcnlvbi9hcGkvZXh0L2NvbnZlcnNhdGlvbi92MWFscGhhMTtjb252ZXJzYXRpb25iBnByb3RvMw", [file_upstream_google_api_annotations, file_google_protobuf_timestamp, file_google_protobuf_struct, file_google_rpc_status, file_pryon_api_ext_common_v1alpha1_resource_metadata, file_pryon_api_ext_conversation_v1alpha1_common, file_pryon_api_ext_knowledge_content_v1alpha1_content_extract, file_pryon_api_annotations_annotations]);
 
 /**
  * The top-level message sent by the client for the CreateExchange method.
@@ -45,6 +45,13 @@ export type CreateExchangeRequest = Message<"pryon.conversation.v1alpha1.CreateE
    * @generated from field: pryon.conversation.v1alpha1.ExchangeInput input = 2;
    */
   input?: ExchangeInput;
+
+  /**
+   * Optional. Set IR configurations for CreateExchangeRequest
+   *
+   * @generated from field: pryon.conversation.v1alpha1.RetrievalRuntimeConfiguration retrieval_config = 3;
+   */
+  retrievalConfig?: RetrievalRuntimeConfiguration;
 };
 
 /**
@@ -116,6 +123,230 @@ export const CreateWsExchangeRequest_ActionSchema: GenEnum<CreateWsExchangeReque
   enumDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 1, 0);
 
 /**
+ * Configures exchange retrieval. 
+ * All fields are optional
+ *
+ * @generated from message pryon.conversation.v1alpha1.RetrievalRuntimeConfiguration
+ */
+export type RetrievalRuntimeConfiguration = Message<"pryon.conversation.v1alpha1.RetrievalRuntimeConfiguration"> & {
+  /**
+   * Determines minimum fusion score for retrieved answers.
+   * Value between 0 and 1. 
+   * Default is 0.0
+   *
+   * @generated from field: optional float min_score_threshold = 1;
+   */
+  minScoreThreshold?: number;
+
+  /**
+   * Up to 5 text responses for queries with no answer above min_score_threshold
+   * Default is ["Answer score did not exceed minimum threshold.""]
+   *
+   * @generated from field: repeated string below_threshold_response_text = 2;
+   */
+  belowThresholdResponseText: string[];
+
+  /**
+   * Minimum condifence score to surface a VA as top answer
+   * Value between 0 and 1
+   * Default is 0.6
+   *
+   * @generated from field: optional float verified_answer_min_score = 3;
+   */
+  verifiedAnswerMinScore?: number;
+
+  /**
+   * Upper limits for confidence score based labeling
+   *
+   * @generated from field: pryon.conversation.v1alpha1.AcceptanceThresholds acceptance_thresholds = 4;
+   */
+  acceptanceThresholds?: AcceptanceThresholds;
+
+  /**
+   * Enable out of domain detection in OOD enabled collections
+   * Default is false
+   *
+   * @generated from field: optional bool enable_ood_detection = 5;
+   */
+  enableOodDetection?: boolean;
+
+  /**
+   * Query Canonicalization maps unique queries to a user-defined canonical form 
+   * Value between 0 and 1
+   * Default is 0.0
+   *
+   * @generated from field: optional float query_canonicalization_min_score = 6;
+   */
+  queryCanonicalizationMinScore?: number;
+
+  /**
+   * List of strings that will be prefixed to short queries. 
+   * Up to 4 strings with maximum length of 5 words
+   * Default is ["what is the"]
+   *
+   * @generated from field: repeated string short_query_prefix_phrases = 7;
+   */
+  shortQueryPrefixPhrases: string[];
+
+  /**
+   * Max word count to label query as a short query for prefixing
+   * Value greater than 0, less than or equal to 3. 
+   * Default is 2.
+   *
+   * @generated from field: int32 short_query_max_words = 8;
+   */
+  shortQueryMaxWords: number;
+
+  /**
+   * Maximum number of synonym queries 
+   * Value greater than 0, less than or equal to 4.
+   * Default is 4.
+   *
+   * @generated from field: int32 num_query_rewrites = 9;
+   */
+  numQueryRewrites: number;
+
+  /**
+   * QueryClassification labels user queries before retrieval
+   *
+   * @generated from field: pryon.conversation.v1alpha1.QueryClassification query_classification = 10;
+   */
+  queryClassification?: QueryClassification;
+
+  /**
+   * QueryExtraction identifies filter terms in a user query
+   *
+   * @generated from field: pryon.conversation.v1alpha1.QueryExtraction query_extraction = 11;
+   */
+  queryExtraction?: QueryExtraction;
+};
+
+/**
+ * Describes the message pryon.conversation.v1alpha1.RetrievalRuntimeConfiguration.
+ * Use `create(RetrievalRuntimeConfigurationSchema)` to create a new message.
+ */
+export const RetrievalRuntimeConfigurationSchema: GenMessage<RetrievalRuntimeConfiguration> = /*@__PURE__*/
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 2);
+
+/**
+ * Set upper limits for score based labeling
+ * Label queries as "REJECT", "WEAK ACCEPT" and "ACCEPT"
+ * "STRONG ACCEPT" upper limit is always 1.0
+ *
+ * @generated from message pryon.conversation.v1alpha1.AcceptanceThresholds
+ */
+export type AcceptanceThresholds = Message<"pryon.conversation.v1alpha1.AcceptanceThresholds"> & {
+  /**
+   * Required. Float less than weak_accept_upper_limit
+   *
+   * @generated from field: float reject_upper_limit = 1;
+   */
+  rejectUpperLimit: number;
+
+  /**
+   * Required. Float greater than reject_upper_limit, less than accept_upper_limit
+   *
+   * @generated from field: float weak_accept_upper_limit = 2;
+   */
+  weakAcceptUpperLimit: number;
+
+  /**
+   * Required. Float greater than weak_accept_upper_limit less than 1 
+   *
+   * @generated from field: float accept_upper_limit = 3;
+   */
+  acceptUpperLimit: number;
+};
+
+/**
+ * Describes the message pryon.conversation.v1alpha1.AcceptanceThresholds.
+ * Use `create(AcceptanceThresholdsSchema)` to create a new message.
+ */
+export const AcceptanceThresholdsSchema: GenMessage<AcceptanceThresholds> = /*@__PURE__*/
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 3);
+
+/**
+ * QueryClassification labels user queries before retrieval
+ *
+ * @generated from message pryon.conversation.v1alpha1.QueryClassification
+ */
+export type QueryClassification = Message<"pryon.conversation.v1alpha1.QueryClassification"> & {
+  /**
+   * Default is False
+   *
+   * @generated from field: optional bool enable_query_classification = 1;
+   */
+  enableQueryClassification?: boolean;
+
+  /**
+   * List of strings, up to 128 characters each
+   * A response from this list is used for queries labeled as unintelligible
+   *
+   * @generated from field: repeated string unintelligible_query_message = 2;
+   */
+  unintelligibleQueryMessage: string[];
+
+  /**
+   * List of strings up to 128 characters each 
+   * A response from this list is used for queries labeled as unsupported language
+   *
+   * @generated from field: repeated string unsupported_lang_query_message = 3;
+   */
+  unsupportedLangQueryMessage: string[];
+
+  /**
+   * String up to 1024 characters 
+   * Collection domain, brief description of the contents of the collection
+   * Examples: "technical support" or "city public resources"
+   *
+   * @generated from field: string query_domain_prompt_excerpt = 4;
+   */
+  queryDomainPromptExcerpt: string;
+};
+
+/**
+ * Describes the message pryon.conversation.v1alpha1.QueryClassification.
+ * Use `create(QueryClassificationSchema)` to create a new message.
+ */
+export const QueryClassificationSchema: GenMessage<QueryClassification> = /*@__PURE__*/
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 4);
+
+/**
+ * QueryExtraction identifies filter terms in user queries
+ *
+ * @generated from message pryon.conversation.v1alpha1.QueryExtraction
+ */
+export type QueryExtraction = Message<"pryon.conversation.v1alpha1.QueryExtraction"> & {
+  /**
+   * Default is true.
+   *
+   * @generated from field: optional bool enable_query_entity_extraction = 1;
+   */
+  enableQueryEntityExtraction?: boolean;
+
+  /**
+   * Default is false
+   *
+   * @generated from field: optional bool enable_query_date_extraction = 2;
+   */
+  enableQueryDateExtraction?: boolean;
+
+  /**
+   * Number of turns to use query context. Default is -1 (no turns)
+   *
+   * @generated from field: optional int32 query_context_lifespan = 3;
+   */
+  queryContextLifespan?: number;
+};
+
+/**
+ * Describes the message pryon.conversation.v1alpha1.QueryExtraction.
+ * Use `create(QueryExtractionSchema)` to create a new message.
+ */
+export const QueryExtractionSchema: GenMessage<QueryExtraction> = /*@__PURE__*/
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 5);
+
+/**
  * @generated from message pryon.conversation.v1alpha1.ExchangeInput
  */
 export type ExchangeInput = Message<"pryon.conversation.v1alpha1.ExchangeInput"> & {
@@ -159,7 +390,7 @@ export type ExchangeInput = Message<"pryon.conversation.v1alpha1.ExchangeInput">
  * Use `create(ExchangeInputSchema)` to create a new message.
  */
 export const ExchangeInputSchema: GenMessage<ExchangeInput> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 2);
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 6);
 
 /**
  * Required. Request additional questions to be recommended alongside the response when applicable.
@@ -200,7 +431,7 @@ export enum ExchangeInput_AdditionalQuestionRequest {
  * Describes the enum pryon.conversation.v1alpha1.ExchangeInput.AdditionalQuestionRequest.
  */
 export const ExchangeInput_AdditionalQuestionRequestSchema: GenEnum<ExchangeInput_AdditionalQuestionRequest> = /*@__PURE__*/
-  enumDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 2, 0);
+  enumDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 6, 0);
 
 /**
  * NOTE: the previous option audio_output_disabled has been removed and will no longer have any effect on exchange outputs.
@@ -306,7 +537,7 @@ export type ExchangeInputOption = Message<"pryon.conversation.v1alpha1.ExchangeI
  * Use `create(ExchangeInputOptionSchema)` to create a new message.
  */
 export const ExchangeInputOptionSchema: GenMessage<ExchangeInputOption> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 3);
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 7);
 
 /**
  * @generated from message pryon.conversation.v1alpha1.MetadataFilter
@@ -340,7 +571,7 @@ export type MetadataFilter = Message<"pryon.conversation.v1alpha1.MetadataFilter
  * Use `create(MetadataFilterSchema)` to create a new message.
  */
 export const MetadataFilterSchema: GenMessage<MetadataFilter> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 4);
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 8);
 
 /**
  * @generated from message pryon.conversation.v1alpha1.DataSourceMetadataFilter
@@ -370,7 +601,7 @@ export type DataSourceMetadataFilter = Message<"pryon.conversation.v1alpha1.Data
  * Use `create(DataSourceMetadataFilterSchema)` to create a new message.
  */
 export const DataSourceMetadataFilterSchema: GenMessage<DataSourceMetadataFilter> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 5);
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 9);
 
 /**
  * @generated from message pryon.conversation.v1alpha1.ExchangeInputFilter
@@ -400,7 +631,7 @@ export type ExchangeInputFilter = Message<"pryon.conversation.v1alpha1.ExchangeI
  * Use `create(ExchangeInputFilterSchema)` to create a new message.
  */
 export const ExchangeInputFilterSchema: GenMessage<ExchangeInputFilter> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 6);
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 10);
 
 /**
  * @generated from message pryon.conversation.v1alpha1.ExchangeAudioInput
@@ -435,7 +666,7 @@ export type ExchangeAudioInput = Message<"pryon.conversation.v1alpha1.ExchangeAu
  * Use `create(ExchangeAudioInputSchema)` to create a new message.
  */
 export const ExchangeAudioInputSchema: GenMessage<ExchangeAudioInput> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 7);
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 11);
 
 /**
  * Audio encoding of the content in the message
@@ -463,7 +694,7 @@ export enum ExchangeAudioInput_AudioEncoding {
  * Describes the enum pryon.conversation.v1alpha1.ExchangeAudioInput.AudioEncoding.
  */
 export const ExchangeAudioInput_AudioEncodingSchema: GenEnum<ExchangeAudioInput_AudioEncoding> = /*@__PURE__*/
-  enumDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 7, 0);
+  enumDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 11, 0);
 
 /**
  * The only top-level message returned to the client by the "CreateExchange" method.
@@ -512,7 +743,7 @@ export type CreateExchangeResponse = Message<"pryon.conversation.v1alpha1.Create
  * Use `create(CreateExchangeResponseSchema)` to create a new message.
  */
 export const CreateExchangeResponseSchema: GenMessage<CreateExchangeResponse> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 8);
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 12);
 
 /**
  * The only top-level message returned to the client by the "CreateWsExchange" (WebSocket) method.
@@ -561,7 +792,7 @@ export type CreateWsExchangeResponse = Message<"pryon.conversation.v1alpha1.Crea
  * Use `create(CreateWsExchangeResponseSchema)` to create a new message.
  */
 export const CreateWsExchangeResponseSchema: GenMessage<CreateWsExchangeResponse> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 9);
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 13);
 
 /**
  * @generated from message pryon.conversation.v1alpha1.WsExchangeResponseData
@@ -594,7 +825,7 @@ export type WsExchangeResponseData = Message<"pryon.conversation.v1alpha1.WsExch
  * Use `create(WsExchangeResponseDataSchema)` to create a new message.
  */
 export const WsExchangeResponseDataSchema: GenMessage<WsExchangeResponseData> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 10);
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 14);
 
 /**
  * @generated from enum pryon.conversation.v1alpha1.WsExchangeResponseData.State
@@ -640,7 +871,7 @@ export enum WsExchangeResponseData_State {
  * Describes the enum pryon.conversation.v1alpha1.WsExchangeResponseData.State.
  */
 export const WsExchangeResponseData_StateSchema: GenEnum<WsExchangeResponseData_State> = /*@__PURE__*/
-  enumDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 10, 0);
+  enumDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 14, 0);
 
 /**
  * @generated from message pryon.conversation.v1alpha1.ExchangeResponseData
@@ -681,7 +912,7 @@ export type ExchangeResponseData = Message<"pryon.conversation.v1alpha1.Exchange
  * Use `create(ExchangeResponseDataSchema)` to create a new message.
  */
 export const ExchangeResponseDataSchema: GenMessage<ExchangeResponseData> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 11);
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 15);
 
 /**
  * @generated from message pryon.conversation.v1alpha1.NormalizedExchangeInput
@@ -728,7 +959,7 @@ export type NormalizedExchangeInput = Message<"pryon.conversation.v1alpha1.Norma
  * Use `create(NormalizedExchangeInputSchema)` to create a new message.
  */
 export const NormalizedExchangeInputSchema: GenMessage<NormalizedExchangeInput> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 12);
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 16);
 
 /**
  * @generated from message pryon.conversation.v1alpha1.ExchangeOutput
@@ -808,7 +1039,7 @@ export type ExchangeOutput = Message<"pryon.conversation.v1alpha1.ExchangeOutput
  * Use `create(ExchangeOutputSchema)` to create a new message.
  */
 export const ExchangeOutputSchema: GenMessage<ExchangeOutput> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 13);
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 17);
 
 /**
  * @generated from message pryon.conversation.v1alpha1.Context
@@ -827,7 +1058,7 @@ export type Context = Message<"pryon.conversation.v1alpha1.Context"> & {
  * Use `create(ContextSchema)` to create a new message.
  */
 export const ContextSchema: GenMessage<Context> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 14);
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 18);
 
 /**
  * @generated from message pryon.conversation.v1alpha1.ExchangeAudioOutput
@@ -868,7 +1099,7 @@ export type ExchangeAudioOutput = Message<"pryon.conversation.v1alpha1.ExchangeA
  * Use `create(ExchangeAudioOutputSchema)` to create a new message.
  */
 export const ExchangeAudioOutputSchema: GenMessage<ExchangeAudioOutput> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 15);
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 19);
 
 /**
  * Audio encoding of the content in the message
@@ -902,7 +1133,7 @@ export enum ExchangeAudioOutput_AudioEncoding {
  * Describes the enum pryon.conversation.v1alpha1.ExchangeAudioOutput.AudioEncoding.
  */
 export const ExchangeAudioOutput_AudioEncodingSchema: GenEnum<ExchangeAudioOutput_AudioEncoding> = /*@__PURE__*/
-  enumDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 15, 0);
+  enumDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 19, 0);
 
 /**
  * @generated from message pryon.conversation.v1alpha1.GetExchangeRequest
@@ -928,7 +1159,7 @@ export type GetExchangeRequest = Message<"pryon.conversation.v1alpha1.GetExchang
  * Use `create(GetExchangeRequestSchema)` to create a new message.
  */
 export const GetExchangeRequestSchema: GenMessage<GetExchangeRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 16);
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 20);
 
 /**
  * @generated from message pryon.conversation.v1alpha1.GetExchangeResponse
@@ -975,7 +1206,7 @@ export type GetExchangeResponse = Message<"pryon.conversation.v1alpha1.GetExchan
  * Use `create(GetExchangeResponseSchema)` to create a new message.
  */
 export const GetExchangeResponseSchema: GenMessage<GetExchangeResponse> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 17);
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 21);
 
 /**
  * Exchange history must always be filtered by one of the following: collection_id, knowledge_domain_id.
@@ -1043,7 +1274,7 @@ export type ListExchangesRequest = Message<"pryon.conversation.v1alpha1.ListExch
  * Use `create(ListExchangesRequestSchema)` to create a new message.
  */
 export const ListExchangesRequestSchema: GenMessage<ListExchangesRequest> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 18);
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 22);
 
 /**
  * @generated from message pryon.conversation.v1alpha1.ListExchangesResponse
@@ -1088,7 +1319,7 @@ export type ListExchangesResponse = Message<"pryon.conversation.v1alpha1.ListExc
  * Use `create(ListExchangesResponseSchema)` to create a new message.
  */
 export const ListExchangesResponseSchema: GenMessage<ListExchangesResponse> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 19);
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange, 23);
 
 /**
  * Pryon Conversation Exchange API.

@@ -8,7 +8,7 @@ import type { Role } from "./user_pb.js";
 import { file_pryon_api_ext_access_org_v1alpha1_user } from "./user_pb.js";
 import type { TeamRole } from "./team_pb.js";
 import { file_pryon_api_ext_access_org_v1alpha1_team } from "./team_pb.js";
-import type { ResourceMetadata } from "../../../common/v1alpha1/resource_metadata_pb.js";
+import type { CollectionMetadata, ResourceMetadata } from "../../../common/v1alpha1/resource_metadata_pb.js";
 import { file_pryon_api_ext_common_v1alpha1_resource_metadata } from "../../../common/v1alpha1/resource_metadata_pb.js";
 import type { Message } from "@bufbuild/protobuf";
 
@@ -16,7 +16,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file pryon/api/ext/access/org/v1alpha1/current_user.proto.
  */
 export const file_pryon_api_ext_access_org_v1alpha1_current_user: GenFile = /*@__PURE__*/
-  fileDesc("CjRwcnlvbi9hcGkvZXh0L2FjY2Vzcy9vcmcvdjFhbHBoYTEvY3VycmVudF91c2VyLnByb3RvEhlwcnlvbi5hY2Nlc3Mub3JnLnYxYWxwaGExIqoCCghVc2VySW5mbxISCgpzdWJqZWN0X2lkGAEgASgJEg4KBm9yZ19pZBgCIAEoCRIuCgVyb2xlcxgDIAMoDjIfLnByeW9uLmFjY2Vzcy5vcmcudjFhbHBoYTEuUm9sZRI9CgV0ZWFtcxgFIAMoCzIuLnByeW9uLmFjY2Vzcy5vcmcudjFhbHBoYTEuVXNlckluZm8uVGVhbUFzc2lnbhIdChVkZWZhdWx0X2NvbGxlY3Rpb25faWQYByABKAkSGQoRb3JnX2NvbGxlY3Rpb25faWQYCCABKAkaUQoKVGVhbUFzc2lnbhIPCgd0ZWFtX2lkGAEgASgJEjIKBXJvbGVzGAIgAygOMiMucHJ5b24uYWNjZXNzLm9yZy52MWFscGhhMS5UZWFtUm9sZSKDAQoTR2V0VXNlckluZm9SZXNwb25zZRI5CghtZXRhZGF0YRgBIAEoCzInLnByeW9uLmNvbW1vbi52MWFscGhhMS5SZXNvdXJjZU1ldGFkYXRhEjEKBGRhdGEYAiABKAsyIy5wcnlvbi5hY2Nlc3Mub3JnLnYxYWxwaGExLlVzZXJJbmZvQmBaXmJpdGJ1Y2tldC5vcmcvcHJ5b25pbmMvYXBpLXNjaGVtYS9nZW4vcGItZ28vcHJ5b24vYXBpL2V4dC9hY2Nlc3Mvb3JnL3YxYWxwaGExO2V4dGFjY2Vzc29yZ3YxYTFiBnByb3RvMw", [file_pryon_api_ext_access_org_v1alpha1_user, file_pryon_api_ext_access_org_v1alpha1_team, file_pryon_api_ext_common_v1alpha1_resource_metadata]);
+  fileDesc("CjRwcnlvbi9hcGkvZXh0L2FjY2Vzcy9vcmcvdjFhbHBoYTEvY3VycmVudF91c2VyLnByb3RvEhlwcnlvbi5hY2Nlc3Mub3JnLnYxYWxwaGExIqoCCghVc2VySW5mbxISCgpzdWJqZWN0X2lkGAEgASgJEg4KBm9yZ19pZBgCIAEoCRIuCgVyb2xlcxgDIAMoDjIfLnByeW9uLmFjY2Vzcy5vcmcudjFhbHBoYTEuUm9sZRI9CgV0ZWFtcxgFIAMoCzIuLnByeW9uLmFjY2Vzcy5vcmcudjFhbHBoYTEuVXNlckluZm8uVGVhbUFzc2lnbhIdChVkZWZhdWx0X2NvbGxlY3Rpb25faWQYByABKAkSGQoRb3JnX2NvbGxlY3Rpb25faWQYCCABKAkaUQoKVGVhbUFzc2lnbhIPCgd0ZWFtX2lkGAEgASgJEjIKBXJvbGVzGAIgAygOMiMucHJ5b24uYWNjZXNzLm9yZy52MWFscGhhMS5UZWFtUm9sZSKDAQoTR2V0VXNlckluZm9SZXNwb25zZRI5CghtZXRhZGF0YRgBIAEoCzInLnByeW9uLmNvbW1vbi52MWFscGhhMS5SZXNvdXJjZU1ldGFkYXRhEjEKBGRhdGEYAiABKAsyIy5wcnlvbi5hY2Nlc3Mub3JnLnYxYWxwaGExLlVzZXJJbmZvIngKC1VzZXJPcmdJbmZvEg4KBm9yZ19pZBgBIAEoCRIPCgd1c2VyX2lkGAIgASgJEhgKEG9yZ19kaXNwbGF5X25hbWUYAyABKAkSLgoFcm9sZXMYBCADKA4yHy5wcnlvbi5hY2Nlc3Mub3JnLnYxYWxwaGExLlJvbGUi9QEKFkdldFVzZXJPcmdJbmZvUmVzcG9uc2USOwoIbWV0YWRhdGEYASABKAsyKS5wcnlvbi5jb21tb24udjFhbHBoYTEuQ29sbGVjdGlvbk1ldGFkYXRhEkkKBG9yZ3MYAiADKAsyOy5wcnlvbi5hY2Nlc3Mub3JnLnYxYWxwaGExLkdldFVzZXJPcmdJbmZvUmVzcG9uc2UuT3Jnc0VudHJ5GlMKCU9yZ3NFbnRyeRILCgNrZXkYASABKAkSNQoFdmFsdWUYAiABKAsyJi5wcnlvbi5hY2Nlc3Mub3JnLnYxYWxwaGExLlVzZXJPcmdJbmZvOgI4AUJgWl5iaXRidWNrZXQub3JnL3ByeW9uaW5jL2FwaS1zY2hlbWEvZ2VuL3BiLWdvL3ByeW9uL2FwaS9leHQvYWNjZXNzL29yZy92MWFscGhhMTtleHRhY2Nlc3Nvcmd2MWExYgZwcm90bzM", [file_pryon_api_ext_access_org_v1alpha1_user, file_pryon_api_ext_access_org_v1alpha1_team, file_pryon_api_ext_common_v1alpha1_resource_metadata]);
 
 /**
  * Represents a user's identity within the Pryon platform and enables authorization API flows.
@@ -117,4 +117,72 @@ export type GetUserInfoResponse = Message<"pryon.access.org.v1alpha1.GetUserInfo
  */
 export const GetUserInfoResponseSchema: GenMessage<GetUserInfoResponse> = /*@__PURE__*/
   messageDesc(file_pryon_api_ext_access_org_v1alpha1_current_user, 1);
+
+/**
+ * Simplified version of the UserInfo message, returning only the Org ID and Role(s) assigned to the user
+ * Use the `GetUser` or `GetUserInfo` to retrieve the full user information for an organization.
+ *
+ * @generated from message pryon.access.org.v1alpha1.UserOrgInfo
+ */
+export type UserOrgInfo = Message<"pryon.access.org.v1alpha1.UserOrgInfo"> & {
+  /**
+   * Readonly. The Org the user is registered with.
+   *
+   * @generated from field: string org_id = 1;
+   */
+  orgId: string;
+
+  /**
+   * Readonly. The user id.
+   *
+   * @generated from field: string user_id = 2;
+   */
+  userId: string;
+
+  /**
+   * Readonly.  The Organization's Display Name
+   *
+   * @generated from field: string org_display_name = 3;
+   */
+  orgDisplayName: string;
+
+  /**
+   * Readonly. The Pryon authorization roles that have been assigned to this user.
+   *
+   * @generated from field: repeated pryon.access.org.v1alpha1.Role roles = 4;
+   */
+  roles: Role[];
+};
+
+/**
+ * Describes the message pryon.access.org.v1alpha1.UserOrgInfo.
+ * Use `create(UserOrgInfoSchema)` to create a new message.
+ */
+export const UserOrgInfoSchema: GenMessage<UserOrgInfo> = /*@__PURE__*/
+  messageDesc(file_pryon_api_ext_access_org_v1alpha1_current_user, 2);
+
+/**
+ * @generated from message pryon.access.org.v1alpha1.GetUserOrgInfoResponse
+ */
+export type GetUserOrgInfoResponse = Message<"pryon.access.org.v1alpha1.GetUserOrgInfoResponse"> & {
+  /**
+   * @generated from field: pryon.common.v1alpha1.CollectionMetadata metadata = 1;
+   */
+  metadata?: CollectionMetadata;
+
+  /**
+   * Return all of the Pryon Organizations the user is a member of.
+   * Key is the Org ID
+   *
+   * @generated from field: map<string, pryon.access.org.v1alpha1.UserOrgInfo> orgs = 2;
+   */
+  orgs: { [key: string]: UserOrgInfo };
+};
+
+/**
+ * Describes the message pryon.access.org.v1alpha1.GetUserOrgInfoResponse.
+ * Use `create(GetUserOrgInfoResponseSchema)` to create a new message.
+ */
+export const GetUserOrgInfoResponseSchema: GenMessage<GetUserOrgInfoResponse> = /*@__PURE__*/
+  messageDesc(file_pryon_api_ext_access_org_v1alpha1_current_user, 3);
 

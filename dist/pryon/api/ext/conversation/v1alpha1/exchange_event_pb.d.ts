@@ -4,7 +4,7 @@
 
 import type { GenEnum, GenFile, GenMessage, GenService } from "@bufbuild/protobuf/codegenv1";
 import type { Message } from "@bufbuild/protobuf";
-import type { ExchangeInput, ExchangeResponseData } from "./exchange_pb.js";
+import type { ExchangeInput, ExchangeResponseData, RetrievalRuntimeConfiguration } from "./exchange_pb.js";
 import type { ResourceMetadata } from "../../common/v1alpha1/resource_metadata_pb.js";
 import type { Status } from "../../../../../google/rpc/status_pb.js";
 import type { GenerativeExchangeResponseData } from "./generative_exchange_pb.js";
@@ -36,6 +36,7 @@ export declare type CreateExchangeEventRequest = Message<"pryon.conversation.v1a
   conversationContext: string;
 
   /**
+   * DEPRECATED. Replaced with generative_config.randomness
    * Controls the randomness of the generated text, ranging from 0 to 1. Higher values result in more random text, while lower values produce more focused and deterministic text. The default value is 0, promoting deterministic and repetitive generative text.
    *
    * @generated from field: float randomness = 3;
@@ -43,6 +44,7 @@ export declare type CreateExchangeEventRequest = Message<"pryon.conversation.v1a
   randomness: number;
 
   /**
+   * DEPRECATED. Replaced with generative_config.max_answer_in_contexts_num
    * Determines the maximum number of ExchangeOutput's answer_in_contexts to be considered when generating a response. The value must be greater than 0. The default value is 3.
    *
    * @generated from field: int32 max_answer_in_contexts_num = 4;
@@ -50,6 +52,7 @@ export declare type CreateExchangeEventRequest = Message<"pryon.conversation.v1a
   maxAnswerInContextsNum: number;
 
   /**
+   * DEPRECATED. Replaced with generative_config.min_answer_in_contexts_score
    * Sets the minimum score of ExchangeOutput's answer_in_contexts to be considered when generating a response. The value must be between 0 and 1. The default value is 0.55.
    *
    * @generated from field: float min_answer_in_contexts_score = 5;
@@ -57,6 +60,7 @@ export declare type CreateExchangeEventRequest = Message<"pryon.conversation.v1a
   minAnswerInContextsScore: number;
 
   /**
+   * DEPRECATED. Replaced with generative_config.answer_in_contexts_beam_delta_cutof
    * A maximum allowable answer_in_context's score delta from the highest score to be considered when generating a response. The value must be between 0 and 1. The default value is set to 0.1.
    *
    * @generated from field: float answer_in_contexts_beam_delta_cutoff = 6;
@@ -64,6 +68,7 @@ export declare type CreateExchangeEventRequest = Message<"pryon.conversation.v1a
   answerInContextsBeamDeltaCutoff: number;
 
   /**
+   * DEPRECATED. Replaced with generative_config.verified_answer_score_threshold
    * Threshold of verified answer to be considered as a final answer. The value must be between 0 and 1. The default value is 0.55.
    *
    * @generated from field: float verified_answer_score_threshold = 7;
@@ -71,18 +76,34 @@ export declare type CreateExchangeEventRequest = Message<"pryon.conversation.v1a
   verifiedAnswerScoreThreshold: number;
 
   /**
-   * Threshold of best answer score which out of domain message should be returned as a final answer. The value must be between 0 and 1. The default value is 0.55.
+   * DEPRECATED. Replaced with generative_config.out_of_domain_score_threshold
+   * Threshold for best answer score, below which query will return the out of domain message. The value must be between 0 and 1. The default value is 0.55.
    *
    * @generated from field: float out_of_domain_score_threshold = 8;
    */
   outOfDomainScoreThreshold: number;
 
   /**
+   * DEPRECATED. Replaced with generative_config.out_of_domain_message
    * The message to be used as a final answer when the input query is out of domain.
    *
    * @generated from field: string out_of_domain_message = 9;
    */
   outOfDomainMessage: string;
+
+  /**
+   * Optional. Generative Configuration fields for Exchange
+   *
+   * @generated from field: pryon.conversation.v1alpha1.GenerativeRuntimeConfiguration generative_config = 10;
+   */
+  generativeConfig?: GenerativeRuntimeConfiguration;
+
+  /**
+   * Optional. Retrieval Configuration fields for Exchange
+   *
+   * @generated from field: pryon.conversation.v1alpha1.RetrievalRuntimeConfiguration retrieval_config = 11;
+   */
+  retrievalConfig?: RetrievalRuntimeConfiguration;
 };
 
 /**
@@ -90,6 +111,82 @@ export declare type CreateExchangeEventRequest = Message<"pryon.conversation.v1a
  * Use `create(CreateExchangeEventRequestSchema)` to create a new message.
  */
 export declare const CreateExchangeEventRequestSchema: GenMessage<CreateExchangeEventRequest>;
+
+/**
+ * @generated from message pryon.conversation.v1alpha1.GenerativeRuntimeConfiguration
+ */
+export declare type GenerativeRuntimeConfiguration = Message<"pryon.conversation.v1alpha1.GenerativeRuntimeConfiguration"> & {
+  /**
+   * Controls the temperature (randomness) of the generated text, range is model dependent. 
+   * Higher values result in more random text, while lower values produce more focused and deterministic text. 
+   * The default value is 0, promoting deterministic and repetitive generative text.
+   *
+   * @generated from field: float temperature = 1;
+   */
+  temperature: number;
+
+  /**
+   * Determines the maximum number of ExchangeOutput's answer_in_contexts to be considered when generating a response. The value must be greater than 0. The default value is 3.
+   *
+   * @generated from field: int32 max_answer_in_contexts_num = 2;
+   */
+  maxAnswerInContextsNum: number;
+
+  /**
+   * Sets the minimum score of ExchangeOutput's answer_in_contexts to be considered when generating a response. The value must be between 0 and 1. The default value is 0.55.
+   *
+   * @generated from field: float min_answer_in_contexts_score = 3;
+   */
+  minAnswerInContextsScore: number;
+
+  /**
+   * A maximum allowable answer_in_context's score delta from the highest score to be considered when generating a response. The value must be between 0 and 1. The default value is set to 0.1.
+   *
+   * @generated from field: float answer_in_contexts_beam_delta_cutoff = 4;
+   */
+  answerInContextsBeamDeltaCutoff: number;
+
+  /**
+   * Threshold of verified answer to be considered as a final answer. The value must be between 0 and 1. The default value is 0.55.
+   *
+   * @generated from field: float verified_answer_score_threshold = 5;
+   */
+  verifiedAnswerScoreThreshold: number;
+
+  /**
+   * Threshold for best answer score, below which query will return the out of domain message. The value must be between 0 and 1. The default value is 0.55.
+   *
+   * @generated from field: float out_of_domain_score_threshold = 6;
+   */
+  outOfDomainScoreThreshold: number;
+
+  /**
+   * The message to be used as a final answer when the input query is out of domain.
+   *
+   * @generated from field: string out_of_domain_message = 7;
+   */
+  outOfDomainMessage: string;
+
+  /**
+   * Optional. Set the persona for Answer Smoothing Prompt
+   *
+   * @generated from field: string answer_smoothing_persona = 8;
+   */
+  answerSmoothingPersona: string;
+
+  /**
+   * Optional. Set the size of answer smoothing response text (short, medium, long)
+   *
+   * @generated from field: string answer_smoothing_response_size = 9;
+   */
+  answerSmoothingResponseSize: string;
+};
+
+/**
+ * Describes the message pryon.conversation.v1alpha1.GenerativeRuntimeConfiguration.
+ * Use `create(GenerativeRuntimeConfigurationSchema)` to create a new message.
+ */
+export declare const GenerativeRuntimeConfigurationSchema: GenMessage<GenerativeRuntimeConfiguration>;
 
 /**
  * ExchangeEventSSEData represents the data associated with an exchange event using server-sent events (SSE).

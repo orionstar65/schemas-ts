@@ -9,7 +9,7 @@ import type { Status } from "../../../../../google/rpc/status_pb.js";
 import { file_google_rpc_status } from "../../../../../google/rpc/status_pb.js";
 import type { ResourceMetadata } from "../../common/v1alpha1/resource_metadata_pb.js";
 import { file_pryon_api_ext_common_v1alpha1_resource_metadata } from "../../common/v1alpha1/resource_metadata_pb.js";
-import type { ExchangeInput, ExchangeResponseData } from "./exchange_pb.js";
+import type { ExchangeInput, ExchangeResponseData, RetrievalRuntimeConfiguration } from "./exchange_pb.js";
 import { file_pryon_api_ext_conversation_v1alpha1_exchange } from "./exchange_pb.js";
 import type { GenerativeExchangeResponseData } from "./generative_exchange_pb.js";
 import { file_pryon_api_ext_conversation_v1alpha1_generative_exchange } from "./generative_exchange_pb.js";
@@ -20,7 +20,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file pryon/api/ext/conversation/v1alpha1/exchange_event.proto.
  */
 export const file_pryon_api_ext_conversation_v1alpha1_exchange_event: GenFile = /*@__PURE__*/
-  fileDesc("Cjhwcnlvbi9hcGkvZXh0L2NvbnZlcnNhdGlvbi92MWFscGhhMS9leGNoYW5nZV9ldmVudC5wcm90bxIbcHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExIvACChpDcmVhdGVFeGNoYW5nZUV2ZW50UmVxdWVzdBI5CgVpbnB1dBgBIAEoCzIqLnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5FeGNoYW5nZUlucHV0EhwKFGNvbnZlcnNhdGlvbl9jb250ZXh0GAIgASgJEhIKCnJhbmRvbW5lc3MYAyABKAISIgoabWF4X2Fuc3dlcl9pbl9jb250ZXh0c19udW0YBCABKAUSJAocbWluX2Fuc3dlcl9pbl9jb250ZXh0c19zY29yZRgFIAEoAhIsCiRhbnN3ZXJfaW5fY29udGV4dHNfYmVhbV9kZWx0YV9jdXRvZmYYBiABKAISJwofdmVyaWZpZWRfYW5zd2VyX3Njb3JlX3RocmVzaG9sZBgHIAEoAhIlCh1vdXRfb2ZfZG9tYWluX3Njb3JlX3RocmVzaG9sZBgIIAEoAhIdChVvdXRfb2ZfZG9tYWluX21lc3NhZ2UYCSABKAkikgUKFEV4Y2hhbmdlRXZlbnRTU0VEYXRhEjkKCG1ldGFkYXRhGAEgASgLMicucHJ5b24uY29tbW9uLnYxYWxwaGExLlJlc291cmNlTWV0YWRhdGESRgoFc3RhdGUYAiABKA4yNy5wcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTEuRXhjaGFuZ2VFdmVudFNTRURhdGEuU3RhdGUSHQoTZXhjaGFuZ2VfaW5wdXRfdGV4dBgFIAEoCUgAElMKFmV4Y2hhbmdlX3Jlc3BvbnNlX2RhdGEYCCABKAsyMS5wcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTEuRXhjaGFuZ2VSZXNwb25zZURhdGFIABJwCiVnZW5lcmF0aXZlX2V4Y2hhbmdlX2NvbnZlcnNhdGlvbl9kYXRhGA0gASgLMj8ucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkdlbmVyYXRpdmVFeGNoYW5nZUNvbnZlcnNhdGlvbkRhdGFIABIjCgVlcnJvchgPIAEoCzISLmdvb2dsZS5ycGMuU3RhdHVzSAAi4wEKBVN0YXRlEg8KC1VOU1BFQ0lGSUVEEAASIwofR0VORVJBVElWRV9FWENIQU5HRV9JTlBVVF9ERUxUQRADEiYKIkdFTkVSQVRJVkVfRVhDSEFOR0VfSU5QVVRfQ09NUExFVEUQBRIeChpFWENIQU5HRV9SRVNQT05TRV9DT01QTEVURRAIEiYKIkdFTkVSQVRJVkVfRVhDSEFOR0VfUkVTUE9OU0VfREVMVEEQCxIpCiVHRU5FUkFUSVZFX0VYQ0hBTkdFX1JFU1BPTlNFX0NPTVBMRVRFEA0SCQoFRVJST1IQD0IGCgRkYXRhIo0BCiJHZW5lcmF0aXZlRXhjaGFuZ2VDb252ZXJzYXRpb25EYXRhEkkKBGRhdGEYASABKAsyOy5wcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTEuR2VuZXJhdGl2ZUV4Y2hhbmdlUmVzcG9uc2VEYXRhEhwKFGNvbnZlcnNhdGlvbl9jb250ZXh0GAIgASgJMtkBCg1FeGNoYW5nZUV2ZW50EscBChZDcmVhdGVFeGNoYW5nZUV2ZW50U1NFEjcucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkNyZWF0ZUV4Y2hhbmdlRXZlbnRSZXF1ZXN0GjEucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkV4Y2hhbmdlRXZlbnRTU0VEYXRhIkGC0+STAjM6ASoiLi9hcGkvY29udmVyc2F0aW9uL3YxYWxwaGExL2V4Y2hhbmdlLWV2ZW50cy9zc2WCq7WpAgIYAUKVAQofY29tLnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMUISRXhjaGFuZ2VFdmVudFByb3RvUAFaXGJpdGJ1Y2tldC5vcmcvcHJ5b25pbmMvYXBpLXNjaGVtYS9nZW4vcGItZ28vcHJ5b24vYXBpL2V4dC9jb252ZXJzYXRpb24vdjFhbHBoYTE7Y29udmVyc2F0aW9uYgZwcm90bzM", [file_upstream_google_api_annotations, file_google_rpc_status, file_pryon_api_ext_common_v1alpha1_resource_metadata, file_pryon_api_ext_conversation_v1alpha1_exchange, file_pryon_api_ext_conversation_v1alpha1_generative_exchange, file_pryon_api_annotations_annotations]);
+  fileDesc("Cjhwcnlvbi9hcGkvZXh0L2NvbnZlcnNhdGlvbi92MWFscGhhMS9leGNoYW5nZV9ldmVudC5wcm90bxIbcHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExIp4EChpDcmVhdGVFeGNoYW5nZUV2ZW50UmVxdWVzdBI5CgVpbnB1dBgBIAEoCzIqLnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5FeGNoYW5nZUlucHV0EhwKFGNvbnZlcnNhdGlvbl9jb250ZXh0GAIgASgJEhIKCnJhbmRvbW5lc3MYAyABKAISIgoabWF4X2Fuc3dlcl9pbl9jb250ZXh0c19udW0YBCABKAUSJAocbWluX2Fuc3dlcl9pbl9jb250ZXh0c19zY29yZRgFIAEoAhIsCiRhbnN3ZXJfaW5fY29udGV4dHNfYmVhbV9kZWx0YV9jdXRvZmYYBiABKAISJwofdmVyaWZpZWRfYW5zd2VyX3Njb3JlX3RocmVzaG9sZBgHIAEoAhIlCh1vdXRfb2ZfZG9tYWluX3Njb3JlX3RocmVzaG9sZBgIIAEoAhIdChVvdXRfb2ZfZG9tYWluX21lc3NhZ2UYCSABKAkSVgoRZ2VuZXJhdGl2ZV9jb25maWcYCiABKAsyOy5wcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTEuR2VuZXJhdGl2ZVJ1bnRpbWVDb25maWd1cmF0aW9uElQKEHJldHJpZXZhbF9jb25maWcYCyABKAsyOi5wcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTEuUmV0cmlldmFsUnVudGltZUNvbmZpZ3VyYXRpb24i5gIKHkdlbmVyYXRpdmVSdW50aW1lQ29uZmlndXJhdGlvbhITCgt0ZW1wZXJhdHVyZRgBIAEoAhIiChptYXhfYW5zd2VyX2luX2NvbnRleHRzX251bRgCIAEoBRIkChxtaW5fYW5zd2VyX2luX2NvbnRleHRzX3Njb3JlGAMgASgCEiwKJGFuc3dlcl9pbl9jb250ZXh0c19iZWFtX2RlbHRhX2N1dG9mZhgEIAEoAhInCh92ZXJpZmllZF9hbnN3ZXJfc2NvcmVfdGhyZXNob2xkGAUgASgCEiUKHW91dF9vZl9kb21haW5fc2NvcmVfdGhyZXNob2xkGAYgASgCEh0KFW91dF9vZl9kb21haW5fbWVzc2FnZRgHIAEoCRIgChhhbnN3ZXJfc21vb3RoaW5nX3BlcnNvbmEYCCABKAkSJgoeYW5zd2VyX3Ntb290aGluZ19yZXNwb25zZV9zaXplGAkgASgJIpIFChRFeGNoYW5nZUV2ZW50U1NFRGF0YRI5CghtZXRhZGF0YRgBIAEoCzInLnByeW9uLmNvbW1vbi52MWFscGhhMS5SZXNvdXJjZU1ldGFkYXRhEkYKBXN0YXRlGAIgASgOMjcucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkV4Y2hhbmdlRXZlbnRTU0VEYXRhLlN0YXRlEh0KE2V4Y2hhbmdlX2lucHV0X3RleHQYBSABKAlIABJTChZleGNoYW5nZV9yZXNwb25zZV9kYXRhGAggASgLMjEucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkV4Y2hhbmdlUmVzcG9uc2VEYXRhSAAScAolZ2VuZXJhdGl2ZV9leGNoYW5nZV9jb252ZXJzYXRpb25fZGF0YRgNIAEoCzI/LnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5HZW5lcmF0aXZlRXhjaGFuZ2VDb252ZXJzYXRpb25EYXRhSAASIwoFZXJyb3IYDyABKAsyEi5nb29nbGUucnBjLlN0YXR1c0gAIuMBCgVTdGF0ZRIPCgtVTlNQRUNJRklFRBAAEiMKH0dFTkVSQVRJVkVfRVhDSEFOR0VfSU5QVVRfREVMVEEQAxImCiJHRU5FUkFUSVZFX0VYQ0hBTkdFX0lOUFVUX0NPTVBMRVRFEAUSHgoaRVhDSEFOR0VfUkVTUE9OU0VfQ09NUExFVEUQCBImCiJHRU5FUkFUSVZFX0VYQ0hBTkdFX1JFU1BPTlNFX0RFTFRBEAsSKQolR0VORVJBVElWRV9FWENIQU5HRV9SRVNQT05TRV9DT01QTEVURRANEgkKBUVSUk9SEA9CBgoEZGF0YSKNAQoiR2VuZXJhdGl2ZUV4Y2hhbmdlQ29udmVyc2F0aW9uRGF0YRJJCgRkYXRhGAEgASgLMjsucHJ5b24uY29udmVyc2F0aW9uLnYxYWxwaGExLkdlbmVyYXRpdmVFeGNoYW5nZVJlc3BvbnNlRGF0YRIcChRjb252ZXJzYXRpb25fY29udGV4dBgCIAEoCTLZAQoNRXhjaGFuZ2VFdmVudBLHAQoWQ3JlYXRlRXhjaGFuZ2VFdmVudFNTRRI3LnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5DcmVhdGVFeGNoYW5nZUV2ZW50UmVxdWVzdBoxLnByeW9uLmNvbnZlcnNhdGlvbi52MWFscGhhMS5FeGNoYW5nZUV2ZW50U1NFRGF0YSJBgtPkkwIzOgEqIi4vYXBpL2NvbnZlcnNhdGlvbi92MWFscGhhMS9leGNoYW5nZS1ldmVudHMvc3Nlgqu1qQICGAFClQEKH2NvbS5wcnlvbi5jb252ZXJzYXRpb24udjFhbHBoYTFCEkV4Y2hhbmdlRXZlbnRQcm90b1ABWlxiaXRidWNrZXQub3JnL3ByeW9uaW5jL2FwaS1zY2hlbWEvZ2VuL3BiLWdvL3ByeW9uL2FwaS9leHQvY29udmVyc2F0aW9uL3YxYWxwaGExO2NvbnZlcnNhdGlvbmIGcHJvdG8z", [file_upstream_google_api_annotations, file_google_rpc_status, file_pryon_api_ext_common_v1alpha1_resource_metadata, file_pryon_api_ext_conversation_v1alpha1_exchange, file_pryon_api_ext_conversation_v1alpha1_generative_exchange, file_pryon_api_annotations_annotations]);
 
 /**
  * CreateExchangeEventRequest represents a request to create a new exchange event.
@@ -44,6 +44,7 @@ export type CreateExchangeEventRequest = Message<"pryon.conversation.v1alpha1.Cr
   conversationContext: string;
 
   /**
+   * DEPRECATED. Replaced with generative_config.randomness
    * Controls the randomness of the generated text, ranging from 0 to 1. Higher values result in more random text, while lower values produce more focused and deterministic text. The default value is 0, promoting deterministic and repetitive generative text.
    *
    * @generated from field: float randomness = 3;
@@ -51,6 +52,7 @@ export type CreateExchangeEventRequest = Message<"pryon.conversation.v1alpha1.Cr
   randomness: number;
 
   /**
+   * DEPRECATED. Replaced with generative_config.max_answer_in_contexts_num
    * Determines the maximum number of ExchangeOutput's answer_in_contexts to be considered when generating a response. The value must be greater than 0. The default value is 3.
    *
    * @generated from field: int32 max_answer_in_contexts_num = 4;
@@ -58,6 +60,7 @@ export type CreateExchangeEventRequest = Message<"pryon.conversation.v1alpha1.Cr
   maxAnswerInContextsNum: number;
 
   /**
+   * DEPRECATED. Replaced with generative_config.min_answer_in_contexts_score
    * Sets the minimum score of ExchangeOutput's answer_in_contexts to be considered when generating a response. The value must be between 0 and 1. The default value is 0.55.
    *
    * @generated from field: float min_answer_in_contexts_score = 5;
@@ -65,6 +68,7 @@ export type CreateExchangeEventRequest = Message<"pryon.conversation.v1alpha1.Cr
   minAnswerInContextsScore: number;
 
   /**
+   * DEPRECATED. Replaced with generative_config.answer_in_contexts_beam_delta_cutof
    * A maximum allowable answer_in_context's score delta from the highest score to be considered when generating a response. The value must be between 0 and 1. The default value is set to 0.1.
    *
    * @generated from field: float answer_in_contexts_beam_delta_cutoff = 6;
@@ -72,6 +76,7 @@ export type CreateExchangeEventRequest = Message<"pryon.conversation.v1alpha1.Cr
   answerInContextsBeamDeltaCutoff: number;
 
   /**
+   * DEPRECATED. Replaced with generative_config.verified_answer_score_threshold
    * Threshold of verified answer to be considered as a final answer. The value must be between 0 and 1. The default value is 0.55.
    *
    * @generated from field: float verified_answer_score_threshold = 7;
@@ -79,18 +84,34 @@ export type CreateExchangeEventRequest = Message<"pryon.conversation.v1alpha1.Cr
   verifiedAnswerScoreThreshold: number;
 
   /**
-   * Threshold of best answer score which out of domain message should be returned as a final answer. The value must be between 0 and 1. The default value is 0.55.
+   * DEPRECATED. Replaced with generative_config.out_of_domain_score_threshold
+   * Threshold for best answer score, below which query will return the out of domain message. The value must be between 0 and 1. The default value is 0.55.
    *
    * @generated from field: float out_of_domain_score_threshold = 8;
    */
   outOfDomainScoreThreshold: number;
 
   /**
+   * DEPRECATED. Replaced with generative_config.out_of_domain_message
    * The message to be used as a final answer when the input query is out of domain.
    *
    * @generated from field: string out_of_domain_message = 9;
    */
   outOfDomainMessage: string;
+
+  /**
+   * Optional. Generative Configuration fields for Exchange
+   *
+   * @generated from field: pryon.conversation.v1alpha1.GenerativeRuntimeConfiguration generative_config = 10;
+   */
+  generativeConfig?: GenerativeRuntimeConfiguration;
+
+  /**
+   * Optional. Retrieval Configuration fields for Exchange
+   *
+   * @generated from field: pryon.conversation.v1alpha1.RetrievalRuntimeConfiguration retrieval_config = 11;
+   */
+  retrievalConfig?: RetrievalRuntimeConfiguration;
 };
 
 /**
@@ -99,6 +120,83 @@ export type CreateExchangeEventRequest = Message<"pryon.conversation.v1alpha1.Cr
  */
 export const CreateExchangeEventRequestSchema: GenMessage<CreateExchangeEventRequest> = /*@__PURE__*/
   messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange_event, 0);
+
+/**
+ * @generated from message pryon.conversation.v1alpha1.GenerativeRuntimeConfiguration
+ */
+export type GenerativeRuntimeConfiguration = Message<"pryon.conversation.v1alpha1.GenerativeRuntimeConfiguration"> & {
+  /**
+   * Controls the temperature (randomness) of the generated text, range is model dependent. 
+   * Higher values result in more random text, while lower values produce more focused and deterministic text. 
+   * The default value is 0, promoting deterministic and repetitive generative text.
+   *
+   * @generated from field: float temperature = 1;
+   */
+  temperature: number;
+
+  /**
+   * Determines the maximum number of ExchangeOutput's answer_in_contexts to be considered when generating a response. The value must be greater than 0. The default value is 3.
+   *
+   * @generated from field: int32 max_answer_in_contexts_num = 2;
+   */
+  maxAnswerInContextsNum: number;
+
+  /**
+   * Sets the minimum score of ExchangeOutput's answer_in_contexts to be considered when generating a response. The value must be between 0 and 1. The default value is 0.55.
+   *
+   * @generated from field: float min_answer_in_contexts_score = 3;
+   */
+  minAnswerInContextsScore: number;
+
+  /**
+   * A maximum allowable answer_in_context's score delta from the highest score to be considered when generating a response. The value must be between 0 and 1. The default value is set to 0.1.
+   *
+   * @generated from field: float answer_in_contexts_beam_delta_cutoff = 4;
+   */
+  answerInContextsBeamDeltaCutoff: number;
+
+  /**
+   * Threshold of verified answer to be considered as a final answer. The value must be between 0 and 1. The default value is 0.55.
+   *
+   * @generated from field: float verified_answer_score_threshold = 5;
+   */
+  verifiedAnswerScoreThreshold: number;
+
+  /**
+   * Threshold for best answer score, below which query will return the out of domain message. The value must be between 0 and 1. The default value is 0.55.
+   *
+   * @generated from field: float out_of_domain_score_threshold = 6;
+   */
+  outOfDomainScoreThreshold: number;
+
+  /**
+   * The message to be used as a final answer when the input query is out of domain.
+   *
+   * @generated from field: string out_of_domain_message = 7;
+   */
+  outOfDomainMessage: string;
+
+  /**
+   * Optional. Set the persona for Answer Smoothing Prompt
+   *
+   * @generated from field: string answer_smoothing_persona = 8;
+   */
+  answerSmoothingPersona: string;
+
+  /**
+   * Optional. Set the size of answer smoothing response text (short, medium, long)
+   *
+   * @generated from field: string answer_smoothing_response_size = 9;
+   */
+  answerSmoothingResponseSize: string;
+};
+
+/**
+ * Describes the message pryon.conversation.v1alpha1.GenerativeRuntimeConfiguration.
+ * Use `create(GenerativeRuntimeConfigurationSchema)` to create a new message.
+ */
+export const GenerativeRuntimeConfigurationSchema: GenMessage<GenerativeRuntimeConfiguration> = /*@__PURE__*/
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange_event, 1);
 
 /**
  * ExchangeEventSSEData represents the data associated with an exchange event using server-sent events (SSE).
@@ -173,7 +271,7 @@ export type ExchangeEventSSEData = Message<"pryon.conversation.v1alpha1.Exchange
  * Use `create(ExchangeEventSSEDataSchema)` to create a new message.
  */
 export const ExchangeEventSSEDataSchema: GenMessage<ExchangeEventSSEData> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange_event, 1);
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange_event, 2);
 
 /**
  * @generated from enum pryon.conversation.v1alpha1.ExchangeEventSSEData.State
@@ -233,7 +331,7 @@ export enum ExchangeEventSSEData_State {
  * Describes the enum pryon.conversation.v1alpha1.ExchangeEventSSEData.State.
  */
 export const ExchangeEventSSEData_StateSchema: GenEnum<ExchangeEventSSEData_State> = /*@__PURE__*/
-  enumDesc(file_pryon_api_ext_conversation_v1alpha1_exchange_event, 1, 0);
+  enumDesc(file_pryon_api_ext_conversation_v1alpha1_exchange_event, 2, 0);
 
 /**
  * @generated from message pryon.conversation.v1alpha1.GenerativeExchangeConversationData
@@ -259,7 +357,7 @@ export type GenerativeExchangeConversationData = Message<"pryon.conversation.v1a
  * Use `create(GenerativeExchangeConversationDataSchema)` to create a new message.
  */
 export const GenerativeExchangeConversationDataSchema: GenMessage<GenerativeExchangeConversationData> = /*@__PURE__*/
-  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange_event, 2);
+  messageDesc(file_pryon_api_ext_conversation_v1alpha1_exchange_event, 3);
 
 /**
  * ExchangeEvent service provides methods for creating and managing exchange events.
